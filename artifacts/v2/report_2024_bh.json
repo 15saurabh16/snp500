@@ -1,0 +1,32 @@
+{
+  "buy_and_hold": {
+    "days": 252,
+    "pnl": 1445091.3675705064,
+    "costs": 24144.589830869285,
+    "sharpe_daily": 0.0749168774681435,
+    "sharpe_annualized": 1.1892685606932358,
+    "calmar": 2.065345313630376,
+    "max_drawdown": 699685.1122345184,
+    "avg_gross_exposure": 10023720.836831855,
+    "return_on_exposure": 0.1441671601887158,
+    "return_on_exposure_annualized": 0.1441671601887158,
+    "return_on_capital": 0.14450913675705065,
+    "return_on_capital_annualized": 0.14450913675705065,
+    "turnover_per_day": 0.09581186440821143
+  },
+  "daily_reversal_5": {
+    "days": 252,
+    "pnl": 324756.75233498996,
+    "costs": 180898.94036024442,
+    "sharpe_daily": 0.04184834645366074,
+    "sharpe_annualized": 0.6643219049739487,
+    "calmar": 1.2651887524708154,
+    "max_drawdown": 256686.40485521645,
+    "avg_gross_exposure": 9542988.75777281,
+    "return_on_exposure": 0.034030926848831716,
+    "return_on_exposure_annualized": 0.034030926848831716,
+    "return_on_capital": 0.03247567523349899,
+    "return_on_capital_annualized": 0.03247567523349899,
+    "turnover_per_day": 0.7178529379374778
+  }
+}

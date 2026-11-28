@@ -1,0 +1,7 @@
+01:34:06 start transformer_all
+02:33:09 finished transformer_all
+02:33:09 start transformer_cross_all
+03:40:37 finished transformer_cross_all
+03:40:37 start eval
+03:44:01 finished eval
+ALL DONE

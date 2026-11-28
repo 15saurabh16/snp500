@@ -1,0 +1,114 @@
+{
+  "rows": {
+    "gbdt/daily_half_quantile": {
+      "sharpe": 1.6916328293602552,
+      "return_pct": 15.980391501266379,
+      "max_drawdown_pct": 7.523988739417078,
+      "turnover": 0.5414043557976017,
+      "pnl": 1598039.150126638,
+      "costs": 135351.08894940044,
+      "calmar": 2.1409168980926063,
+      "avg_gross_exposure": 7359487.436103058,
+      "return_on_exposure_pct": 21.714000655632887,
+      "days": 250
+    },
+    "gbdt/daily_half_quantile_bn": {
+      "sharpe": 2.079971369353896,
+      "return_pct": 17.181757851297068,
+      "max_drawdown_pct": 5.4521198824595265,
+      "turnover": 0.5461071352880333,
+      "pnl": 1718175.7851297068,
+      "costs": 136526.78382200835,
+      "calmar": 3.176601448149836,
+      "avg_gross_exposure": 7376210.215288532,
+      "return_on_exposure_pct": 23.293476392097343,
+      "days": 250
+    },
+    "gbdt+mlp/daily_half_quantile": {
+      "sharpe": 1.552932998996464,
+      "return_pct": 16.468302209931846,
+      "max_drawdown_pct": 8.987292926182043,
+      "turnover": 0.5586394736053092,
+      "pnl": 1646830.2209931845,
+      "costs": 139659.8684013273,
+      "calmar": 1.8470577029097999,
+      "avg_gross_exposure": 7701299.923855028,
+      "return_on_exposure_pct": 21.383795427731286,
+      "days": 250
+    },
+    "gbdt+mlp/daily_half_quantile_bn": {
+      "sharpe": 1.716396514456257,
+      "return_pct": 14.477952636044265,
+      "max_drawdown_pct": 6.422297289536734,
+      "turnover": 0.5673358948082045,
+      "pnl": 1447795.2636044263,
+      "costs": 141833.97370205115,
+      "calmar": 2.27236074557136,
+      "avg_gross_exposure": 7707630.03692739,
+      "return_on_exposure_pct": 18.783922641175224,
+      "days": 250
+    },
+    "ridge/daily_half_quantile": {
+      "sharpe": 1.3789724605407683,
+      "return_pct": 15.209094066762862,
+      "max_drawdown_pct": 9.919156604799763,
+      "turnover": 0.5092408642796045,
+      "pnl": 1520909.4066762864,
+      "costs": 127310.21606990113,
+      "calmar": 1.5455716075577017,
+      "avg_gross_exposure": 7965468.624254012,
+      "return_on_exposure_pct": 19.093784413954975,
+      "days": 250
+    },
+    "ridge/daily_half_quantile_bn": {
+      "sharpe": 1.793755481898052,
+      "return_pct": 15.794431598610789,
+      "max_drawdown_pct": 7.0277834478137065,
+      "turnover": 0.5162321252189753,
+      "pnl": 1579443.159861079,
+      "costs": 129058.03130474384,
+      "calmar": 2.2654066064532086,
+      "avg_gross_exposure": 7966061.946515993,
+      "return_on_exposure_pct": 19.82715136369054,
+      "days": 250
+    },
+    "daily_reversal_5": {
+      "sharpe": 0.15254081804306333,
+      "return_pct": 1.2553587332358087,
+      "max_drawdown_pct": 5.724269603823429,
+      "turnover": 0.6844468441785,
+      "pnl": 125535.87332358088,
+      "costs": 171111.711044625,
+      "calmar": 0.2210590504431328,
+      "avg_gross_exposure": 9440303.597126225,
+      "return_on_exposure_pct": 1.3297863996852384,
+      "days": 250
+    },
+    "buy_and_hold": {
+      "sharpe": 0.8819875333762605,
+      "return_pct": 15.520604363881386,
+      "max_drawdown_pct": 18.76795726724306,
+      "turnover": 0.09658785629240091,
+      "pnl": 1552060.4363881384,
+      "costs": 24146.96407310023,
+      "calmar": 0.8335893446485128,
+      "avg_gross_exposure": 10048167.579876041,
+      "return_on_exposure_pct": 15.446203738645107,
+      "days": 250
+    }
+  },
+  "betas": {
+    "daily_reversal_5": 0.20985025164235083,
+    "buy_and_hold": 0.9508794301560701,
+    "gbdt/daily_half_quantile": 0.14045062511941353,
+    "gbdt/daily_half_quantile_bn": -0.05845324059555272,
+    "ridge/daily_half_quantile": 0.2409295818407141,
+    "ridge/daily_half_quantile_bn": -0.0331878418601712,
+    "mlp/daily_half_quantile": 0.23743971499613709,
+    "mlp/daily_half_quantile_bn": -0.018476975160714403,
+    "gbdt+mlp/daily_half_quantile": 0.2374961387429798,
+    "gbdt+mlp/daily_half_quantile_bn": -0.027690036578882665
+  },
+  "winner": "gbdt/daily_half_quantile",
+  "tied": true
+}

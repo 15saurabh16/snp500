@@ -1,0 +1,11 @@
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large or regenerable binaries; rebuild with the scripts in scripts/ (see README)
+artifacts/**/*.pt
+artifacts/**/*.npz
+artifacts/report_versions/
+.pytest_cache/

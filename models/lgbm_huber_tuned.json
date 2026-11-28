@@ -1,0 +1,28 @@
+{
+  "model": "lgbm_huber_tuned.txt",
+  "trading": {
+    "rebalance_every": null,
+    "flat_overnight": false,
+    "trade_fraction": 0.5
+  },
+  "portfolio": {
+    "mode": "quantile",
+    "quantile": 0.1
+  },
+  "notes": {
+    "description": "Huber objective (threshold 1), settings tuned on 2024 by AUC (15 leaves, 8,000 rows per leaf, 150 trees).",
+    "training_window": "20180102 to 20251219",
+    "reference_results": {
+      "walk_forward_2018_2023": {
+        "net_return_pct": 47.9,
+        "sharpe": 1.08,
+        "max_drawdown_pct": 10.5
+      },
+      "single_run_2025": {
+        "net_return_pct": 12.0,
+        "sharpe": 1.43,
+        "max_drawdown_pct": 5.5
+      }
+    }
+  }
+}

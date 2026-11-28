@@ -1,0 +1,62 @@
+{
+  "2. Dollar-neutral, Sharpe-retuned": {
+    "sharpe": 1.194197861901884,
+    "return_pct": 12.935402318295713,
+    "max_drawdown_pct": 8.45456638767088,
+    "calmar": 1.5422299546735379,
+    "turnover": 0.8921302027049135,
+    "pnl": 1293540.2318295713,
+    "return_on_exposure_pct": 15.886820591972114,
+    "beta": 0.13892768464493654
+  },
+  "3. Dollar-neutral, MSE-retuned": {
+    "sharpe": 1.402187658348193,
+    "return_pct": 12.120630794684363,
+    "max_drawdown_pct": 7.069000605763891,
+    "calmar": 1.7283342472880687,
+    "turnover": 0.596108578190311,
+    "pnl": 1212063.0794684363,
+    "return_on_exposure_pct": 15.529988844723617,
+    "beta": 0.2249974107776832
+  },
+  "5. Beta-neutral, Sharpe-retuned": {
+    "sharpe": 1.5125794279934899,
+    "return_pct": 12.607107198190759,
+    "max_drawdown_pct": 8.154187097771564,
+    "calmar": 1.5584587284303557,
+    "turnover": 1.0451091639357035,
+    "pnl": 1260710.719819076,
+    "return_on_exposure_pct": 15.747784301310219,
+    "beta": 0.03369106959305704
+  },
+  "6. Beta-neutral, MSE-retuned": {
+    "sharpe": 2.4996505729060625,
+    "return_pct": 20.401357084788625,
+    "max_drawdown_pct": 6.317346566891392,
+    "calmar": 3.2552540411893602,
+    "turnover": 0.7364880784823002,
+    "pnl": 2040135.7084788627,
+    "return_on_exposure_pct": 38.22128670821878,
+    "beta": 0.07019336763543867
+  },
+  "7. Dollar-neutral, original model + column 3's trading": {
+    "sharpe": 1.4288575339001683,
+    "return_pct": 11.839008139726321,
+    "max_drawdown_pct": 6.983703607175102,
+    "calmar": 1.7087953435743393,
+    "turnover": 0.55522728441448,
+    "pnl": 1183900.8139726322,
+    "return_on_exposure_pct": 14.483764406228014,
+    "beta": 0.1226006094585051
+  },
+  "8. Beta-neutral, original model + column 6's trading": {
+    "sharpe": 2.3472651835128007,
+    "return_pct": 19.839796108402048,
+    "max_drawdown_pct": 5.141145335547052,
+    "calmar": 3.889894794258193,
+    "turnover": 0.6847015982186941,
+    "pnl": 1983979.610840205,
+    "return_on_exposure_pct": 37.167613138425146,
+    "beta": 0.05885099770236635
+  }
+}

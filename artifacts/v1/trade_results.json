@@ -1,0 +1,1112 @@
+[
+  {
+    "name": "gbdt_d1_from2016#9",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 1.3004354562487395,
+    "return_pct": 6.694915479775999,
+    "gross_return_pct": 8.266253531707585,
+    "turnover": 0.6235468460045975,
+    "max_drawdown_pct": 3.5908623472915457,
+    "calmar": 1.8644311121604886
+  },
+  {
+    "name": "gbdt_d1_from2016#4",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 1.2586565822974034,
+    "return_pct": 3.909924215899726,
+    "gross_return_pct": 6.114667012365249,
+    "turnover": 0.8748979351053658,
+    "max_drawdown_pct": 1.8935737110778832,
+    "calmar": 2.0648386661821956
+  },
+  {
+    "name": "gbdt_d1_from2016#8",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 1.2442656221385462,
+    "return_pct": 3.6116306482667095,
+    "gross_return_pct": 4.856445621913282,
+    "turnover": 0.493974195891497,
+    "max_drawdown_pct": 1.8786144745257478,
+    "calmar": 1.9224969770226312
+  },
+  {
+    "name": "gbdt_d1_from2016#6",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 1.0241507530314378,
+    "return_pct": 3.7984779104615,
+    "gross_return_pct": 6.4983616382183484,
+    "turnover": 1.0713824316495426,
+    "max_drawdown_pct": 2.4234234347717365,
+    "calmar": 1.5674016583153494
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#9",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.9423007133561494,
+    "return_pct": 5.285973223251946,
+    "gross_return_pct": 6.7696744219976415,
+    "turnover": 0.588770316962577,
+    "max_drawdown_pct": 2.7636905387027637,
+    "calmar": 1.912650186128692
+  },
+  {
+    "name": "gbdt_d1_from2016#7",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.9120923366952862,
+    "return_pct": 5.9497963080451335,
+    "gross_return_pct": 9.06048232454117,
+    "turnover": 1.2343992128952521,
+    "max_drawdown_pct": 5.181393275449708,
+    "calmar": 1.1483004650961828
+  },
+  {
+    "name": "gbdt_d1_from2016#5",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.8745045830213775,
+    "return_pct": 4.625218561999962,
+    "gross_return_pct": 7.380597765130529,
+    "turnover": 1.093404445686733,
+    "max_drawdown_pct": 3.1019086533937146,
+    "calmar": 1.4910879328892024
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#7",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.8119191269146341,
+    "return_pct": 5.7613885552346655,
+    "gross_return_pct": 8.44455735859587,
+    "turnover": 1.0647495251433354,
+    "max_drawdown_pct": 3.348438242055992,
+    "calmar": 1.7206196258519273
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#4",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.03
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.741551610131491,
+    "return_pct": 3.4544696719926944,
+    "gross_return_pct": 4.065136587975242,
+    "turnover": 0.2423281412629155,
+    "max_drawdown_pct": 2.1352136154742625,
+    "calmar": 1.6178567085548514
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#10",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.25
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.7147906422062599,
+    "return_pct": 3.179258230791394,
+    "gross_return_pct": 3.654435809518371,
+    "turnover": 0.18856253124086406,
+    "max_drawdown_pct": 2.093864769251208,
+    "calmar": 1.518368462700834
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#8",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.6828855316887107,
+    "return_pct": 3.4532314520330463,
+    "gross_return_pct": 4.223305747736518,
+    "turnover": 0.3055850379775682,
+    "max_drawdown_pct": 2.7830105556365643,
+    "calmar": 1.240825854950155
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#8",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.6594274273225158,
+    "return_pct": 2.3867315946533303,
+    "gross_return_pct": 3.4353108341596164,
+    "turnover": 0.4161028728199548,
+    "max_drawdown_pct": 1.6455844740405798,
+    "calmar": 1.4503853386468413
+  },
+  {
+    "name": "gbdt_d5_from2020#10",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.25
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.6027051171625868,
+    "return_pct": 2.0833352749473892,
+    "gross_return_pct": 2.6331532129151456,
+    "turnover": 0.21818172141577621,
+    "max_drawdown_pct": 2.877257447884154,
+    "calmar": 0.7240698174156815
+  },
+  {
+    "name": "gbdt_d1_from2016#3",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.5469680326626879,
+    "return_pct": 3.2827215626169917,
+    "gross_return_pct": 9.317645183070885,
+    "turnover": 2.394810960497576,
+    "max_drawdown_pct": 4.321430928555381,
+    "calmar": 0.7596376332027546
+  },
+  {
+    "name": "gbdt_d1_from2016#2",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.5157898441715059,
+    "return_pct": 1.8154315870039124,
+    "gross_return_pct": 6.762891470053832,
+    "turnover": 1.9632777313690155,
+    "max_drawdown_pct": 2.549134417912131,
+    "calmar": 0.7121756994246078
+  },
+  {
+    "name": "gbdt_d5_from2020#8",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.5120349666470682,
+    "return_pct": 2.044389797594942,
+    "gross_return_pct": 3.0246836912542747,
+    "turnover": 0.3890055133568779,
+    "max_drawdown_pct": 3.273331158484836,
+    "calmar": 0.6245594162679379
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#6",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.511817621995439,
+    "return_pct": 2.2893332083439275,
+    "gross_return_pct": 4.363774368638843,
+    "turnover": 0.8231909366249667,
+    "max_drawdown_pct": 2.3360163003773486,
+    "calmar": 0.980015939090031
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#2",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.4916598978815253,
+    "return_pct": 2.591773172829427,
+    "gross_return_pct": 3.954360885536046,
+    "turnover": 0.5407094098042141,
+    "max_drawdown_pct": 3.356833537132022,
+    "calmar": 0.772088679453483
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#6",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.46023969390729286,
+    "return_pct": 2.529455503544471,
+    "gross_return_pct": 3.9221544696163617,
+    "turnover": 0.552658319869798,
+    "max_drawdown_pct": 3.961172648548975,
+    "calmar": 0.6385622965641351
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#9",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.4251810982970192,
+    "return_pct": 3.185410897000963,
+    "gross_return_pct": 4.279934774623492,
+    "turnover": 0.4343348720724322,
+    "max_drawdown_pct": 3.1713500220265094,
+    "calmar": 1.004433719039776
+  },
+  {
+    "name": "gbdt_d5_from2020#11",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.25
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.4062352596355574,
+    "return_pct": 1.934007467943252,
+    "gross_return_pct": 2.644519358932053,
+    "turnover": 0.28194916309079404,
+    "max_drawdown_pct": 4.929569346017154,
+    "calmar": 0.39232787535605584
+  },
+  {
+    "name": "gbdt_d5_from2020#4",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.03
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.39762698138639047,
+    "return_pct": 1.404348388507266,
+    "gross_return_pct": 2.119952834637066,
+    "turnover": 0.28397001830547636,
+    "max_drawdown_pct": 2.919304059085449,
+    "calmar": 0.48105588184165243
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#11",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.25
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.376235625274203,
+    "return_pct": 2.479344247908547,
+    "gross_return_pct": 3.1365681709442073,
+    "turnover": 0.26080314406177,
+    "max_drawdown_pct": 3.236458170563504,
+    "calmar": 0.7660671379778299
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#5",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.36924829625518896,
+    "return_pct": 2.255482654382069,
+    "gross_return_pct": 4.977128439534268,
+    "turnover": 1.0800181687111896,
+    "max_drawdown_pct": 4.283457132220828,
+    "calmar": 0.5265566071423895
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#5",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.03
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.36827453172365193,
+    "return_pct": 2.451508639232515,
+    "gross_return_pct": 3.27603264972357,
+    "turnover": 0.3271920676551806,
+    "max_drawdown_pct": 3.069199885693241,
+    "calmar": 0.7987451878452002
+  },
+  {
+    "name": "gbdt_d5_from2020#5",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.03
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.3256796570812367,
+    "return_pct": 1.466798416617997,
+    "gross_return_pct": 2.3802501924774626,
+    "turnover": 0.36248086343629576,
+    "max_drawdown_pct": 4.67561195110783,
+    "calmar": 0.3137126074524762
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#7",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.2826388617919158,
+    "return_pct": 2.3373581688610976,
+    "gross_return_pct": 4.176768286543882,
+    "turnover": 0.7299246498741205,
+    "max_drawdown_pct": 3.936331485475391,
+    "calmar": 0.5937909897796158
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#4",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.2298624950008488,
+    "return_pct": 0.9401443548170564,
+    "gross_return_pct": 2.807545903888996,
+    "turnover": 0.7410323607428333,
+    "max_drawdown_pct": 2.709553055689455,
+    "calmar": 0.34697396046294926
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#3",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": 0.14693015227790823,
+    "return_pct": 1.1014534403033025,
+    "gross_return_pct": 2.9877378186206736,
+    "turnover": 0.7485255469513376,
+    "max_drawdown_pct": 3.70708824156263,
+    "calmar": 0.29712091229827653
+  },
+  {
+    "name": "gbdt_d5_from2020#2",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.11326913022342448,
+    "return_pct": 0.4660375279439255,
+    "gross_return_pct": 2.213955165990294,
+    "turnover": 0.6936181103358603,
+    "max_drawdown_pct": 3.427082067929326,
+    "calmar": 0.13598668450490584
+  },
+  {
+    "name": "gbdt_d5_from2020#6",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.08748686426355817,
+    "return_pct": 0.3869370595158194,
+    "gross_return_pct": 2.319509436892905,
+    "turnover": 0.7668938005464625,
+    "max_drawdown_pct": 3.6960948940686755,
+    "calmar": 0.10468807501040041
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#0",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": 0.005585262835067177,
+    "return_pct": 0.03096417964548207,
+    "gross_return_pct": 3.0731218483614904,
+    "turnover": 1.207205424093654,
+    "max_drawdown_pct": 5.187180972451209,
+    "calmar": 0.005969365597601256
+  },
+  {
+    "name": "gbdt_d5_from2020#9",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -0.05575934958243917,
+    "return_pct": -0.3152800217388803,
+    "gross_return_pct": 1.0050572770144999,
+    "turnover": 0.5239433725211826,
+    "max_drawdown_pct": 7.158773324399915,
+    "calmar": -0.04404106785505863
+  },
+  {
+    "name": "gbdt_d1_from2016#1",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -0.05952492229423201,
+    "return_pct": -0.3950422773948422,
+    "gross_return_pct": 14.394920944736691,
+    "turnover": 5.86903302465537,
+    "max_drawdown_pct": 7.354848874810414,
+    "calmar": -0.0537118143579837
+  },
+  {
+    "name": "ridge_a0.001_d5_from2016#1",
+    "model": "ridge_a0.001_d5_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -0.18503524477110112,
+    "return_pct": -1.4766064222966289,
+    "gross_return_pct": 2.5245431697181897,
+    "turnover": 1.5877577746090552,
+    "max_drawdown_pct": 6.344286441814485,
+    "calmar": -0.2327458628860892
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#3",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -0.21025207350471598,
+    "return_pct": -1.5018296580237207,
+    "gross_return_pct": 4.743800859179042,
+    "turnover": 2.478424808413794,
+    "max_drawdown_pct": 7.419398234381432,
+    "calmar": -0.20241933517791974
+  },
+  {
+    "name": "gbdt_d5_from2020#3",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.1
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -0.3811746240898589,
+    "return_pct": -2.1576978696445854,
+    "gross_return_pct": 0.34446903900260833,
+    "turnover": 0.9929233764472991,
+    "max_drawdown_pct": 7.046676401451028,
+    "calmar": -0.3062007883887331
+  },
+  {
+    "name": "gbdt_d5_from2020#0",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -0.4232190380707738,
+    "return_pct": -1.8492923668076162,
+    "gross_return_pct": 2.062778319472767,
+    "turnover": 1.5524090024922155,
+    "max_drawdown_pct": 4.364217609354493,
+    "calmar": -0.4237397243537412
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#2",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -0.47338347391270963,
+    "return_pct": -2.2158292944028037,
+    "gross_return_pct": 2.153028016560737,
+    "turnover": 1.7336735360966433,
+    "max_drawdown_pct": 5.003582415165334,
+    "calmar": -0.44284856539723566
+  },
+  {
+    "name": "gbdt_d5_from2020#7",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": null,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -0.8765974240798934,
+    "return_pct": -6.109927223687719,
+    "gross_return_pct": -3.5564750675350703,
+    "turnover": 1.01327466513994,
+    "max_drawdown_pct": 11.326184251362134,
+    "calmar": -0.5394515123619779
+  },
+  {
+    "name": "gbdt_d5_from2020#1",
+    "model": "gbdt_d5_from2020.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 0.3
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -1.0331830947438152,
+    "return_pct": -6.808447244128055,
+    "gross_return_pct": -0.7991849831851396,
+    "turnover": 2.3846278813265536,
+    "max_drawdown_pct": 10.527845295556537,
+    "calmar": -0.6467085194538033
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#1",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -1.2127924771350238,
+    "return_pct": -9.542594589107559,
+    "gross_return_pct": 7.0484639014550625,
+    "turnover": 6.58375336927088,
+    "max_drawdown_pct": 12.501216694705453,
+    "calmar": -0.7633332676449854
+  },
+  {
+    "name": "gbdt_d1_from2016#0",
+    "model": "gbdt_d1_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -1.715868659292438,
+    "return_pct": -6.55568451817286,
+    "gross_return_pct": 7.618148046913358,
+    "turnover": 5.62453673217707,
+    "max_drawdown_pct": 7.9910084853473276,
+    "calmar": -0.8203826250708728
+  },
+  {
+    "name": "ridge_a0.1_d1_from2010#0",
+    "model": "ridge_a0.1_d1_from2010.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": false,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -2.2187198802525394,
+    "return_pct": -11.235466936414374,
+    "gross_return_pct": 2.851394752128322,
+    "turnover": 5.5900244795804355,
+    "max_drawdown_pct": 12.082942132597012,
+    "calmar": -0.9298618509562879
+  },
+  {
+    "name": "gbdt_eod_from2016#3",
+    "model": "gbdt_eod_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -2.4544967981883667,
+    "return_pct": -8.537070825821402,
+    "gross_return_pct": 2.277879695633148,
+    "turnover": 4.291647032323233,
+    "max_drawdown_pct": 9.796534764751426,
+    "calmar": -0.8714378125353409
+  },
+  {
+    "name": "gbdt_eod_from2016#1",
+    "model": "gbdt_eod_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -3.273516941665197,
+    "return_pct": -14.614219335329762,
+    "gross_return_pct": 3.3710036911807673,
+    "turnover": 7.136993264488305,
+    "max_drawdown_pct": 15.47974524842613,
+    "calmar": -0.9440865531566568
+  },
+  {
+    "name": "gbdt_eod_from2016#2",
+    "model": "gbdt_eod_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -3.5321498567957463,
+    "return_pct": -7.771527120985825,
+    "gross_return_pct": 2.088027847328228,
+    "turnover": 3.9125218128230372,
+    "max_drawdown_pct": 8.688437970367492,
+    "calmar": -0.8944676991987681
+  },
+  {
+    "name": "ridge_a0.1_eod_from2016#3",
+    "model": "ridge_a0.1_eod_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -3.6076541494089827,
+    "return_pct": -13.22221244048263,
+    "gross_return_pct": -0.5694135151393339,
+    "turnover": 5.020951954501307,
+    "max_drawdown_pct": 14.056532009209118,
+    "calmar": -0.9406454189283755
+  },
+  {
+    "name": "ridge_a0.1_eod_from2016#2",
+    "model": "ridge_a0.1_eod_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -4.151903600847642,
+    "return_pct": -10.35028542188532,
+    "gross_return_pct": 0.3268451371043746,
+    "turnover": 4.236956571027657,
+    "max_drawdown_pct": 11.399854515156097,
+    "calmar": -0.9079313607138254
+  },
+  {
+    "name": "ridge_a0.1_eod_from2016#1",
+    "model": "ridge_a0.1_eod_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -4.798854129065183,
+    "return_pct": -23.189726021950765,
+    "gross_return_pct": -1.7048355513030848,
+    "turnover": 8.525750186764952,
+    "max_drawdown_pct": 24.347884810325308,
+    "calmar": -0.95243287877379
+  },
+  {
+    "name": "gbdt_eod_from2016#0",
+    "model": "gbdt_eod_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -5.20772358085445,
+    "return_pct": -14.113827589954282,
+    "gross_return_pct": 2.643891766605794,
+    "turnover": 6.649888633555586,
+    "max_drawdown_pct": 14.874472378970566,
+    "calmar": -0.9488624019974194
+  },
+  {
+    "name": "gbdt_h30_from2016#3",
+    "model": "gbdt_h30_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -5.303540148100195,
+    "return_pct": -15.300853733083427,
+    "gross_return_pct": 1.3424246774743545,
+    "turnover": 6.604475559745152,
+    "max_drawdown_pct": 15.915597003891461,
+    "calmar": -0.9613747903608186
+  },
+  {
+    "name": "ridge_a0.1_eod_from2016#0",
+    "model": "ridge_a0.1_eod_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -5.689297749261399,
+    "return_pct": -18.464939832750627,
+    "gross_return_pct": 0.675789873183479,
+    "turnover": 7.595527661084961,
+    "max_drawdown_pct": 19.129639305052613,
+    "calmar": -0.9652529009197564
+  },
+  {
+    "name": "ridge_a0.1_h30_from2016#3",
+    "model": "ridge_a0.1_h30_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -6.198722318865742,
+    "return_pct": -23.10108100346298,
+    "gross_return_pct": -5.78395966296141,
+    "turnover": 6.871873547818082,
+    "max_drawdown_pct": 24.103462492576067,
+    "calmar": -0.9584133819188085
+  },
+  {
+    "name": "ridge_a0.1_h30_from2016#2",
+    "model": "ridge_a0.1_h30_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -6.652071060500158,
+    "return_pct": -16.72077352933188,
+    "gross_return_pct": -2.7968891406488647,
+    "turnover": 5.525350947890083,
+    "max_drawdown_pct": 17.37377063137576,
+    "calmar": -0.96241477363212
+  },
+  {
+    "name": "gbdt_h30_from2016#1",
+    "model": "gbdt_h30_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -6.887754017256283,
+    "return_pct": -29.997210864799445,
+    "gross_return_pct": 2.0645661110642135,
+    "turnover": 12.722927371374467,
+    "max_drawdown_pct": 30.56902964644131,
+    "calmar": -0.9812941794929224
+  },
+  {
+    "name": "ridge_a0.1_h30_from2016#1",
+    "model": "ridge_a0.1_h30_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "quantile",
+      "quantile": 0.1
+    },
+    "sharpe": -7.3332975000932095,
+    "return_pct": -38.263624178616276,
+    "gross_return_pct": -6.9049074484658375,
+    "turnover": 12.443935210377157,
+    "max_drawdown_pct": 39.56413313014802,
+    "calmar": -0.967129092725129
+  },
+  {
+    "name": "gbdt_h30_from2016#2",
+    "model": "gbdt_h30_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 0.5
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -7.4450803996494965,
+    "return_pct": -13.198458373650999,
+    "gross_return_pct": 0.7178777951151482,
+    "turnover": 5.5223556225262485,
+    "max_drawdown_pct": 13.555314404189241,
+    "calmar": -0.9736740867900521
+  },
+  {
+    "name": "ridge_a0.1_h30_from2016#0",
+    "model": "ridge_a0.1_h30_from2016.json",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -8.762231162071556,
+    "return_pct": -30.081621364247884,
+    "gross_return_pct": -2.603930151279857,
+    "turnover": 10.903845719431757,
+    "max_drawdown_pct": 30.80629591755308,
+    "calmar": -0.9764764139367926
+  },
+  {
+    "name": "gbdt_h30_from2016#0",
+    "model": "gbdt_h30_from2016.txt",
+    "trading": {
+      "rebalance_every": 30,
+      "flat_overnight": true,
+      "trade_fraction": 1.0
+    },
+    "portfolio": {
+      "mode": "rank"
+    },
+    "sharpe": -10.469367328997572,
+    "return_pct": -26.43337737917214,
+    "gross_return_pct": 2.016367774304063,
+    "turnover": 11.289581410109607,
+    "max_drawdown_pct": 26.742072583498945,
+    "calmar": -0.9884565714432589
+  }
+]

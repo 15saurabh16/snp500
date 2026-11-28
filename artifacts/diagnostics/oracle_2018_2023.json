@@ -1,0 +1,82 @@
+{
+  "oracle, half gap (original setting)": {
+    "total_return_pct": 1908.6053057396275,
+    "return_per_year_pct": {
+      "2018": 267.89662085596143,
+      "2019": 259.4775416552616,
+      "2020": 424.3692017220612,
+      "2021": 303.6358389666208,
+      "2022": 359.79764073688375,
+      "2023": 293.42846180283874
+    },
+    "sharpe": 29.325413552342912,
+    "calmar": 509.0268689739999,
+    "max_drawdown_pct": 0.6261620182388649,
+    "return_on_exposure_pct": 2874.3573610143676,
+    "mean_daily_pnl_pct_of_capital": 1.2648146492641668,
+    "gross_edge_bp_per_dollar_traded": 175.6610582286199,
+    "turnover_per_day": 0.7241537765153163,
+    "weighted_spread_bp_per_day": 603.4423551415127,
+    "costs_pct_of_capital": 10.927480487616124
+  },
+  "oracle, full gap, inverse vol": {
+    "total_return_pct": 3818.4222633565187,
+    "return_per_year_pct": {
+      "2018": 538.7876033624931,
+      "2019": 520.7202126781183,
+      "2020": 841.7088919507214,
+      "2021": 607.9268798422663,
+      "2022": 720.9146099634884,
+      "2023": 588.3640655594314
+    },
+    "sharpe": 32.0708264872084,
+    "calmar": 770.0367272975928,
+    "max_drawdown_pct": 0.8281019645928591,
+    "return_on_exposure_pct": 4461.207387324366,
+    "mean_daily_pnl_pct_of_capital": 2.530432248745208,
+    "gross_edge_bp_per_dollar_traded": 162.7448517127106,
+    "turnover_per_day": 1.5644592220095719,
+    "weighted_spread_bp_per_day": 603.4423551415127,
+    "costs_pct_of_capital": 23.607689660124446
+  },
+  "oracle, full gap, equal weight": {
+    "total_return_pct": 4373.2428093986455,
+    "return_per_year_pct": {
+      "2018": 601.0517249994283,
+      "2019": 589.8362659984523,
+      "2020": 952.3518620737332,
+      "2021": 702.8654207797819,
+      "2022": 837.2018204283842,
+      "2023": 689.9357151188655
+    },
+    "sharpe": 33.43176896021341,
+    "calmar": 905.237824269902,
+    "max_drawdown_pct": 0.8067745682621003,
+    "return_on_exposure_pct": 4580.124851592726,
+    "mean_daily_pnl_pct_of_capital": 2.898106566864576,
+    "gross_edge_bp_per_dollar_traded": 170.52511667447348,
+    "turnover_per_day": 1.709544062682815,
+    "weighted_spread_bp_per_day": 621.2691155354047,
+    "costs_pct_of_capital": 25.797019905883683
+  },
+  "LightGBM, half gap (reference)": {
+    "total_return_pct": 36.78311990635859,
+    "return_per_year_pct": {
+      "2018": 4.826578988267642,
+      "2019": 4.832186582186281,
+      "2020": 14.792056655159717,
+      "2021": -1.4585125695575463,
+      "2022": 5.686063710630662,
+      "2023": 8.104746539671835
+    },
+    "sharpe": 0.8147992880396071,
+    "calmar": 0.3675508934978072,
+    "max_drawdown_pct": 16.712536972580015,
+    "return_on_exposure_pct": 48.66753897970843,
+    "mean_daily_pnl_pct_of_capital": 0.024375824987646514,
+    "gross_edge_bp_per_dollar_traded": 4.939630085116741,
+    "turnover_per_day": 0.6187338521891759,
+    "weighted_spread_bp_per_day": 8.975012723010545,
+    "costs_pct_of_capital": 9.336693829534664
+  }
+}

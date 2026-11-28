@@ -1,0 +1,142 @@
+{
+  "features": [
+    "ret_1m",
+    "ret_5m",
+    "ret_15m",
+    "ret_30m",
+    "ret_60m",
+    "ret_120m",
+    "ret_since_open",
+    "gap",
+    "ret_since_prior_close",
+    "vwap_deviation",
+    "range_position",
+    "intraday_vol",
+    "intraday_vol_vs_daily",
+    "volume_surprise",
+    "recent_volume_share",
+    "trade_size",
+    "below_20d_high",
+    "above_20d_low",
+    "move_in_sigmas",
+    "price",
+    "first_30m_today",
+    "residual_today",
+    "ret_1d",
+    "ret_2d",
+    "ret_5d",
+    "ret_10d",
+    "ret_20d",
+    "ret_60d",
+    "vol_20d",
+    "vol_60d",
+    "dollar_volume",
+    "dollar_volume_trend",
+    "overnight_1d",
+    "overnight_5d",
+    "overnight_20d",
+    "intraday_1d",
+    "intraday_5d",
+    "intraday_20d",
+    "last_30m_1d",
+    "last_30m_5d",
+    "first_30m_5d",
+    "close_location_1d",
+    "range_20d",
+    "intraday_vol_20d",
+    "max_ret_20d",
+    "min_ret_20d",
+    "skew_20d",
+    "illiquidity_20d",
+    "beta_60d",
+    "idio_vol_60d",
+    "residual_1d",
+    "residual_5d",
+    "residual_20d",
+    "pca_residual_1d",
+    "pca_residual_5d",
+    "momentum_120d",
+    "momentum_250d_skip_20d",
+    "time_of_day",
+    "market_ret_30m",
+    "market_ret_since_prior_close",
+    "market_dispersion"
+  ],
+  "training": {
+    "rows": 6667535,
+    "first_date": 20180102,
+    "last_date": 20251219,
+    "decision_times_per_day": 12,
+    "label": "1-day cross-sectionally standardised excess return, clipped at +-4",
+    "source_commit": "e1a197a130"
+  },
+  "models": {
+    "lgbm_mse_original": {
+      "description": "Squared error with the original settings. The candidate chosen by the pre-set 2025 selection rule.",
+      "objective": "regression",
+      "num_leaves": 31,
+      "min_data_in_leaf": 2000,
+      "trees": 15,
+      "model_file": "lgbm_mse_original.txt",
+      "spec_file": "lgbm_mse_original.json",
+      "sha256": "2ee6098ff7a3b60ebc0dafe47a65d4a886bbd93d882b0a9411df099612abab3b",
+      "reference_results": {
+        "walk_forward_2018_2023": {
+          "net_return_pct": 36.8,
+          "sharpe": 0.81,
+          "max_drawdown_pct": 16.7
+        },
+        "single_run_2025": {
+          "net_return_pct": 16.0,
+          "sharpe": 1.7,
+          "max_drawdown_pct": 7.5
+        }
+      }
+    },
+    "lgbm_mse_tuned": {
+      "description": "Squared error, settings tuned on 2024 by AUC (15 leaves, 8,000 rows per leaf, 300 trees).",
+      "objective": "regression",
+      "num_leaves": 15,
+      "min_data_in_leaf": 8000,
+      "trees": 300,
+      "model_file": "lgbm_mse_tuned.txt",
+      "spec_file": "lgbm_mse_tuned.json",
+      "sha256": "b6ae8e0572285bd5c3b87cf34caab0a0b2d1df81bb38e5e1b0569ab1d546863d",
+      "reference_results": {
+        "walk_forward_2018_2023": {
+          "net_return_pct": 49.3,
+          "sharpe": 1.02,
+          "max_drawdown_pct": 10.1
+        },
+        "single_run_2025": {
+          "net_return_pct": 14.6,
+          "sharpe": 1.62,
+          "max_drawdown_pct": 6.0
+        }
+      }
+    },
+    "lgbm_huber_tuned": {
+      "description": "Huber objective (threshold 1), settings tuned on 2024 by AUC (15 leaves, 8,000 rows per leaf, 150 trees).",
+      "objective": "huber",
+      "num_leaves": 15,
+      "min_data_in_leaf": 8000,
+      "trees": 150,
+      "alpha": 1.0,
+      "model_file": "lgbm_huber_tuned.txt",
+      "spec_file": "lgbm_huber_tuned.json",
+      "sha256": "666d4f99959334ddc35e256f5003dad5d6c87dcf9e0c54a96a78e27cde85229f",
+      "reference_results": {
+        "walk_forward_2018_2023": {
+          "net_return_pct": 47.9,
+          "sharpe": 1.08,
+          "max_drawdown_pct": 10.5
+        },
+        "single_run_2025": {
+          "net_return_pct": 12.0,
+          "sharpe": 1.43,
+          "max_drawdown_pct": 5.5
+        }
+      }
+    }
+  }
+}

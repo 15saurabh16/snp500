@@ -1,0 +1,1501 @@
+year,date,strategy,pnl
+2025,2025-01-02,2. Dollar-neutral, Sharpe-retuned,8658.05
+2025,2025-01-03,2. Dollar-neutral, Sharpe-retuned,54235.49
+2025,2025-01-06,2. Dollar-neutral, Sharpe-retuned,29686.87
+2025,2025-01-07,2. Dollar-neutral, Sharpe-retuned,-53765.18
+2025,2025-01-08,2. Dollar-neutral, Sharpe-retuned,43983.93
+2025,2025-01-10,2. Dollar-neutral, Sharpe-retuned,-33750.73
+2025,2025-01-13,2. Dollar-neutral, Sharpe-retuned,-64060.84
+2025,2025-01-14,2. Dollar-neutral, Sharpe-retuned,78224.34
+2025,2025-01-15,2. Dollar-neutral, Sharpe-retuned,78786.96
+2025,2025-01-16,2. Dollar-neutral, Sharpe-retuned,-18026.97
+2025,2025-01-17,2. Dollar-neutral, Sharpe-retuned,35894.03
+2025,2025-01-21,2. Dollar-neutral, Sharpe-retuned,59744.98
+2025,2025-01-22,2. Dollar-neutral, Sharpe-retuned,63660.43
+2025,2025-01-23,2. Dollar-neutral, Sharpe-retuned,-8432.09
+2025,2025-01-24,2. Dollar-neutral, Sharpe-retuned,20048.81
+2025,2025-01-27,2. Dollar-neutral, Sharpe-retuned,-273372.07
+2025,2025-01-28,2. Dollar-neutral, Sharpe-retuned,120647.92
+2025,2025-01-29,2. Dollar-neutral, Sharpe-retuned,97672.88
+2025,2025-01-30,2. Dollar-neutral, Sharpe-retuned,45453.29
+2025,2025-01-31,2. Dollar-neutral, Sharpe-retuned,17053.56
+2025,2025-02-03,2. Dollar-neutral, Sharpe-retuned,-12272.35
+2025,2025-02-04,2. Dollar-neutral, Sharpe-retuned,16218.89
+2025,2025-02-05,2. Dollar-neutral, Sharpe-retuned,42631.85
+2025,2025-02-06,2. Dollar-neutral, Sharpe-retuned,62282.67
+2025,2025-02-07,2. Dollar-neutral, Sharpe-retuned,4663.37
+2025,2025-02-10,2. Dollar-neutral, Sharpe-retuned,-605.48
+2025,2025-02-11,2. Dollar-neutral, Sharpe-retuned,-81929.30
+2025,2025-02-12,2. Dollar-neutral, Sharpe-retuned,31725.18
+2025,2025-02-13,2. Dollar-neutral, Sharpe-retuned,43907.40
+2025,2025-02-14,2. Dollar-neutral, Sharpe-retuned,44815.93
+2025,2025-02-18,2. Dollar-neutral, Sharpe-retuned,-29314.95
+2025,2025-02-19,2. Dollar-neutral, Sharpe-retuned,-1772.08
+2025,2025-02-20,2. Dollar-neutral, Sharpe-retuned,-81449.99
+2025,2025-02-21,2. Dollar-neutral, Sharpe-retuned,-126407.72
+2025,2025-02-24,2. Dollar-neutral, Sharpe-retuned,-83612.69
+2025,2025-02-25,2. Dollar-neutral, Sharpe-retuned,-92765.19
+2025,2025-02-26,2. Dollar-neutral, Sharpe-retuned,202606.14
+2025,2025-02-27,2. Dollar-neutral, Sharpe-retuned,-97687.93
+2025,2025-02-28,2. Dollar-neutral, Sharpe-retuned,34541.95
+2025,2025-03-03,2. Dollar-neutral, Sharpe-retuned,-3199.91
+2025,2025-03-04,2. Dollar-neutral, Sharpe-retuned,-7259.29
+2025,2025-03-05,2. Dollar-neutral, Sharpe-retuned,41574.18
+2025,2025-03-06,2. Dollar-neutral, Sharpe-retuned,-252911.40
+2025,2025-03-07,2. Dollar-neutral, Sharpe-retuned,-86831.26
+2025,2025-03-10,2. Dollar-neutral, Sharpe-retuned,-260966.47
+2025,2025-03-11,2. Dollar-neutral, Sharpe-retuned,208161.31
+2025,2025-03-12,2. Dollar-neutral, Sharpe-retuned,195847.89
+2025,2025-03-13,2. Dollar-neutral, Sharpe-retuned,-124272.28
+2025,2025-03-14,2. Dollar-neutral, Sharpe-retuned,77716.53
+2025,2025-03-17,2. Dollar-neutral, Sharpe-retuned,34334.24
+2025,2025-03-18,2. Dollar-neutral, Sharpe-retuned,-99575.49
+2025,2025-03-19,2. Dollar-neutral, Sharpe-retuned,77727.97
+2025,2025-03-20,2. Dollar-neutral, Sharpe-retuned,-643.13
+2025,2025-03-21,2. Dollar-neutral, Sharpe-retuned,14132.35
+2025,2025-03-24,2. Dollar-neutral, Sharpe-retuned,43470.28
+2025,2025-03-25,2. Dollar-neutral, Sharpe-retuned,21037.46
+2025,2025-03-26,2. Dollar-neutral, Sharpe-retuned,-38365.47
+2025,2025-03-27,2. Dollar-neutral, Sharpe-retuned,-34219.37
+2025,2025-03-28,2. Dollar-neutral, Sharpe-retuned,-74699.16
+2025,2025-03-31,2. Dollar-neutral, Sharpe-retuned,-36357.99
+2025,2025-04-01,2. Dollar-neutral, Sharpe-retuned,11482.91
+2025,2025-04-02,2. Dollar-neutral, Sharpe-retuned,59654.59
+2025,2025-04-03,2. Dollar-neutral, Sharpe-retuned,-12651.76
+2025,2025-04-04,2. Dollar-neutral, Sharpe-retuned,-95909.94
+2025,2025-04-07,2. Dollar-neutral, Sharpe-retuned,124387.46
+2025,2025-04-08,2. Dollar-neutral, Sharpe-retuned,35382.08
+2025,2025-04-09,2. Dollar-neutral, Sharpe-retuned,117258.66
+2025,2025-04-10,2. Dollar-neutral, Sharpe-retuned,-217985.17
+2025,2025-04-11,2. Dollar-neutral, Sharpe-retuned,16436.36
+2025,2025-04-14,2. Dollar-neutral, Sharpe-retuned,19348.25
+2025,2025-04-15,2. Dollar-neutral, Sharpe-retuned,45334.36
+2025,2025-04-16,2. Dollar-neutral, Sharpe-retuned,-14224.98
+2025,2025-04-17,2. Dollar-neutral, Sharpe-retuned,-18786.33
+2025,2025-04-21,2. Dollar-neutral, Sharpe-retuned,-64958.53
+2025,2025-04-22,2. Dollar-neutral, Sharpe-retuned,28882.32
+2025,2025-04-23,2. Dollar-neutral, Sharpe-retuned,158624.70
+2025,2025-04-24,2. Dollar-neutral, Sharpe-retuned,-10772.19
+2025,2025-04-25,2. Dollar-neutral, Sharpe-retuned,-3128.74
+2025,2025-04-28,2. Dollar-neutral, Sharpe-retuned,35844.59
+2025,2025-04-29,2. Dollar-neutral, Sharpe-retuned,12328.50
+2025,2025-04-30,2. Dollar-neutral, Sharpe-retuned,9221.88
+2025,2025-05-01,2. Dollar-neutral, Sharpe-retuned,761.90
+2025,2025-05-02,2. Dollar-neutral, Sharpe-retuned,20346.98
+2025,2025-05-05,2. Dollar-neutral, Sharpe-retuned,15365.41
+2025,2025-05-06,2. Dollar-neutral, Sharpe-retuned,9268.92
+2025,2025-05-07,2. Dollar-neutral, Sharpe-retuned,8209.16
+2025,2025-05-08,2. Dollar-neutral, Sharpe-retuned,-18287.69
+2025,2025-05-09,2. Dollar-neutral, Sharpe-retuned,-18157.41
+2025,2025-05-12,2. Dollar-neutral, Sharpe-retuned,-96121.20
+2025,2025-05-13,2. Dollar-neutral, Sharpe-retuned,-63992.43
+2025,2025-05-14,2. Dollar-neutral, Sharpe-retuned,-3551.74
+2025,2025-05-15,2. Dollar-neutral, Sharpe-retuned,82801.34
+2025,2025-05-16,2. Dollar-neutral, Sharpe-retuned,43421.64
+2025,2025-05-19,2. Dollar-neutral, Sharpe-retuned,30886.18
+2025,2025-05-20,2. Dollar-neutral, Sharpe-retuned,-14829.53
+2025,2025-05-21,2. Dollar-neutral, Sharpe-retuned,51213.70
+2025,2025-05-22,2. Dollar-neutral, Sharpe-retuned,25067.45
+2025,2025-05-23,2. Dollar-neutral, Sharpe-retuned,14652.52
+2025,2025-05-27,2. Dollar-neutral, Sharpe-retuned,-12737.36
+2025,2025-05-28,2. Dollar-neutral, Sharpe-retuned,18994.99
+2025,2025-05-29,2. Dollar-neutral, Sharpe-retuned,-49494.68
+2025,2025-05-30,2. Dollar-neutral, Sharpe-retuned,57005.08
+2025,2025-06-02,2. Dollar-neutral, Sharpe-retuned,-1437.36
+2025,2025-06-03,2. Dollar-neutral, Sharpe-retuned,1967.49
+2025,2025-06-04,2. Dollar-neutral, Sharpe-retuned,18100.72
+2025,2025-06-05,2. Dollar-neutral, Sharpe-retuned,-9162.39
+2025,2025-06-06,2. Dollar-neutral, Sharpe-retuned,-8931.26
+2025,2025-06-09,2. Dollar-neutral, Sharpe-retuned,-65320.04
+2025,2025-06-10,2. Dollar-neutral, Sharpe-retuned,-97620.14
+2025,2025-06-11,2. Dollar-neutral, Sharpe-retuned,20024.56
+2025,2025-06-12,2. Dollar-neutral, Sharpe-retuned,24120.55
+2025,2025-06-13,2. Dollar-neutral, Sharpe-retuned,-60969.97
+2025,2025-06-16,2. Dollar-neutral, Sharpe-retuned,37114.09
+2025,2025-06-17,2. Dollar-neutral, Sharpe-retuned,3994.51
+2025,2025-06-18,2. Dollar-neutral, Sharpe-retuned,40189.09
+2025,2025-06-20,2. Dollar-neutral, Sharpe-retuned,11656.21
+2025,2025-06-23,2. Dollar-neutral, Sharpe-retuned,40233.76
+2025,2025-06-24,2. Dollar-neutral, Sharpe-retuned,-3431.36
+2025,2025-06-25,2. Dollar-neutral, Sharpe-retuned,8621.53
+2025,2025-06-26,2. Dollar-neutral, Sharpe-retuned,7595.46
+2025,2025-06-27,2. Dollar-neutral, Sharpe-retuned,33359.59
+2025,2025-06-30,2. Dollar-neutral, Sharpe-retuned,70288.68
+2025,2025-07-01,2. Dollar-neutral, Sharpe-retuned,1584.69
+2025,2025-07-02,2. Dollar-neutral, Sharpe-retuned,81514.70
+2025,2025-07-03,2. Dollar-neutral, Sharpe-retuned,33521.39
+2025,2025-07-07,2. Dollar-neutral, Sharpe-retuned,92197.51
+2025,2025-07-08,2. Dollar-neutral, Sharpe-retuned,-95776.95
+2025,2025-07-09,2. Dollar-neutral, Sharpe-retuned,-3487.43
+2025,2025-07-10,2. Dollar-neutral, Sharpe-retuned,-57189.89
+2025,2025-07-11,2. Dollar-neutral, Sharpe-retuned,-4422.43
+2025,2025-07-14,2. Dollar-neutral, Sharpe-retuned,105319.92
+2025,2025-07-15,2. Dollar-neutral, Sharpe-retuned,31673.11
+2025,2025-07-16,2. Dollar-neutral, Sharpe-retuned,-158.52
+2025,2025-07-17,2. Dollar-neutral, Sharpe-retuned,5378.97
+2025,2025-07-18,2. Dollar-neutral, Sharpe-retuned,68959.74
+2025,2025-07-21,2. Dollar-neutral, Sharpe-retuned,-7089.86
+2025,2025-07-22,2. Dollar-neutral, Sharpe-retuned,-81353.78
+2025,2025-07-23,2. Dollar-neutral, Sharpe-retuned,77139.32
+2025,2025-07-24,2. Dollar-neutral, Sharpe-retuned,32875.38
+2025,2025-07-25,2. Dollar-neutral, Sharpe-retuned,-12457.92
+2025,2025-07-28,2. Dollar-neutral, Sharpe-retuned,30484.38
+2025,2025-07-29,2. Dollar-neutral, Sharpe-retuned,12672.03
+2025,2025-07-30,2. Dollar-neutral, Sharpe-retuned,5949.70
+2025,2025-07-31,2. Dollar-neutral, Sharpe-retuned,127229.53
+2025,2025-08-01,2. Dollar-neutral, Sharpe-retuned,-1843.53
+2025,2025-08-04,2. Dollar-neutral, Sharpe-retuned,2412.15
+2025,2025-08-05,2. Dollar-neutral, Sharpe-retuned,9953.06
+2025,2025-08-06,2. Dollar-neutral, Sharpe-retuned,-9864.93
+2025,2025-08-07,2. Dollar-neutral, Sharpe-retuned,-25991.54
+2025,2025-08-08,2. Dollar-neutral, Sharpe-retuned,10587.77
+2025,2025-08-11,2. Dollar-neutral, Sharpe-retuned,8160.05
+2025,2025-08-12,2. Dollar-neutral, Sharpe-retuned,9363.89
+2025,2025-08-13,2. Dollar-neutral, Sharpe-retuned,-54267.03
+2025,2025-08-14,2. Dollar-neutral, Sharpe-retuned,20937.32
+2025,2025-08-15,2. Dollar-neutral, Sharpe-retuned,-31670.53
+2025,2025-08-18,2. Dollar-neutral, Sharpe-retuned,36939.41
+2025,2025-08-19,2. Dollar-neutral, Sharpe-retuned,-122043.54
+2025,2025-08-20,2. Dollar-neutral, Sharpe-retuned,42651.39
+2025,2025-08-21,2. Dollar-neutral, Sharpe-retuned,16168.63
+2025,2025-08-22,2. Dollar-neutral, Sharpe-retuned,35985.43
+2025,2025-08-25,2. Dollar-neutral, Sharpe-retuned,-3592.94
+2025,2025-08-26,2. Dollar-neutral, Sharpe-retuned,80556.15
+2025,2025-08-27,2. Dollar-neutral, Sharpe-retuned,-23873.92
+2025,2025-08-28,2. Dollar-neutral, Sharpe-retuned,67773.54
+2025,2025-08-29,2. Dollar-neutral, Sharpe-retuned,-20018.53
+2025,2025-09-02,2. Dollar-neutral, Sharpe-retuned,-3155.57
+2025,2025-09-03,2. Dollar-neutral, Sharpe-retuned,72037.10
+2025,2025-09-04,2. Dollar-neutral, Sharpe-retuned,66960.46
+2025,2025-09-05,2. Dollar-neutral, Sharpe-retuned,30.18
+2025,2025-09-08,2. Dollar-neutral, Sharpe-retuned,28773.29
+2025,2025-09-09,2. Dollar-neutral, Sharpe-retuned,76756.30
+2025,2025-09-10,2. Dollar-neutral, Sharpe-retuned,125249.28
+2025,2025-09-11,2. Dollar-neutral, Sharpe-retuned,-46450.20
+2025,2025-09-12,2. Dollar-neutral, Sharpe-retuned,30522.04
+2025,2025-09-15,2. Dollar-neutral, Sharpe-retuned,50295.57
+2025,2025-09-16,2. Dollar-neutral, Sharpe-retuned,8919.01
+2025,2025-09-17,2. Dollar-neutral, Sharpe-retuned,-9994.91
+2025,2025-09-18,2. Dollar-neutral, Sharpe-retuned,38467.21
+2025,2025-09-19,2. Dollar-neutral, Sharpe-retuned,43976.67
+2025,2025-09-22,2. Dollar-neutral, Sharpe-retuned,-27580.81
+2025,2025-09-23,2. Dollar-neutral, Sharpe-retuned,13726.94
+2025,2025-09-24,2. Dollar-neutral, Sharpe-retuned,-87958.86
+2025,2025-09-25,2. Dollar-neutral, Sharpe-retuned,-47105.54
+2025,2025-09-26,2. Dollar-neutral, Sharpe-retuned,-15649.93
+2025,2025-09-29,2. Dollar-neutral, Sharpe-retuned,44448.28
+2025,2025-09-30,2. Dollar-neutral, Sharpe-retuned,16147.51
+2025,2025-10-01,2. Dollar-neutral, Sharpe-retuned,-5275.21
+2025,2025-10-02,2. Dollar-neutral, Sharpe-retuned,16211.12
+2025,2025-10-03,2. Dollar-neutral, Sharpe-retuned,-43286.12
+2025,2025-10-06,2. Dollar-neutral, Sharpe-retuned,-8111.93
+2025,2025-10-07,2. Dollar-neutral, Sharpe-retuned,26994.67
+2025,2025-10-08,2. Dollar-neutral, Sharpe-retuned,23480.85
+2025,2025-10-09,2. Dollar-neutral, Sharpe-retuned,-9036.40
+2025,2025-10-10,2. Dollar-neutral, Sharpe-retuned,-48248.29
+2025,2025-10-13,2. Dollar-neutral, Sharpe-retuned,84883.73
+2025,2025-10-14,2. Dollar-neutral, Sharpe-retuned,-8718.83
+2025,2025-10-15,2. Dollar-neutral, Sharpe-retuned,11898.31
+2025,2025-10-16,2. Dollar-neutral, Sharpe-retuned,-15637.03
+2025,2025-10-17,2. Dollar-neutral, Sharpe-retuned,-10484.92
+2025,2025-10-20,2. Dollar-neutral, Sharpe-retuned,1157.13
+2025,2025-10-21,2. Dollar-neutral, Sharpe-retuned,-48252.58
+2025,2025-10-22,2. Dollar-neutral, Sharpe-retuned,-31661.01
+2025,2025-10-23,2. Dollar-neutral, Sharpe-retuned,113982.71
+2025,2025-10-24,2. Dollar-neutral, Sharpe-retuned,127171.17
+2025,2025-10-27,2. Dollar-neutral, Sharpe-retuned,23184.10
+2025,2025-10-28,2. Dollar-neutral, Sharpe-retuned,23300.70
+2025,2025-10-29,2. Dollar-neutral, Sharpe-retuned,161440.37
+2025,2025-10-30,2. Dollar-neutral, Sharpe-retuned,6966.21
+2025,2025-10-31,2. Dollar-neutral, Sharpe-retuned,-227.06
+2025,2025-11-03,2. Dollar-neutral, Sharpe-retuned,4677.65
+2025,2025-11-04,2. Dollar-neutral, Sharpe-retuned,-83802.15
+2025,2025-11-05,2. Dollar-neutral, Sharpe-retuned,55383.88
+2025,2025-11-06,2. Dollar-neutral, Sharpe-retuned,-120787.07
+2025,2025-11-07,2. Dollar-neutral, Sharpe-retuned,11971.29
+2025,2025-11-10,2. Dollar-neutral, Sharpe-retuned,87937.10
+2025,2025-11-11,2. Dollar-neutral, Sharpe-retuned,-118559.02
+2025,2025-11-12,2. Dollar-neutral, Sharpe-retuned,42430.69
+2025,2025-11-13,2. Dollar-neutral, Sharpe-retuned,-164382.77
+2025,2025-11-14,2. Dollar-neutral, Sharpe-retuned,22811.60
+2025,2025-11-17,2. Dollar-neutral, Sharpe-retuned,6907.60
+2025,2025-11-18,2. Dollar-neutral, Sharpe-retuned,-79752.83
+2025,2025-11-19,2. Dollar-neutral, Sharpe-retuned,77499.97
+2025,2025-11-20,2. Dollar-neutral, Sharpe-retuned,-161227.57
+2025,2025-11-21,2. Dollar-neutral, Sharpe-retuned,-18469.85
+2025,2025-11-24,2. Dollar-neutral, Sharpe-retuned,213794.39
+2025,2025-11-25,2. Dollar-neutral, Sharpe-retuned,-82304.55
+2025,2025-11-26,2. Dollar-neutral, Sharpe-retuned,65680.75
+2025,2025-11-28,2. Dollar-neutral, Sharpe-retuned,11746.05
+2025,2025-12-01,2. Dollar-neutral, Sharpe-retuned,3391.13
+2025,2025-12-02,2. Dollar-neutral, Sharpe-retuned,13869.61
+2025,2025-12-03,2. Dollar-neutral, Sharpe-retuned,-100962.29
+2025,2025-12-04,2. Dollar-neutral, Sharpe-retuned,24499.61
+2025,2025-12-05,2. Dollar-neutral, Sharpe-retuned,-49060.79
+2025,2025-12-08,2. Dollar-neutral, Sharpe-retuned,55702.33
+2025,2025-12-09,2. Dollar-neutral, Sharpe-retuned,10441.92
+2025,2025-12-10,2. Dollar-neutral, Sharpe-retuned,-22393.04
+2025,2025-12-11,2. Dollar-neutral, Sharpe-retuned,4417.75
+2025,2025-12-12,2. Dollar-neutral, Sharpe-retuned,-75707.48
+2025,2025-12-15,2. Dollar-neutral, Sharpe-retuned,934.80
+2025,2025-12-16,2. Dollar-neutral, Sharpe-retuned,721.58
+2025,2025-12-17,2. Dollar-neutral, Sharpe-retuned,-99540.73
+2025,2025-12-18,2. Dollar-neutral, Sharpe-retuned,89127.61
+2025,2025-12-19,2. Dollar-neutral, Sharpe-retuned,121983.85
+2025,2025-12-22,2. Dollar-neutral, Sharpe-retuned,-5803.21
+2025,2025-12-23,2. Dollar-neutral, Sharpe-retuned,57657.92
+2025,2025-12-24,2. Dollar-neutral, Sharpe-retuned,16105.55
+2025,2025-12-26,2. Dollar-neutral, Sharpe-retuned,-4343.46
+2025,2025-12-29,2. Dollar-neutral, Sharpe-retuned,-15185.59
+2025,2025-12-30,2. Dollar-neutral, Sharpe-retuned,-13646.65
+2025,2025-12-31,2. Dollar-neutral, Sharpe-retuned,-32863.26
+2025,2025-01-02,3. Dollar-neutral, MSE-retuned,610.87
+2025,2025-01-03,3. Dollar-neutral, MSE-retuned,20424.82
+2025,2025-01-06,3. Dollar-neutral, MSE-retuned,36107.97
+2025,2025-01-07,3. Dollar-neutral, MSE-retuned,-34519.39
+2025,2025-01-08,3. Dollar-neutral, MSE-retuned,2266.12
+2025,2025-01-10,3. Dollar-neutral, MSE-retuned,-10236.95
+2025,2025-01-13,3. Dollar-neutral, MSE-retuned,-42498.10
+2025,2025-01-14,3. Dollar-neutral, MSE-retuned,38694.51
+2025,2025-01-15,3. Dollar-neutral, MSE-retuned,65160.96
+2025,2025-01-16,3. Dollar-neutral, MSE-retuned,-7674.57
+2025,2025-01-17,3. Dollar-neutral, MSE-retuned,32556.08
+2025,2025-01-21,3. Dollar-neutral, MSE-retuned,61440.58
+2025,2025-01-22,3. Dollar-neutral, MSE-retuned,17775.09
+2025,2025-01-23,3. Dollar-neutral, MSE-retuned,14157.89
+2025,2025-01-24,3. Dollar-neutral, MSE-retuned,3201.15
+2025,2025-01-27,3. Dollar-neutral, MSE-retuned,-98805.36
+2025,2025-01-28,3. Dollar-neutral, MSE-retuned,10996.93
+2025,2025-01-29,3. Dollar-neutral, MSE-retuned,32220.20
+2025,2025-01-30,3. Dollar-neutral, MSE-retuned,6869.03
+2025,2025-01-31,3. Dollar-neutral, MSE-retuned,6917.90
+2025,2025-02-03,3. Dollar-neutral, MSE-retuned,-5343.89
+2025,2025-02-04,3. Dollar-neutral, MSE-retuned,21991.48
+2025,2025-02-05,3. Dollar-neutral, MSE-retuned,30285.95
+2025,2025-02-06,3. Dollar-neutral, MSE-retuned,54566.81
+2025,2025-02-07,3. Dollar-neutral, MSE-retuned,-9214.90
+2025,2025-02-10,3. Dollar-neutral, MSE-retuned,-2171.15
+2025,2025-02-11,3. Dollar-neutral, MSE-retuned,-50217.46
+2025,2025-02-12,3. Dollar-neutral, MSE-retuned,-8132.59
+2025,2025-02-13,3. Dollar-neutral, MSE-retuned,877.27
+2025,2025-02-14,3. Dollar-neutral, MSE-retuned,24872.74
+2025,2025-02-18,3. Dollar-neutral, MSE-retuned,-10743.50
+2025,2025-02-19,3. Dollar-neutral, MSE-retuned,-8176.77
+2025,2025-02-20,3. Dollar-neutral, MSE-retuned,-26569.21
+2025,2025-02-21,3. Dollar-neutral, MSE-retuned,-91248.35
+2025,2025-02-24,3. Dollar-neutral, MSE-retuned,-70314.58
+2025,2025-02-25,3. Dollar-neutral, MSE-retuned,-61695.19
+2025,2025-02-26,3. Dollar-neutral, MSE-retuned,140775.69
+2025,2025-02-27,3. Dollar-neutral, MSE-retuned,-110280.96
+2025,2025-02-28,3. Dollar-neutral, MSE-retuned,7091.20
+2025,2025-03-03,3. Dollar-neutral, MSE-retuned,-2973.54
+2025,2025-03-04,3. Dollar-neutral, MSE-retuned,7770.37
+2025,2025-03-05,3. Dollar-neutral, MSE-retuned,28472.80
+2025,2025-03-06,3. Dollar-neutral, MSE-retuned,-188677.67
+2025,2025-03-07,3. Dollar-neutral, MSE-retuned,-51415.40
+2025,2025-03-10,3. Dollar-neutral, MSE-retuned,-224928.86
+2025,2025-03-11,3. Dollar-neutral, MSE-retuned,145020.68
+2025,2025-03-12,3. Dollar-neutral, MSE-retuned,181868.49
+2025,2025-03-13,3. Dollar-neutral, MSE-retuned,-118806.85
+2025,2025-03-14,3. Dollar-neutral, MSE-retuned,89273.35
+2025,2025-03-17,3. Dollar-neutral, MSE-retuned,23708.83
+2025,2025-03-18,3. Dollar-neutral, MSE-retuned,-77901.31
+2025,2025-03-19,3. Dollar-neutral, MSE-retuned,92486.14
+2025,2025-03-20,3. Dollar-neutral, MSE-retuned,7375.18
+2025,2025-03-21,3. Dollar-neutral, MSE-retuned,11673.40
+2025,2025-03-24,3. Dollar-neutral, MSE-retuned,55920.95
+2025,2025-03-25,3. Dollar-neutral, MSE-retuned,8674.05
+2025,2025-03-26,3. Dollar-neutral, MSE-retuned,-75300.26
+2025,2025-03-27,3. Dollar-neutral, MSE-retuned,-28439.33
+2025,2025-03-28,3. Dollar-neutral, MSE-retuned,-36015.83
+2025,2025-03-31,3. Dollar-neutral, MSE-retuned,-40254.64
+2025,2025-04-01,3. Dollar-neutral, MSE-retuned,884.17
+2025,2025-04-02,3. Dollar-neutral, MSE-retuned,19993.23
+2025,2025-04-03,3. Dollar-neutral, MSE-retuned,26091.43
+2025,2025-04-04,3. Dollar-neutral, MSE-retuned,-93422.25
+2025,2025-04-07,3. Dollar-neutral, MSE-retuned,122408.37
+2025,2025-04-08,3. Dollar-neutral, MSE-retuned,24014.81
+2025,2025-04-09,3. Dollar-neutral, MSE-retuned,375204.80
+2025,2025-04-10,3. Dollar-neutral, MSE-retuned,-289741.35
+2025,2025-04-11,3. Dollar-neutral, MSE-retuned,-1937.85
+2025,2025-04-14,3. Dollar-neutral, MSE-retuned,-13566.05
+2025,2025-04-15,3. Dollar-neutral, MSE-retuned,48178.77
+2025,2025-04-16,3. Dollar-neutral, MSE-retuned,-19826.02
+2025,2025-04-17,3. Dollar-neutral, MSE-retuned,-23315.42
+2025,2025-04-21,3. Dollar-neutral, MSE-retuned,-46238.57
+2025,2025-04-22,3. Dollar-neutral, MSE-retuned,46381.45
+2025,2025-04-23,3. Dollar-neutral, MSE-retuned,115513.57
+2025,2025-04-24,3. Dollar-neutral, MSE-retuned,72166.52
+2025,2025-04-25,3. Dollar-neutral, MSE-retuned,21139.29
+2025,2025-04-28,3. Dollar-neutral, MSE-retuned,10469.81
+2025,2025-04-29,3. Dollar-neutral, MSE-retuned,11827.77
+2025,2025-04-30,3. Dollar-neutral, MSE-retuned,7573.00
+2025,2025-05-01,3. Dollar-neutral, MSE-retuned,610.51
+2025,2025-05-02,3. Dollar-neutral, MSE-retuned,17616.03
+2025,2025-05-05,3. Dollar-neutral, MSE-retuned,1134.11
+2025,2025-05-06,3. Dollar-neutral, MSE-retuned,2801.30
+2025,2025-05-07,3. Dollar-neutral, MSE-retuned,11965.57
+2025,2025-05-08,3. Dollar-neutral, MSE-retuned,68084.96
+2025,2025-05-09,3. Dollar-neutral, MSE-retuned,3104.83
+2025,2025-05-12,3. Dollar-neutral, MSE-retuned,23396.41
+2025,2025-05-13,3. Dollar-neutral, MSE-retuned,25872.10
+2025,2025-05-14,3. Dollar-neutral, MSE-retuned,-24112.33
+2025,2025-05-15,3. Dollar-neutral, MSE-retuned,47649.83
+2025,2025-05-16,3. Dollar-neutral, MSE-retuned,31480.69
+2025,2025-05-19,3. Dollar-neutral, MSE-retuned,33376.30
+2025,2025-05-20,3. Dollar-neutral, MSE-retuned,-914.51
+2025,2025-05-21,3. Dollar-neutral, MSE-retuned,34192.73
+2025,2025-05-22,3. Dollar-neutral, MSE-retuned,5842.34
+2025,2025-05-23,3. Dollar-neutral, MSE-retuned,24908.68
+2025,2025-05-27,3. Dollar-neutral, MSE-retuned,20230.77
+2025,2025-05-28,3. Dollar-neutral, MSE-retuned,8498.25
+2025,2025-05-29,3. Dollar-neutral, MSE-retuned,-22201.04
+2025,2025-05-30,3. Dollar-neutral, MSE-retuned,23406.28
+2025,2025-06-02,3. Dollar-neutral, MSE-retuned,-1210.06
+2025,2025-06-03,3. Dollar-neutral, MSE-retuned,12817.41
+2025,2025-06-04,3. Dollar-neutral, MSE-retuned,32063.29
+2025,2025-06-05,3. Dollar-neutral, MSE-retuned,-11640.54
+2025,2025-06-06,3. Dollar-neutral, MSE-retuned,8627.25
+2025,2025-06-09,3. Dollar-neutral, MSE-retuned,-16739.02
+2025,2025-06-10,3. Dollar-neutral, MSE-retuned,-22779.62
+2025,2025-06-11,3. Dollar-neutral, MSE-retuned,2140.46
+2025,2025-06-12,3. Dollar-neutral, MSE-retuned,18660.19
+2025,2025-06-13,3. Dollar-neutral, MSE-retuned,-42546.48
+2025,2025-06-16,3. Dollar-neutral, MSE-retuned,48372.38
+2025,2025-06-17,3. Dollar-neutral, MSE-retuned,22064.08
+2025,2025-06-18,3. Dollar-neutral, MSE-retuned,14969.40
+2025,2025-06-20,3. Dollar-neutral, MSE-retuned,16642.05
+2025,2025-06-23,3. Dollar-neutral, MSE-retuned,42634.68
+2025,2025-06-24,3. Dollar-neutral, MSE-retuned,13522.24
+2025,2025-06-25,3. Dollar-neutral, MSE-retuned,7425.61
+2025,2025-06-26,3. Dollar-neutral, MSE-retuned,-1920.90
+2025,2025-06-27,3. Dollar-neutral, MSE-retuned,7114.78
+2025,2025-06-30,3. Dollar-neutral, MSE-retuned,20099.09
+2025,2025-07-01,3. Dollar-neutral, MSE-retuned,-2513.09
+2025,2025-07-02,3. Dollar-neutral, MSE-retuned,31228.03
+2025,2025-07-03,3. Dollar-neutral, MSE-retuned,248.69
+2025,2025-07-07,3. Dollar-neutral, MSE-retuned,35665.68
+2025,2025-07-08,3. Dollar-neutral, MSE-retuned,-72791.44
+2025,2025-07-09,3. Dollar-neutral, MSE-retuned,-1831.12
+2025,2025-07-10,3. Dollar-neutral, MSE-retuned,-34918.33
+2025,2025-07-11,3. Dollar-neutral, MSE-retuned,2587.30
+2025,2025-07-14,3. Dollar-neutral, MSE-retuned,69432.15
+2025,2025-07-15,3. Dollar-neutral, MSE-retuned,5325.12
+2025,2025-07-16,3. Dollar-neutral, MSE-retuned,4972.98
+2025,2025-07-17,3. Dollar-neutral, MSE-retuned,9989.26
+2025,2025-07-18,3. Dollar-neutral, MSE-retuned,17584.19
+2025,2025-07-21,3. Dollar-neutral, MSE-retuned,-14379.35
+2025,2025-07-22,3. Dollar-neutral, MSE-retuned,-39594.68
+2025,2025-07-23,3. Dollar-neutral, MSE-retuned,37976.48
+2025,2025-07-24,3. Dollar-neutral, MSE-retuned,-63121.82
+2025,2025-07-25,3. Dollar-neutral, MSE-retuned,12630.01
+2025,2025-07-28,3. Dollar-neutral, MSE-retuned,44118.20
+2025,2025-07-29,3. Dollar-neutral, MSE-retuned,1776.21
+2025,2025-07-30,3. Dollar-neutral, MSE-retuned,-4770.33
+2025,2025-07-31,3. Dollar-neutral, MSE-retuned,26775.11
+2025,2025-08-01,3. Dollar-neutral, MSE-retuned,-1049.64
+2025,2025-08-04,3. Dollar-neutral, MSE-retuned,-768.67
+2025,2025-08-05,3. Dollar-neutral, MSE-retuned,-14106.37
+2025,2025-08-06,3. Dollar-neutral, MSE-retuned,-19275.50
+2025,2025-08-07,3. Dollar-neutral, MSE-retuned,5256.67
+2025,2025-08-08,3. Dollar-neutral, MSE-retuned,-1130.65
+2025,2025-08-11,3. Dollar-neutral, MSE-retuned,-2240.21
+2025,2025-08-12,3. Dollar-neutral, MSE-retuned,22890.08
+2025,2025-08-13,3. Dollar-neutral, MSE-retuned,10777.82
+2025,2025-08-14,3. Dollar-neutral, MSE-retuned,-5260.76
+2025,2025-08-15,3. Dollar-neutral, MSE-retuned,18495.90
+2025,2025-08-18,3. Dollar-neutral, MSE-retuned,18417.50
+2025,2025-08-19,3. Dollar-neutral, MSE-retuned,-72410.25
+2025,2025-08-20,3. Dollar-neutral, MSE-retuned,28268.87
+2025,2025-08-21,3. Dollar-neutral, MSE-retuned,10197.83
+2025,2025-08-22,3. Dollar-neutral, MSE-retuned,13299.08
+2025,2025-08-25,3. Dollar-neutral, MSE-retuned,6036.17
+2025,2025-08-26,3. Dollar-neutral, MSE-retuned,50151.49
+2025,2025-08-27,3. Dollar-neutral, MSE-retuned,-14402.33
+2025,2025-08-28,3. Dollar-neutral, MSE-retuned,44210.68
+2025,2025-08-29,3. Dollar-neutral, MSE-retuned,-23800.84
+2025,2025-09-02,3. Dollar-neutral, MSE-retuned,-482.62
+2025,2025-09-03,3. Dollar-neutral, MSE-retuned,12792.56
+2025,2025-09-04,3. Dollar-neutral, MSE-retuned,37489.72
+2025,2025-09-05,3. Dollar-neutral, MSE-retuned,2669.45
+2025,2025-09-08,3. Dollar-neutral, MSE-retuned,17851.98
+2025,2025-09-09,3. Dollar-neutral, MSE-retuned,8518.63
+2025,2025-09-10,3. Dollar-neutral, MSE-retuned,34958.01
+2025,2025-09-11,3. Dollar-neutral, MSE-retuned,-34230.35
+2025,2025-09-12,3. Dollar-neutral, MSE-retuned,-21796.39
+2025,2025-09-15,3. Dollar-neutral, MSE-retuned,30741.16
+2025,2025-09-16,3. Dollar-neutral, MSE-retuned,-9808.50
+2025,2025-09-17,3. Dollar-neutral, MSE-retuned,-4867.62
+2025,2025-09-18,3. Dollar-neutral, MSE-retuned,10673.91
+2025,2025-09-19,3. Dollar-neutral, MSE-retuned,16926.76
+2025,2025-09-22,3. Dollar-neutral, MSE-retuned,-20461.01
+2025,2025-09-23,3. Dollar-neutral, MSE-retuned,4716.03
+2025,2025-09-24,3. Dollar-neutral, MSE-retuned,-8723.78
+2025,2025-09-25,3. Dollar-neutral, MSE-retuned,-37461.93
+2025,2025-09-26,3. Dollar-neutral, MSE-retuned,-3600.53
+2025,2025-09-29,3. Dollar-neutral, MSE-retuned,33038.25
+2025,2025-09-30,3. Dollar-neutral, MSE-retuned,13143.70
+2025,2025-10-01,3. Dollar-neutral, MSE-retuned,305.79
+2025,2025-10-02,3. Dollar-neutral, MSE-retuned,20184.92
+2025,2025-10-03,3. Dollar-neutral, MSE-retuned,-14651.05
+2025,2025-10-06,3. Dollar-neutral, MSE-retuned,-21517.16
+2025,2025-10-07,3. Dollar-neutral, MSE-retuned,31915.23
+2025,2025-10-08,3. Dollar-neutral, MSE-retuned,-9725.71
+2025,2025-10-09,3. Dollar-neutral, MSE-retuned,-1444.20
+2025,2025-10-10,3. Dollar-neutral, MSE-retuned,-34502.55
+2025,2025-10-13,3. Dollar-neutral, MSE-retuned,59447.58
+2025,2025-10-14,3. Dollar-neutral, MSE-retuned,-18898.56
+2025,2025-10-15,3. Dollar-neutral, MSE-retuned,11050.04
+2025,2025-10-16,3. Dollar-neutral, MSE-retuned,14525.85
+2025,2025-10-17,3. Dollar-neutral, MSE-retuned,291.89
+2025,2025-10-20,3. Dollar-neutral, MSE-retuned,5604.97
+2025,2025-10-21,3. Dollar-neutral, MSE-retuned,-6746.89
+2025,2025-10-22,3. Dollar-neutral, MSE-retuned,-32363.29
+2025,2025-10-23,3. Dollar-neutral, MSE-retuned,69350.47
+2025,2025-10-24,3. Dollar-neutral, MSE-retuned,103983.33
+2025,2025-10-27,3. Dollar-neutral, MSE-retuned,35411.41
+2025,2025-10-28,3. Dollar-neutral, MSE-retuned,8025.78
+2025,2025-10-29,3. Dollar-neutral, MSE-retuned,92472.22
+2025,2025-10-30,3. Dollar-neutral, MSE-retuned,-13844.25
+2025,2025-10-31,3. Dollar-neutral, MSE-retuned,19547.30
+2025,2025-11-03,3. Dollar-neutral, MSE-retuned,964.91
+2025,2025-11-04,3. Dollar-neutral, MSE-retuned,-16170.37
+2025,2025-11-05,3. Dollar-neutral, MSE-retuned,34237.40
+2025,2025-11-06,3. Dollar-neutral, MSE-retuned,-94111.11
+2025,2025-11-07,3. Dollar-neutral, MSE-retuned,18221.22
+2025,2025-11-10,3. Dollar-neutral, MSE-retuned,39605.09
+2025,2025-11-11,3. Dollar-neutral, MSE-retuned,-61058.28
+2025,2025-11-12,3. Dollar-neutral, MSE-retuned,29364.26
+2025,2025-11-13,3. Dollar-neutral, MSE-retuned,-55644.07
+2025,2025-11-14,3. Dollar-neutral, MSE-retuned,20661.18
+2025,2025-11-17,3. Dollar-neutral, MSE-retuned,-15626.61
+2025,2025-11-18,3. Dollar-neutral, MSE-retuned,-58039.14
+2025,2025-11-19,3. Dollar-neutral, MSE-retuned,72845.50
+2025,2025-11-20,3. Dollar-neutral, MSE-retuned,-112780.15
+2025,2025-11-21,3. Dollar-neutral, MSE-retuned,-5553.69
+2025,2025-11-24,3. Dollar-neutral, MSE-retuned,150216.08
+2025,2025-11-25,3. Dollar-neutral, MSE-retuned,-31723.63
+2025,2025-11-26,3. Dollar-neutral, MSE-retuned,58805.21
+2025,2025-11-28,3. Dollar-neutral, MSE-retuned,31208.54
+2025,2025-12-01,3. Dollar-neutral, MSE-retuned,-1064.08
+2025,2025-12-02,3. Dollar-neutral, MSE-retuned,7757.09
+2025,2025-12-03,3. Dollar-neutral, MSE-retuned,-52025.39
+2025,2025-12-04,3. Dollar-neutral, MSE-retuned,15395.87
+2025,2025-12-05,3. Dollar-neutral, MSE-retuned,-14789.06
+2025,2025-12-08,3. Dollar-neutral, MSE-retuned,5332.76
+2025,2025-12-09,3. Dollar-neutral, MSE-retuned,-10151.75
+2025,2025-12-10,3. Dollar-neutral, MSE-retuned,-14529.21
+2025,2025-12-11,3. Dollar-neutral, MSE-retuned,-3103.28
+2025,2025-12-12,3. Dollar-neutral, MSE-retuned,-46455.50
+2025,2025-12-15,3. Dollar-neutral, MSE-retuned,-11405.50
+2025,2025-12-16,3. Dollar-neutral, MSE-retuned,-4460.72
+2025,2025-12-17,3. Dollar-neutral, MSE-retuned,-75402.36
+2025,2025-12-18,3. Dollar-neutral, MSE-retuned,58558.69
+2025,2025-12-19,3. Dollar-neutral, MSE-retuned,83818.21
+2025,2025-12-22,3. Dollar-neutral, MSE-retuned,-755.31
+2025,2025-12-23,3. Dollar-neutral, MSE-retuned,34492.80
+2025,2025-12-24,3. Dollar-neutral, MSE-retuned,-962.15
+2025,2025-12-26,3. Dollar-neutral, MSE-retuned,-2060.16
+2025,2025-12-29,3. Dollar-neutral, MSE-retuned,8468.33
+2025,2025-12-30,3. Dollar-neutral, MSE-retuned,-12805.71
+2025,2025-12-31,3. Dollar-neutral, MSE-retuned,-8277.99
+2025,2025-01-02,5. Beta-neutral, Sharpe-retuned,5168.17
+2025,2025-01-03,5. Beta-neutral, Sharpe-retuned,2228.50
+2025,2025-01-06,5. Beta-neutral, Sharpe-retuned,-13613.96
+2025,2025-01-07,5. Beta-neutral, Sharpe-retuned,-42844.03
+2025,2025-01-08,5. Beta-neutral, Sharpe-retuned,11881.54
+2025,2025-01-10,5. Beta-neutral, Sharpe-retuned,3857.10
+2025,2025-01-13,5. Beta-neutral, Sharpe-retuned,-59889.41
+2025,2025-01-14,5. Beta-neutral, Sharpe-retuned,19771.23
+2025,2025-01-15,5. Beta-neutral, Sharpe-retuned,36827.86
+2025,2025-01-16,5. Beta-neutral, Sharpe-retuned,-3362.86
+2025,2025-01-17,5. Beta-neutral, Sharpe-retuned,43458.13
+2025,2025-01-21,5. Beta-neutral, Sharpe-retuned,48584.73
+2025,2025-01-22,5. Beta-neutral, Sharpe-retuned,2227.52
+2025,2025-01-23,5. Beta-neutral, Sharpe-retuned,27775.45
+2025,2025-01-24,5. Beta-neutral, Sharpe-retuned,5306.16
+2025,2025-01-27,5. Beta-neutral, Sharpe-retuned,-191216.27
+2025,2025-01-28,5. Beta-neutral, Sharpe-retuned,82180.55
+2025,2025-01-29,5. Beta-neutral, Sharpe-retuned,86839.02
+2025,2025-01-30,5. Beta-neutral, Sharpe-retuned,-3176.41
+2025,2025-01-31,5. Beta-neutral, Sharpe-retuned,36272.42
+2025,2025-02-03,5. Beta-neutral, Sharpe-retuned,-13791.71
+2025,2025-02-04,5. Beta-neutral, Sharpe-retuned,10344.32
+2025,2025-02-05,5. Beta-neutral, Sharpe-retuned,70055.31
+2025,2025-02-06,5. Beta-neutral, Sharpe-retuned,25990.44
+2025,2025-02-07,5. Beta-neutral, Sharpe-retuned,23012.03
+2025,2025-02-10,5. Beta-neutral, Sharpe-retuned,14625.25
+2025,2025-02-11,5. Beta-neutral, Sharpe-retuned,-70450.08
+2025,2025-02-12,5. Beta-neutral, Sharpe-retuned,343.39
+2025,2025-02-13,5. Beta-neutral, Sharpe-retuned,3814.02
+2025,2025-02-14,5. Beta-neutral, Sharpe-retuned,26619.27
+2025,2025-02-18,5. Beta-neutral, Sharpe-retuned,-25193.52
+2025,2025-02-19,5. Beta-neutral, Sharpe-retuned,-68441.54
+2025,2025-02-20,5. Beta-neutral, Sharpe-retuned,-69190.14
+2025,2025-02-21,5. Beta-neutral, Sharpe-retuned,-105313.11
+2025,2025-02-24,5. Beta-neutral, Sharpe-retuned,-60287.26
+2025,2025-02-25,5. Beta-neutral, Sharpe-retuned,-96965.00
+2025,2025-02-26,5. Beta-neutral, Sharpe-retuned,151509.45
+2025,2025-02-27,5. Beta-neutral, Sharpe-retuned,-55662.81
+2025,2025-02-28,5. Beta-neutral, Sharpe-retuned,-8062.81
+2025,2025-03-03,5. Beta-neutral, Sharpe-retuned,-12649.52
+2025,2025-03-04,5. Beta-neutral, Sharpe-retuned,34524.18
+2025,2025-03-05,5. Beta-neutral, Sharpe-retuned,10296.97
+2025,2025-03-06,5. Beta-neutral, Sharpe-retuned,-162635.96
+2025,2025-03-07,5. Beta-neutral, Sharpe-retuned,-107849.17
+2025,2025-03-10,5. Beta-neutral, Sharpe-retuned,-199825.05
+2025,2025-03-11,5. Beta-neutral, Sharpe-retuned,205615.81
+2025,2025-03-12,5. Beta-neutral, Sharpe-retuned,130626.14
+2025,2025-03-13,5. Beta-neutral, Sharpe-retuned,-98074.50
+2025,2025-03-14,5. Beta-neutral, Sharpe-retuned,54232.76
+2025,2025-03-17,5. Beta-neutral, Sharpe-retuned,-10773.22
+2025,2025-03-18,5. Beta-neutral, Sharpe-retuned,-42103.75
+2025,2025-03-19,5. Beta-neutral, Sharpe-retuned,34030.17
+2025,2025-03-20,5. Beta-neutral, Sharpe-retuned,-14215.98
+2025,2025-03-21,5. Beta-neutral, Sharpe-retuned,46464.35
+2025,2025-03-24,5. Beta-neutral, Sharpe-retuned,5300.57
+2025,2025-03-25,5. Beta-neutral, Sharpe-retuned,16033.35
+2025,2025-03-26,5. Beta-neutral, Sharpe-retuned,39419.28
+2025,2025-03-27,5. Beta-neutral, Sharpe-retuned,-32579.95
+2025,2025-03-28,5. Beta-neutral, Sharpe-retuned,-5327.40
+2025,2025-03-31,5. Beta-neutral, Sharpe-retuned,-59272.84
+2025,2025-04-01,5. Beta-neutral, Sharpe-retuned,-1046.06
+2025,2025-04-02,5. Beta-neutral, Sharpe-retuned,48430.33
+2025,2025-04-03,5. Beta-neutral, Sharpe-retuned,42117.61
+2025,2025-04-04,5. Beta-neutral, Sharpe-retuned,71420.23
+2025,2025-04-07,5. Beta-neutral, Sharpe-retuned,125966.31
+2025,2025-04-08,5. Beta-neutral, Sharpe-retuned,4751.87
+2025,2025-04-09,5. Beta-neutral, Sharpe-retuned,13807.31
+2025,2025-04-10,5. Beta-neutral, Sharpe-retuned,-120419.18
+2025,2025-04-11,5. Beta-neutral, Sharpe-retuned,1912.18
+2025,2025-04-14,5. Beta-neutral, Sharpe-retuned,16525.23
+2025,2025-04-15,5. Beta-neutral, Sharpe-retuned,46533.95
+2025,2025-04-16,5. Beta-neutral, Sharpe-retuned,3018.77
+2025,2025-04-17,5. Beta-neutral, Sharpe-retuned,-10392.79
+2025,2025-04-21,5. Beta-neutral, Sharpe-retuned,-3577.74
+2025,2025-04-22,5. Beta-neutral, Sharpe-retuned,34445.75
+2025,2025-04-23,5. Beta-neutral, Sharpe-retuned,125665.07
+2025,2025-04-24,5. Beta-neutral, Sharpe-retuned,-9571.76
+2025,2025-04-25,5. Beta-neutral, Sharpe-retuned,24591.29
+2025,2025-04-28,5. Beta-neutral, Sharpe-retuned,30930.78
+2025,2025-04-29,5. Beta-neutral, Sharpe-retuned,-19298.22
+2025,2025-04-30,5. Beta-neutral, Sharpe-retuned,11055.07
+2025,2025-05-01,5. Beta-neutral, Sharpe-retuned,-2961.41
+2025,2025-05-02,5. Beta-neutral, Sharpe-retuned,14156.61
+2025,2025-05-05,5. Beta-neutral, Sharpe-retuned,-17439.15
+2025,2025-05-06,5. Beta-neutral, Sharpe-retuned,2542.69
+2025,2025-05-07,5. Beta-neutral, Sharpe-retuned,16932.14
+2025,2025-05-08,5. Beta-neutral, Sharpe-retuned,32726.33
+2025,2025-05-09,5. Beta-neutral, Sharpe-retuned,-23375.60
+2025,2025-05-12,5. Beta-neutral, Sharpe-retuned,-12733.66
+2025,2025-05-13,5. Beta-neutral, Sharpe-retuned,-42733.85
+2025,2025-05-14,5. Beta-neutral, Sharpe-retuned,-4567.66
+2025,2025-05-15,5. Beta-neutral, Sharpe-retuned,83077.91
+2025,2025-05-16,5. Beta-neutral, Sharpe-retuned,7323.57
+2025,2025-05-19,5. Beta-neutral, Sharpe-retuned,14358.88
+2025,2025-05-20,5. Beta-neutral, Sharpe-retuned,1272.52
+2025,2025-05-21,5. Beta-neutral, Sharpe-retuned,8811.36
+2025,2025-05-22,5. Beta-neutral, Sharpe-retuned,-1049.13
+2025,2025-05-23,5. Beta-neutral, Sharpe-retuned,4085.55
+2025,2025-05-27,5. Beta-neutral, Sharpe-retuned,-27909.45
+2025,2025-05-28,5. Beta-neutral, Sharpe-retuned,12218.44
+2025,2025-05-29,5. Beta-neutral, Sharpe-retuned,-31582.31
+2025,2025-05-30,5. Beta-neutral, Sharpe-retuned,42953.08
+2025,2025-06-02,5. Beta-neutral, Sharpe-retuned,-156.95
+2025,2025-06-03,5. Beta-neutral, Sharpe-retuned,-11295.24
+2025,2025-06-04,5. Beta-neutral, Sharpe-retuned,8167.23
+2025,2025-06-05,5. Beta-neutral, Sharpe-retuned,3646.63
+2025,2025-06-06,5. Beta-neutral, Sharpe-retuned,2926.35
+2025,2025-06-09,5. Beta-neutral, Sharpe-retuned,-40856.57
+2025,2025-06-10,5. Beta-neutral, Sharpe-retuned,-104159.22
+2025,2025-06-11,5. Beta-neutral, Sharpe-retuned,48101.39
+2025,2025-06-12,5. Beta-neutral, Sharpe-retuned,1147.97
+2025,2025-06-13,5. Beta-neutral, Sharpe-retuned,-71934.63
+2025,2025-06-16,5. Beta-neutral, Sharpe-retuned,94706.19
+2025,2025-06-17,5. Beta-neutral, Sharpe-retuned,-11658.57
+2025,2025-06-18,5. Beta-neutral, Sharpe-retuned,11462.38
+2025,2025-06-20,5. Beta-neutral, Sharpe-retuned,19020.68
+2025,2025-06-23,5. Beta-neutral, Sharpe-retuned,17221.60
+2025,2025-06-24,5. Beta-neutral, Sharpe-retuned,43081.03
+2025,2025-06-25,5. Beta-neutral, Sharpe-retuned,-31169.87
+2025,2025-06-26,5. Beta-neutral, Sharpe-retuned,320.90
+2025,2025-06-27,5. Beta-neutral, Sharpe-retuned,24724.67
+2025,2025-06-30,5. Beta-neutral, Sharpe-retuned,79038.73
+2025,2025-07-01,5. Beta-neutral, Sharpe-retuned,4191.25
+2025,2025-07-02,5. Beta-neutral, Sharpe-retuned,32815.07
+2025,2025-07-03,5. Beta-neutral, Sharpe-retuned,35383.23
+2025,2025-07-07,5. Beta-neutral, Sharpe-retuned,45723.03
+2025,2025-07-08,5. Beta-neutral, Sharpe-retuned,-51207.08
+2025,2025-07-09,5. Beta-neutral, Sharpe-retuned,28718.57
+2025,2025-07-10,5. Beta-neutral, Sharpe-retuned,-59830.47
+2025,2025-07-11,5. Beta-neutral, Sharpe-retuned,13995.99
+2025,2025-07-14,5. Beta-neutral, Sharpe-retuned,100511.10
+2025,2025-07-15,5. Beta-neutral, Sharpe-retuned,49192.76
+2025,2025-07-16,5. Beta-neutral, Sharpe-retuned,10926.32
+2025,2025-07-17,5. Beta-neutral, Sharpe-retuned,21048.59
+2025,2025-07-18,5. Beta-neutral, Sharpe-retuned,36696.96
+2025,2025-07-21,5. Beta-neutral, Sharpe-retuned,986.61
+2025,2025-07-22,5. Beta-neutral, Sharpe-retuned,-72151.36
+2025,2025-07-23,5. Beta-neutral, Sharpe-retuned,89218.23
+2025,2025-07-24,5. Beta-neutral, Sharpe-retuned,2426.33
+2025,2025-07-25,5. Beta-neutral, Sharpe-retuned,24105.06
+2025,2025-07-28,5. Beta-neutral, Sharpe-retuned,29755.39
+2025,2025-07-29,5. Beta-neutral, Sharpe-retuned,-6448.75
+2025,2025-07-30,5. Beta-neutral, Sharpe-retuned,-18655.33
+2025,2025-07-31,5. Beta-neutral, Sharpe-retuned,99145.89
+2025,2025-08-01,5. Beta-neutral, Sharpe-retuned,1719.88
+2025,2025-08-04,5. Beta-neutral, Sharpe-retuned,-7772.75
+2025,2025-08-05,5. Beta-neutral, Sharpe-retuned,11725.21
+2025,2025-08-06,5. Beta-neutral, Sharpe-retuned,-25457.29
+2025,2025-08-07,5. Beta-neutral, Sharpe-retuned,-31606.28
+2025,2025-08-08,5. Beta-neutral, Sharpe-retuned,12150.20
+2025,2025-08-11,5. Beta-neutral, Sharpe-retuned,11534.98
+2025,2025-08-12,5. Beta-neutral, Sharpe-retuned,24954.10
+2025,2025-08-13,5. Beta-neutral, Sharpe-retuned,-76109.73
+2025,2025-08-14,5. Beta-neutral, Sharpe-retuned,-8992.47
+2025,2025-08-15,5. Beta-neutral, Sharpe-retuned,16177.95
+2025,2025-08-18,5. Beta-neutral, Sharpe-retuned,20019.02
+2025,2025-08-19,5. Beta-neutral, Sharpe-retuned,-90856.55
+2025,2025-08-20,5. Beta-neutral, Sharpe-retuned,10061.36
+2025,2025-08-21,5. Beta-neutral, Sharpe-retuned,21441.72
+2025,2025-08-22,5. Beta-neutral, Sharpe-retuned,22147.30
+2025,2025-08-25,5. Beta-neutral, Sharpe-retuned,8597.67
+2025,2025-08-26,5. Beta-neutral, Sharpe-retuned,53231.93
+2025,2025-08-27,5. Beta-neutral, Sharpe-retuned,6795.46
+2025,2025-08-28,5. Beta-neutral, Sharpe-retuned,24235.72
+2025,2025-08-29,5. Beta-neutral, Sharpe-retuned,3228.47
+2025,2025-09-02,5. Beta-neutral, Sharpe-retuned,1788.52
+2025,2025-09-03,5. Beta-neutral, Sharpe-retuned,39659.10
+2025,2025-09-04,5. Beta-neutral, Sharpe-retuned,82321.70
+2025,2025-09-05,5. Beta-neutral, Sharpe-retuned,14836.37
+2025,2025-09-08,5. Beta-neutral, Sharpe-retuned,19757.04
+2025,2025-09-09,5. Beta-neutral, Sharpe-retuned,45130.34
+2025,2025-09-10,5. Beta-neutral, Sharpe-retuned,96884.83
+2025,2025-09-11,5. Beta-neutral, Sharpe-retuned,-70140.59
+2025,2025-09-12,5. Beta-neutral, Sharpe-retuned,-3657.62
+2025,2025-09-15,5. Beta-neutral, Sharpe-retuned,29468.59
+2025,2025-09-16,5. Beta-neutral, Sharpe-retuned,5552.63
+2025,2025-09-17,5. Beta-neutral, Sharpe-retuned,-235.67
+2025,2025-09-18,5. Beta-neutral, Sharpe-retuned,20750.96
+2025,2025-09-19,5. Beta-neutral, Sharpe-retuned,22830.26
+2025,2025-09-22,5. Beta-neutral, Sharpe-retuned,-31455.75
+2025,2025-09-23,5. Beta-neutral, Sharpe-retuned,32750.96
+2025,2025-09-24,5. Beta-neutral, Sharpe-retuned,-92016.97
+2025,2025-09-25,5. Beta-neutral, Sharpe-retuned,-47176.75
+2025,2025-09-26,5. Beta-neutral, Sharpe-retuned,-7322.70
+2025,2025-09-29,5. Beta-neutral, Sharpe-retuned,33723.14
+2025,2025-09-30,5. Beta-neutral, Sharpe-retuned,17532.17
+2025,2025-10-01,5. Beta-neutral, Sharpe-retuned,-7952.96
+2025,2025-10-02,5. Beta-neutral, Sharpe-retuned,3655.76
+2025,2025-10-03,5. Beta-neutral, Sharpe-retuned,-25190.93
+2025,2025-10-06,5. Beta-neutral, Sharpe-retuned,-34225.20
+2025,2025-10-07,5. Beta-neutral, Sharpe-retuned,14623.95
+2025,2025-10-08,5. Beta-neutral, Sharpe-retuned,20004.67
+2025,2025-10-09,5. Beta-neutral, Sharpe-retuned,-15426.99
+2025,2025-10-10,5. Beta-neutral, Sharpe-retuned,-16185.45
+2025,2025-10-13,5. Beta-neutral, Sharpe-retuned,122615.25
+2025,2025-10-14,5. Beta-neutral, Sharpe-retuned,-16782.41
+2025,2025-10-15,5. Beta-neutral, Sharpe-retuned,12930.88
+2025,2025-10-16,5. Beta-neutral, Sharpe-retuned,9058.38
+2025,2025-10-17,5. Beta-neutral, Sharpe-retuned,-8152.01
+2025,2025-10-20,5. Beta-neutral, Sharpe-retuned,-6323.44
+2025,2025-10-21,5. Beta-neutral, Sharpe-retuned,-8888.93
+2025,2025-10-22,5. Beta-neutral, Sharpe-retuned,-35931.40
+2025,2025-10-23,5. Beta-neutral, Sharpe-retuned,95589.52
+2025,2025-10-24,5. Beta-neutral, Sharpe-retuned,85855.40
+2025,2025-10-27,5. Beta-neutral, Sharpe-retuned,42643.27
+2025,2025-10-28,5. Beta-neutral, Sharpe-retuned,-34919.85
+2025,2025-10-29,5. Beta-neutral, Sharpe-retuned,10433.13
+2025,2025-10-30,5. Beta-neutral, Sharpe-retuned,40078.28
+2025,2025-10-31,5. Beta-neutral, Sharpe-retuned,32553.54
+2025,2025-11-03,5. Beta-neutral, Sharpe-retuned,-991.72
+2025,2025-11-04,5. Beta-neutral, Sharpe-retuned,-22462.90
+2025,2025-11-05,5. Beta-neutral, Sharpe-retuned,33357.45
+2025,2025-11-06,5. Beta-neutral, Sharpe-retuned,-67966.42
+2025,2025-11-07,5. Beta-neutral, Sharpe-retuned,35746.26
+2025,2025-11-10,5. Beta-neutral, Sharpe-retuned,52023.77
+2025,2025-11-11,5. Beta-neutral, Sharpe-retuned,-91449.68
+2025,2025-11-12,5. Beta-neutral, Sharpe-retuned,39959.97
+2025,2025-11-13,5. Beta-neutral, Sharpe-retuned,-75164.90
+2025,2025-11-14,5. Beta-neutral, Sharpe-retuned,32882.12
+2025,2025-11-17,5. Beta-neutral, Sharpe-retuned,34966.92
+2025,2025-11-18,5. Beta-neutral, Sharpe-retuned,-27498.39
+2025,2025-11-19,5. Beta-neutral, Sharpe-retuned,105572.29
+2025,2025-11-20,5. Beta-neutral, Sharpe-retuned,-34174.48
+2025,2025-11-21,5. Beta-neutral, Sharpe-retuned,-28008.40
+2025,2025-11-24,5. Beta-neutral, Sharpe-retuned,133057.00
+2025,2025-11-25,5. Beta-neutral, Sharpe-retuned,-83600.60
+2025,2025-11-26,5. Beta-neutral, Sharpe-retuned,71411.56
+2025,2025-11-28,5. Beta-neutral, Sharpe-retuned,-191.71
+2025,2025-12-01,5. Beta-neutral, Sharpe-retuned,-5610.41
+2025,2025-12-02,5. Beta-neutral, Sharpe-retuned,11322.35
+2025,2025-12-03,5. Beta-neutral, Sharpe-retuned,-100892.08
+2025,2025-12-04,5. Beta-neutral, Sharpe-retuned,42781.05
+2025,2025-12-05,5. Beta-neutral, Sharpe-retuned,-41581.45
+2025,2025-12-08,5. Beta-neutral, Sharpe-retuned,82297.43
+2025,2025-12-09,5. Beta-neutral, Sharpe-retuned,16395.45
+2025,2025-12-10,5. Beta-neutral, Sharpe-retuned,-12001.08
+2025,2025-12-11,5. Beta-neutral, Sharpe-retuned,-26703.89
+2025,2025-12-12,5. Beta-neutral, Sharpe-retuned,-60415.50
+2025,2025-12-15,5. Beta-neutral, Sharpe-retuned,-14051.02
+2025,2025-12-16,5. Beta-neutral, Sharpe-retuned,-30165.75
+2025,2025-12-17,5. Beta-neutral, Sharpe-retuned,-100725.40
+2025,2025-12-18,5. Beta-neutral, Sharpe-retuned,71940.43
+2025,2025-12-19,5. Beta-neutral, Sharpe-retuned,110947.76
+2025,2025-12-22,5. Beta-neutral, Sharpe-retuned,-19570.74
+2025,2025-12-23,5. Beta-neutral, Sharpe-retuned,51046.45
+2025,2025-12-24,5. Beta-neutral, Sharpe-retuned,16433.21
+2025,2025-12-26,5. Beta-neutral, Sharpe-retuned,-3486.54
+2025,2025-12-29,5. Beta-neutral, Sharpe-retuned,-8665.57
+2025,2025-12-30,5. Beta-neutral, Sharpe-retuned,-8912.99
+2025,2025-12-31,5. Beta-neutral, Sharpe-retuned,-9730.12
+2025,2025-01-02,6. Beta-neutral, MSE-retuned,6860.39
+2025,2025-01-03,6. Beta-neutral, MSE-retuned,3393.95
+2025,2025-01-06,6. Beta-neutral, MSE-retuned,-3511.05
+2025,2025-01-07,6. Beta-neutral, MSE-retuned,23001.46
+2025,2025-01-08,6. Beta-neutral, MSE-retuned,24450.66
+2025,2025-01-10,6. Beta-neutral, MSE-retuned,31391.30
+2025,2025-01-13,6. Beta-neutral, MSE-retuned,-61156.67
+2025,2025-01-14,6. Beta-neutral, MSE-retuned,9962.86
+2025,2025-01-15,6. Beta-neutral, MSE-retuned,15259.41
+2025,2025-01-16,6. Beta-neutral, MSE-retuned,8897.73
+2025,2025-01-17,6. Beta-neutral, MSE-retuned,20265.58
+2025,2025-01-21,6. Beta-neutral, MSE-retuned,65076.58
+2025,2025-01-22,6. Beta-neutral, MSE-retuned,17871.40
+2025,2025-01-23,6. Beta-neutral, MSE-retuned,14513.18
+2025,2025-01-24,6. Beta-neutral, MSE-retuned,9482.28
+2025,2025-01-27,6. Beta-neutral, MSE-retuned,-50581.17
+2025,2025-01-28,6. Beta-neutral, MSE-retuned,36397.23
+2025,2025-01-29,6. Beta-neutral, MSE-retuned,49587.01
+2025,2025-01-30,6. Beta-neutral, MSE-retuned,-15580.80
+2025,2025-01-31,6. Beta-neutral, MSE-retuned,4914.45
+2025,2025-02-03,6. Beta-neutral, MSE-retuned,-6175.88
+2025,2025-02-04,6. Beta-neutral, MSE-retuned,8600.88
+2025,2025-02-05,6. Beta-neutral, MSE-retuned,33654.43
+2025,2025-02-06,6. Beta-neutral, MSE-retuned,63787.82
+2025,2025-02-07,6. Beta-neutral, MSE-retuned,58750.63
+2025,2025-02-10,6. Beta-neutral, MSE-retuned,17907.16
+2025,2025-02-11,6. Beta-neutral, MSE-retuned,-65620.64
+2025,2025-02-12,6. Beta-neutral, MSE-retuned,296.34
+2025,2025-02-13,6. Beta-neutral, MSE-retuned,13949.07
+2025,2025-02-14,6. Beta-neutral, MSE-retuned,3655.01
+2025,2025-02-18,6. Beta-neutral, MSE-retuned,25.52
+2025,2025-02-19,6. Beta-neutral, MSE-retuned,-60570.27
+2025,2025-02-20,6. Beta-neutral, MSE-retuned,-59933.63
+2025,2025-02-21,6. Beta-neutral, MSE-retuned,-82771.05
+2025,2025-02-24,6. Beta-neutral, MSE-retuned,-55183.36
+2025,2025-02-25,6. Beta-neutral, MSE-retuned,-66189.99
+2025,2025-02-26,6. Beta-neutral, MSE-retuned,165426.07
+2025,2025-02-27,6. Beta-neutral, MSE-retuned,-11464.58
+2025,2025-02-28,6. Beta-neutral, MSE-retuned,17329.02
+2025,2025-03-03,6. Beta-neutral, MSE-retuned,-7443.13
+2025,2025-03-04,6. Beta-neutral, MSE-retuned,-6.51
+2025,2025-03-05,6. Beta-neutral, MSE-retuned,-24912.98
+2025,2025-03-06,6. Beta-neutral, MSE-retuned,-150996.03
+2025,2025-03-07,6. Beta-neutral, MSE-retuned,-57085.45
+2025,2025-03-10,6. Beta-neutral, MSE-retuned,-190238.09
+2025,2025-03-11,6. Beta-neutral, MSE-retuned,185499.38
+2025,2025-03-12,6. Beta-neutral, MSE-retuned,134721.05
+2025,2025-03-13,6. Beta-neutral, MSE-retuned,-49296.26
+2025,2025-03-14,6. Beta-neutral, MSE-retuned,57496.40
+2025,2025-03-17,6. Beta-neutral, MSE-retuned,117.37
+2025,2025-03-18,6. Beta-neutral, MSE-retuned,-52779.57
+2025,2025-03-19,6. Beta-neutral, MSE-retuned,72309.98
+2025,2025-03-20,6. Beta-neutral, MSE-retuned,19243.50
+2025,2025-03-21,6. Beta-neutral, MSE-retuned,7593.47
+2025,2025-03-24,6. Beta-neutral, MSE-retuned,39458.69
+2025,2025-03-25,6. Beta-neutral, MSE-retuned,6572.80
+2025,2025-03-26,6. Beta-neutral, MSE-retuned,-55080.65
+2025,2025-03-27,6. Beta-neutral, MSE-retuned,-59279.57
+2025,2025-03-28,6. Beta-neutral, MSE-retuned,4547.34
+2025,2025-03-31,6. Beta-neutral, MSE-retuned,-48471.09
+2025,2025-04-01,6. Beta-neutral, MSE-retuned,-4618.79
+2025,2025-04-02,6. Beta-neutral, MSE-retuned,-10787.10
+2025,2025-04-03,6. Beta-neutral, MSE-retuned,108890.68
+2025,2025-04-04,6. Beta-neutral, MSE-retuned,-14689.79
+2025,2025-04-07,6. Beta-neutral, MSE-retuned,119832.12
+2025,2025-04-08,6. Beta-neutral, MSE-retuned,65664.61
+2025,2025-04-09,6. Beta-neutral, MSE-retuned,201094.54
+2025,2025-04-10,6. Beta-neutral, MSE-retuned,-173425.13
+2025,2025-04-11,6. Beta-neutral, MSE-retuned,-29649.10
+2025,2025-04-14,6. Beta-neutral, MSE-retuned,-18696.81
+2025,2025-04-15,6. Beta-neutral, MSE-retuned,51246.40
+2025,2025-04-16,6. Beta-neutral, MSE-retuned,4384.90
+2025,2025-04-17,6. Beta-neutral, MSE-retuned,-23091.53
+2025,2025-04-21,6. Beta-neutral, MSE-retuned,28813.76
+2025,2025-04-22,6. Beta-neutral, MSE-retuned,30304.54
+2025,2025-04-23,6. Beta-neutral, MSE-retuned,109490.99
+2025,2025-04-24,6. Beta-neutral, MSE-retuned,-1160.31
+2025,2025-04-25,6. Beta-neutral, MSE-retuned,22719.75
+2025,2025-04-28,6. Beta-neutral, MSE-retuned,12064.80
+2025,2025-04-29,6. Beta-neutral, MSE-retuned,35149.03
+2025,2025-04-30,6. Beta-neutral, MSE-retuned,-18037.72
+2025,2025-05-01,6. Beta-neutral, MSE-retuned,11780.80
+2025,2025-05-02,6. Beta-neutral, MSE-retuned,17953.93
+2025,2025-05-05,6. Beta-neutral, MSE-retuned,26712.34
+2025,2025-05-06,6. Beta-neutral, MSE-retuned,-261.42
+2025,2025-05-07,6. Beta-neutral, MSE-retuned,-15039.57
+2025,2025-05-08,6. Beta-neutral, MSE-retuned,67599.18
+2025,2025-05-09,6. Beta-neutral, MSE-retuned,10126.08
+2025,2025-05-12,6. Beta-neutral, MSE-retuned,-729.59
+2025,2025-05-13,6. Beta-neutral, MSE-retuned,85001.18
+2025,2025-05-14,6. Beta-neutral, MSE-retuned,-30200.79
+2025,2025-05-15,6. Beta-neutral, MSE-retuned,-9469.54
+2025,2025-05-16,6. Beta-neutral, MSE-retuned,11417.35
+2025,2025-05-19,6. Beta-neutral, MSE-retuned,39584.60
+2025,2025-05-20,6. Beta-neutral, MSE-retuned,-35491.73
+2025,2025-05-21,6. Beta-neutral, MSE-retuned,72962.14
+2025,2025-05-22,6. Beta-neutral, MSE-retuned,80866.50
+2025,2025-05-23,6. Beta-neutral, MSE-retuned,4344.54
+2025,2025-05-27,6. Beta-neutral, MSE-retuned,-2507.44
+2025,2025-05-28,6. Beta-neutral, MSE-retuned,16085.51
+2025,2025-05-29,6. Beta-neutral, MSE-retuned,-54812.51
+2025,2025-05-30,6. Beta-neutral, MSE-retuned,41366.19
+2025,2025-06-02,6. Beta-neutral, MSE-retuned,1470.92
+2025,2025-06-03,6. Beta-neutral, MSE-retuned,-37394.59
+2025,2025-06-04,6. Beta-neutral, MSE-retuned,52334.81
+2025,2025-06-05,6. Beta-neutral, MSE-retuned,-6292.40
+2025,2025-06-06,6. Beta-neutral, MSE-retuned,5396.01
+2025,2025-06-09,6. Beta-neutral, MSE-retuned,35344.62
+2025,2025-06-10,6. Beta-neutral, MSE-retuned,-59758.59
+2025,2025-06-11,6. Beta-neutral, MSE-retuned,31368.61
+2025,2025-06-12,6. Beta-neutral, MSE-retuned,21758.94
+2025,2025-06-13,6. Beta-neutral, MSE-retuned,-35999.17
+2025,2025-06-16,6. Beta-neutral, MSE-retuned,36276.23
+2025,2025-06-17,6. Beta-neutral, MSE-retuned,86847.99
+2025,2025-06-18,6. Beta-neutral, MSE-retuned,22053.75
+2025,2025-06-20,6. Beta-neutral, MSE-retuned,24199.22
+2025,2025-06-23,6. Beta-neutral, MSE-retuned,50523.98
+2025,2025-06-24,6. Beta-neutral, MSE-retuned,-25745.38
+2025,2025-06-25,6. Beta-neutral, MSE-retuned,-991.37
+2025,2025-06-26,6. Beta-neutral, MSE-retuned,-15074.29
+2025,2025-06-27,6. Beta-neutral, MSE-retuned,37227.04
+2025,2025-06-30,6. Beta-neutral, MSE-retuned,60755.52
+2025,2025-07-01,6. Beta-neutral, MSE-retuned,-2549.20
+2025,2025-07-02,6. Beta-neutral, MSE-retuned,77337.69
+2025,2025-07-03,6. Beta-neutral, MSE-retuned,-14823.42
+2025,2025-07-07,6. Beta-neutral, MSE-retuned,50768.35
+2025,2025-07-08,6. Beta-neutral, MSE-retuned,-81733.77
+2025,2025-07-09,6. Beta-neutral, MSE-retuned,-24517.02
+2025,2025-07-10,6. Beta-neutral, MSE-retuned,-60917.18
+2025,2025-07-11,6. Beta-neutral, MSE-retuned,-23270.73
+2025,2025-07-14,6. Beta-neutral, MSE-retuned,82884.33
+2025,2025-07-15,6. Beta-neutral, MSE-retuned,17104.77
+2025,2025-07-16,6. Beta-neutral, MSE-retuned,-2621.98
+2025,2025-07-17,6. Beta-neutral, MSE-retuned,16839.88
+2025,2025-07-18,6. Beta-neutral, MSE-retuned,18222.61
+2025,2025-07-21,6. Beta-neutral, MSE-retuned,-7326.64
+2025,2025-07-22,6. Beta-neutral, MSE-retuned,-74943.15
+2025,2025-07-23,6. Beta-neutral, MSE-retuned,7637.64
+2025,2025-07-24,6. Beta-neutral, MSE-retuned,34071.05
+2025,2025-07-25,6. Beta-neutral, MSE-retuned,17600.24
+2025,2025-07-28,6. Beta-neutral, MSE-retuned,62198.67
+2025,2025-07-29,6. Beta-neutral, MSE-retuned,3596.21
+2025,2025-07-30,6. Beta-neutral, MSE-retuned,-41461.28
+2025,2025-07-31,6. Beta-neutral, MSE-retuned,23456.69
+2025,2025-08-01,6. Beta-neutral, MSE-retuned,-7382.21
+2025,2025-08-04,6. Beta-neutral, MSE-retuned,-15271.81
+2025,2025-08-05,6. Beta-neutral, MSE-retuned,-15002.40
+2025,2025-08-06,6. Beta-neutral, MSE-retuned,-8586.87
+2025,2025-08-07,6. Beta-neutral, MSE-retuned,4677.05
+2025,2025-08-08,6. Beta-neutral, MSE-retuned,12647.00
+2025,2025-08-11,6. Beta-neutral, MSE-retuned,-1893.22
+2025,2025-08-12,6. Beta-neutral, MSE-retuned,37855.06
+2025,2025-08-13,6. Beta-neutral, MSE-retuned,-13409.12
+2025,2025-08-14,6. Beta-neutral, MSE-retuned,13396.17
+2025,2025-08-15,6. Beta-neutral, MSE-retuned,-29847.55
+2025,2025-08-18,6. Beta-neutral, MSE-retuned,30653.66
+2025,2025-08-19,6. Beta-neutral, MSE-retuned,-130290.09
+2025,2025-08-20,6. Beta-neutral, MSE-retuned,51154.15
+2025,2025-08-21,6. Beta-neutral, MSE-retuned,32209.59
+2025,2025-08-22,6. Beta-neutral, MSE-retuned,53816.27
+2025,2025-08-25,6. Beta-neutral, MSE-retuned,19025.90
+2025,2025-08-26,6. Beta-neutral, MSE-retuned,45816.87
+2025,2025-08-27,6. Beta-neutral, MSE-retuned,-2111.92
+2025,2025-08-28,6. Beta-neutral, MSE-retuned,50391.19
+2025,2025-08-29,6. Beta-neutral, MSE-retuned,10498.92
+2025,2025-09-02,6. Beta-neutral, MSE-retuned,793.65
+2025,2025-09-03,6. Beta-neutral, MSE-retuned,35395.22
+2025,2025-09-04,6. Beta-neutral, MSE-retuned,3251.36
+2025,2025-09-05,6. Beta-neutral, MSE-retuned,37276.16
+2025,2025-09-08,6. Beta-neutral, MSE-retuned,-13909.16
+2025,2025-09-09,6. Beta-neutral, MSE-retuned,-22363.25
+2025,2025-09-10,6. Beta-neutral, MSE-retuned,30327.98
+2025,2025-09-11,6. Beta-neutral, MSE-retuned,-45789.59
+2025,2025-09-12,6. Beta-neutral, MSE-retuned,-20435.68
+2025,2025-09-15,6. Beta-neutral, MSE-retuned,48105.45
+2025,2025-09-16,6. Beta-neutral, MSE-retuned,-37180.53
+2025,2025-09-17,6. Beta-neutral, MSE-retuned,-617.71
+2025,2025-09-18,6. Beta-neutral, MSE-retuned,64070.19
+2025,2025-09-19,6. Beta-neutral, MSE-retuned,21980.07
+2025,2025-09-22,6. Beta-neutral, MSE-retuned,-37891.55
+2025,2025-09-23,6. Beta-neutral, MSE-retuned,25526.09
+2025,2025-09-24,6. Beta-neutral, MSE-retuned,-17284.72
+2025,2025-09-25,6. Beta-neutral, MSE-retuned,-42589.14
+2025,2025-09-26,6. Beta-neutral, MSE-retuned,-6216.46
+2025,2025-09-29,6. Beta-neutral, MSE-retuned,87561.53
+2025,2025-09-30,6. Beta-neutral, MSE-retuned,33539.41
+2025,2025-10-01,6. Beta-neutral, MSE-retuned,6267.47
+2025,2025-10-02,6. Beta-neutral, MSE-retuned,23189.13
+2025,2025-10-03,6. Beta-neutral, MSE-retuned,-22464.74
+2025,2025-10-06,6. Beta-neutral, MSE-retuned,-50675.80
+2025,2025-10-07,6. Beta-neutral, MSE-retuned,22674.16
+2025,2025-10-08,6. Beta-neutral, MSE-retuned,22645.54
+2025,2025-10-09,6. Beta-neutral, MSE-retuned,9917.92
+2025,2025-10-10,6. Beta-neutral, MSE-retuned,-138149.09
+2025,2025-10-13,6. Beta-neutral, MSE-retuned,95689.93
+2025,2025-10-14,6. Beta-neutral, MSE-retuned,-29683.45
+2025,2025-10-15,6. Beta-neutral, MSE-retuned,23944.57
+2025,2025-10-16,6. Beta-neutral, MSE-retuned,13940.28
+2025,2025-10-17,6. Beta-neutral, MSE-retuned,-24337.25
+2025,2025-10-20,6. Beta-neutral, MSE-retuned,-18554.97
+2025,2025-10-21,6. Beta-neutral, MSE-retuned,-24709.72
+2025,2025-10-22,6. Beta-neutral, MSE-retuned,-46513.56
+2025,2025-10-23,6. Beta-neutral, MSE-retuned,98784.09
+2025,2025-10-24,6. Beta-neutral, MSE-retuned,130195.06
+2025,2025-10-27,6. Beta-neutral, MSE-retuned,67918.75
+2025,2025-10-28,6. Beta-neutral, MSE-retuned,30863.51
+2025,2025-10-29,6. Beta-neutral, MSE-retuned,120136.36
+2025,2025-10-30,6. Beta-neutral, MSE-retuned,48584.30
+2025,2025-10-31,6. Beta-neutral, MSE-retuned,26940.52
+2025,2025-11-03,6. Beta-neutral, MSE-retuned,-6941.12
+2025,2025-11-04,6. Beta-neutral, MSE-retuned,-38899.04
+2025,2025-11-05,6. Beta-neutral, MSE-retuned,6814.69
+2025,2025-11-06,6. Beta-neutral, MSE-retuned,-1414.40
+2025,2025-11-07,6. Beta-neutral, MSE-retuned,16907.85
+2025,2025-11-10,6. Beta-neutral, MSE-retuned,24861.26
+2025,2025-11-11,6. Beta-neutral, MSE-retuned,-14277.04
+2025,2025-11-12,6. Beta-neutral, MSE-retuned,43833.68
+2025,2025-11-13,6. Beta-neutral, MSE-retuned,-32046.80
+2025,2025-11-14,6. Beta-neutral, MSE-retuned,34567.55
+2025,2025-11-17,6. Beta-neutral, MSE-retuned,42948.84
+2025,2025-11-18,6. Beta-neutral, MSE-retuned,-86938.89
+2025,2025-11-19,6. Beta-neutral, MSE-retuned,61357.84
+2025,2025-11-20,6. Beta-neutral, MSE-retuned,9128.37
+2025,2025-11-21,6. Beta-neutral, MSE-retuned,-29761.89
+2025,2025-11-24,6. Beta-neutral, MSE-retuned,143971.63
+2025,2025-11-25,6. Beta-neutral, MSE-retuned,-55243.92
+2025,2025-11-26,6. Beta-neutral, MSE-retuned,60885.15
+2025,2025-11-28,6. Beta-neutral, MSE-retuned,14271.11
+2025,2025-12-01,6. Beta-neutral, MSE-retuned,-198.40
+2025,2025-12-02,6. Beta-neutral, MSE-retuned,5185.88
+2025,2025-12-03,6. Beta-neutral, MSE-retuned,-61632.80
+2025,2025-12-04,6. Beta-neutral, MSE-retuned,78439.46
+2025,2025-12-05,6. Beta-neutral, MSE-retuned,-22716.74
+2025,2025-12-08,6. Beta-neutral, MSE-retuned,19476.49
+2025,2025-12-09,6. Beta-neutral, MSE-retuned,21110.03
+2025,2025-12-10,6. Beta-neutral, MSE-retuned,-44796.32
+2025,2025-12-11,6. Beta-neutral, MSE-retuned,-1339.21
+2025,2025-12-12,6. Beta-neutral, MSE-retuned,-58950.68
+2025,2025-12-15,6. Beta-neutral, MSE-retuned,-27176.57
+2025,2025-12-16,6. Beta-neutral, MSE-retuned,22304.62
+2025,2025-12-17,6. Beta-neutral, MSE-retuned,-104486.08
+2025,2025-12-18,6. Beta-neutral, MSE-retuned,45597.51
+2025,2025-12-19,6. Beta-neutral, MSE-retuned,34068.62
+2025,2025-12-22,6. Beta-neutral, MSE-retuned,-18149.83
+2025,2025-12-23,6. Beta-neutral, MSE-retuned,72580.61
+2025,2025-12-24,6. Beta-neutral, MSE-retuned,569.56
+2025,2025-12-26,6. Beta-neutral, MSE-retuned,-2097.61
+2025,2025-12-29,6. Beta-neutral, MSE-retuned,24036.84
+2025,2025-12-30,6. Beta-neutral, MSE-retuned,-11268.15
+2025,2025-12-31,6. Beta-neutral, MSE-retuned,-5527.46
+2025,2025-01-02,7. Dollar-neutral, original model + column 3's trading,2592.75
+2025,2025-01-03,7. Dollar-neutral, original model + column 3's trading,22923.65
+2025,2025-01-06,7. Dollar-neutral, original model + column 3's trading,41224.08
+2025,2025-01-07,7. Dollar-neutral, original model + column 3's trading,-42838.00
+2025,2025-01-08,7. Dollar-neutral, original model + column 3's trading,36192.49
+2025,2025-01-10,7. Dollar-neutral, original model + column 3's trading,-54168.95
+2025,2025-01-13,7. Dollar-neutral, original model + column 3's trading,-56151.02
+2025,2025-01-14,7. Dollar-neutral, original model + column 3's trading,41685.31
+2025,2025-01-15,7. Dollar-neutral, original model + column 3's trading,67950.49
+2025,2025-01-16,7. Dollar-neutral, original model + column 3's trading,-3060.45
+2025,2025-01-17,7. Dollar-neutral, original model + column 3's trading,27491.66
+2025,2025-01-21,7. Dollar-neutral, original model + column 3's trading,62027.71
+2025,2025-01-22,7. Dollar-neutral, original model + column 3's trading,47983.43
+2025,2025-01-23,7. Dollar-neutral, original model + column 3's trading,11016.64
+2025,2025-01-24,7. Dollar-neutral, original model + column 3's trading,27905.06
+2025,2025-01-27,7. Dollar-neutral, original model + column 3's trading,-164586.77
+2025,2025-01-28,7. Dollar-neutral, original model + column 3's trading,47485.08
+2025,2025-01-29,7. Dollar-neutral, original model + column 3's trading,66667.62
+2025,2025-01-30,7. Dollar-neutral, original model + column 3's trading,53575.67
+2025,2025-01-31,7. Dollar-neutral, original model + column 3's trading,9254.49
+2025,2025-02-03,7. Dollar-neutral, original model + column 3's trading,-5969.60
+2025,2025-02-04,7. Dollar-neutral, original model + column 3's trading,18786.73
+2025,2025-02-05,7. Dollar-neutral, original model + column 3's trading,37589.78
+2025,2025-02-06,7. Dollar-neutral, original model + column 3's trading,46098.79
+2025,2025-02-07,7. Dollar-neutral, original model + column 3's trading,5910.88
+2025,2025-02-10,7. Dollar-neutral, original model + column 3's trading,-7361.72
+2025,2025-02-11,7. Dollar-neutral, original model + column 3's trading,-57089.03
+2025,2025-02-12,7. Dollar-neutral, original model + column 3's trading,11555.11
+2025,2025-02-13,7. Dollar-neutral, original model + column 3's trading,-5313.10
+2025,2025-02-14,7. Dollar-neutral, original model + column 3's trading,19148.94
+2025,2025-02-18,7. Dollar-neutral, original model + column 3's trading,-28294.57
+2025,2025-02-19,7. Dollar-neutral, original model + column 3's trading,-18994.01
+2025,2025-02-20,7. Dollar-neutral, original model + column 3's trading,-35262.96
+2025,2025-02-21,7. Dollar-neutral, original model + column 3's trading,-95036.19
+2025,2025-02-24,7. Dollar-neutral, original model + column 3's trading,-78435.67
+2025,2025-02-25,7. Dollar-neutral, original model + column 3's trading,-64250.27
+2025,2025-02-26,7. Dollar-neutral, original model + column 3's trading,181781.72
+2025,2025-02-27,7. Dollar-neutral, original model + column 3's trading,-105010.72
+2025,2025-02-28,7. Dollar-neutral, original model + column 3's trading,17086.32
+2025,2025-03-03,7. Dollar-neutral, original model + column 3's trading,-2433.95
+2025,2025-03-04,7. Dollar-neutral, original model + column 3's trading,-9210.70
+2025,2025-03-05,7. Dollar-neutral, original model + column 3's trading,32748.75
+2025,2025-03-06,7. Dollar-neutral, original model + column 3's trading,-181287.88
+2025,2025-03-07,7. Dollar-neutral, original model + column 3's trading,-59237.60
+2025,2025-03-10,7. Dollar-neutral, original model + column 3's trading,-213472.81
+2025,2025-03-11,7. Dollar-neutral, original model + column 3's trading,160046.73
+2025,2025-03-12,7. Dollar-neutral, original model + column 3's trading,173134.77
+2025,2025-03-13,7. Dollar-neutral, original model + column 3's trading,-102671.85
+2025,2025-03-14,7. Dollar-neutral, original model + column 3's trading,65081.75
+2025,2025-03-17,7. Dollar-neutral, original model + column 3's trading,15667.85
+2025,2025-03-18,7. Dollar-neutral, original model + column 3's trading,-68458.89
+2025,2025-03-19,7. Dollar-neutral, original model + column 3's trading,85526.42
+2025,2025-03-20,7. Dollar-neutral, original model + column 3's trading,18259.21
+2025,2025-03-21,7. Dollar-neutral, original model + column 3's trading,21278.52
+2025,2025-03-24,7. Dollar-neutral, original model + column 3's trading,65967.35
+2025,2025-03-25,7. Dollar-neutral, original model + column 3's trading,31126.82
+2025,2025-03-26,7. Dollar-neutral, original model + column 3's trading,-74652.11
+2025,2025-03-27,7. Dollar-neutral, original model + column 3's trading,-41147.66
+2025,2025-03-28,7. Dollar-neutral, original model + column 3's trading,-24212.34
+2025,2025-03-31,7. Dollar-neutral, original model + column 3's trading,-38068.38
+2025,2025-04-01,7. Dollar-neutral, original model + column 3's trading,903.07
+2025,2025-04-02,7. Dollar-neutral, original model + column 3's trading,30944.80
+2025,2025-04-03,7. Dollar-neutral, original model + column 3's trading,-10353.41
+2025,2025-04-04,7. Dollar-neutral, original model + column 3's trading,-68044.42
+2025,2025-04-07,7. Dollar-neutral, original model + column 3's trading,111866.37
+2025,2025-04-08,7. Dollar-neutral, original model + column 3's trading,45205.94
+2025,2025-04-09,7. Dollar-neutral, original model + column 3's trading,143600.49
+2025,2025-04-10,7. Dollar-neutral, original model + column 3's trading,-195888.73
+2025,2025-04-11,7. Dollar-neutral, original model + column 3's trading,-9875.41
+2025,2025-04-14,7. Dollar-neutral, original model + column 3's trading,-282.56
+2025,2025-04-15,7. Dollar-neutral, original model + column 3's trading,38912.87
+2025,2025-04-16,7. Dollar-neutral, original model + column 3's trading,-15441.81
+2025,2025-04-17,7. Dollar-neutral, original model + column 3's trading,-38647.51
+2025,2025-04-21,7. Dollar-neutral, original model + column 3's trading,-54457.39
+2025,2025-04-22,7. Dollar-neutral, original model + column 3's trading,43869.18
+2025,2025-04-23,7. Dollar-neutral, original model + column 3's trading,110781.85
+2025,2025-04-24,7. Dollar-neutral, original model + column 3's trading,41692.22
+2025,2025-04-25,7. Dollar-neutral, original model + column 3's trading,12861.07
+2025,2025-04-28,7. Dollar-neutral, original model + column 3's trading,16404.44
+2025,2025-04-29,7. Dollar-neutral, original model + column 3's trading,10736.99
+2025,2025-04-30,7. Dollar-neutral, original model + column 3's trading,24405.03
+2025,2025-05-01,7. Dollar-neutral, original model + column 3's trading,-1745.07
+2025,2025-05-02,7. Dollar-neutral, original model + column 3's trading,11660.38
+2025,2025-05-05,7. Dollar-neutral, original model + column 3's trading,-7925.27
+2025,2025-05-06,7. Dollar-neutral, original model + column 3's trading,12306.57
+2025,2025-05-07,7. Dollar-neutral, original model + column 3's trading,-11408.59
+2025,2025-05-08,7. Dollar-neutral, original model + column 3's trading,-4110.87
+2025,2025-05-09,7. Dollar-neutral, original model + column 3's trading,-7658.28
+2025,2025-05-12,7. Dollar-neutral, original model + column 3's trading,-29612.21
+2025,2025-05-13,7. Dollar-neutral, original model + column 3's trading,35229.75
+2025,2025-05-14,7. Dollar-neutral, original model + column 3's trading,-143.90
+2025,2025-05-15,7. Dollar-neutral, original model + column 3's trading,52903.39
+2025,2025-05-16,7. Dollar-neutral, original model + column 3's trading,27359.77
+2025,2025-05-19,7. Dollar-neutral, original model + column 3's trading,35463.63
+2025,2025-05-20,7. Dollar-neutral, original model + column 3's trading,-4958.67
+2025,2025-05-21,7. Dollar-neutral, original model + column 3's trading,40901.40
+2025,2025-05-22,7. Dollar-neutral, original model + column 3's trading,25410.29
+2025,2025-05-23,7. Dollar-neutral, original model + column 3's trading,33669.81
+2025,2025-05-27,7. Dollar-neutral, original model + column 3's trading,-10678.22
+2025,2025-05-28,7. Dollar-neutral, original model + column 3's trading,25219.18
+2025,2025-05-29,7. Dollar-neutral, original model + column 3's trading,-36719.54
+2025,2025-05-30,7. Dollar-neutral, original model + column 3's trading,37571.41
+2025,2025-06-02,7. Dollar-neutral, original model + column 3's trading,-890.74
+2025,2025-06-03,7. Dollar-neutral, original model + column 3's trading,-12682.65
+2025,2025-06-04,7. Dollar-neutral, original model + column 3's trading,14783.69
+2025,2025-06-05,7. Dollar-neutral, original model + column 3's trading,-7882.01
+2025,2025-06-06,7. Dollar-neutral, original model + column 3's trading,-16541.76
+2025,2025-06-09,7. Dollar-neutral, original model + column 3's trading,-43413.71
+2025,2025-06-10,7. Dollar-neutral, original model + column 3's trading,-65881.77
+2025,2025-06-11,7. Dollar-neutral, original model + column 3's trading,37235.99
+2025,2025-06-12,7. Dollar-neutral, original model + column 3's trading,23796.16
+2025,2025-06-13,7. Dollar-neutral, original model + column 3's trading,-42547.05
+2025,2025-06-16,7. Dollar-neutral, original model + column 3's trading,40535.29
+2025,2025-06-17,7. Dollar-neutral, original model + column 3's trading,10334.18
+2025,2025-06-18,7. Dollar-neutral, original model + column 3's trading,11927.11
+2025,2025-06-20,7. Dollar-neutral, original model + column 3's trading,5809.26
+2025,2025-06-23,7. Dollar-neutral, original model + column 3's trading,56278.40
+2025,2025-06-24,7. Dollar-neutral, original model + column 3's trading,3886.15
+2025,2025-06-25,7. Dollar-neutral, original model + column 3's trading,4566.93
+2025,2025-06-26,7. Dollar-neutral, original model + column 3's trading,-4577.34
+2025,2025-06-27,7. Dollar-neutral, original model + column 3's trading,12396.00
+2025,2025-06-30,7. Dollar-neutral, original model + column 3's trading,34360.48
+2025,2025-07-01,7. Dollar-neutral, original model + column 3's trading,-5418.32
+2025,2025-07-02,7. Dollar-neutral, original model + column 3's trading,20215.72
+2025,2025-07-03,7. Dollar-neutral, original model + column 3's trading,15894.41
+2025,2025-07-07,7. Dollar-neutral, original model + column 3's trading,57589.32
+2025,2025-07-08,7. Dollar-neutral, original model + column 3's trading,-88508.50
+2025,2025-07-09,7. Dollar-neutral, original model + column 3's trading,6430.20
+2025,2025-07-10,7. Dollar-neutral, original model + column 3's trading,-48017.25
+2025,2025-07-11,7. Dollar-neutral, original model + column 3's trading,-3041.06
+2025,2025-07-14,7. Dollar-neutral, original model + column 3's trading,82714.42
+2025,2025-07-15,7. Dollar-neutral, original model + column 3's trading,11106.30
+2025,2025-07-16,7. Dollar-neutral, original model + column 3's trading,1250.12
+2025,2025-07-17,7. Dollar-neutral, original model + column 3's trading,-8120.74
+2025,2025-07-18,7. Dollar-neutral, original model + column 3's trading,22521.64
+2025,2025-07-21,7. Dollar-neutral, original model + column 3's trading,7988.08
+2025,2025-07-22,7. Dollar-neutral, original model + column 3's trading,-61713.47
+2025,2025-07-23,7. Dollar-neutral, original model + column 3's trading,75669.90
+2025,2025-07-24,7. Dollar-neutral, original model + column 3's trading,4303.28
+2025,2025-07-25,7. Dollar-neutral, original model + column 3's trading,14112.14
+2025,2025-07-28,7. Dollar-neutral, original model + column 3's trading,32816.24
+2025,2025-07-29,7. Dollar-neutral, original model + column 3's trading,12453.97
+2025,2025-07-30,7. Dollar-neutral, original model + column 3's trading,29565.91
+2025,2025-07-31,7. Dollar-neutral, original model + column 3's trading,60266.14
+2025,2025-08-01,7. Dollar-neutral, original model + column 3's trading,-541.52
+2025,2025-08-04,7. Dollar-neutral, original model + column 3's trading,4979.05
+2025,2025-08-05,7. Dollar-neutral, original model + column 3's trading,-15574.37
+2025,2025-08-06,7. Dollar-neutral, original model + column 3's trading,-20736.31
+2025,2025-08-07,7. Dollar-neutral, original model + column 3's trading,-13856.26
+2025,2025-08-08,7. Dollar-neutral, original model + column 3's trading,-3349.70
+2025,2025-08-11,7. Dollar-neutral, original model + column 3's trading,811.70
+2025,2025-08-12,7. Dollar-neutral, original model + column 3's trading,10550.72
+2025,2025-08-13,7. Dollar-neutral, original model + column 3's trading,-50419.45
+2025,2025-08-14,7. Dollar-neutral, original model + column 3's trading,7872.84
+2025,2025-08-15,7. Dollar-neutral, original model + column 3's trading,-16105.68
+2025,2025-08-18,7. Dollar-neutral, original model + column 3's trading,14051.11
+2025,2025-08-19,7. Dollar-neutral, original model + column 3's trading,-83211.07
+2025,2025-08-20,7. Dollar-neutral, original model + column 3's trading,26156.21
+2025,2025-08-21,7. Dollar-neutral, original model + column 3's trading,14134.12
+2025,2025-08-22,7. Dollar-neutral, original model + column 3's trading,-17346.31
+2025,2025-08-25,7. Dollar-neutral, original model + column 3's trading,17229.84
+2025,2025-08-26,7. Dollar-neutral, original model + column 3's trading,59482.79
+2025,2025-08-27,7. Dollar-neutral, original model + column 3's trading,-15941.27
+2025,2025-08-28,7. Dollar-neutral, original model + column 3's trading,40876.11
+2025,2025-08-29,7. Dollar-neutral, original model + column 3's trading,-25836.05
+2025,2025-09-02,7. Dollar-neutral, original model + column 3's trading,-874.42
+2025,2025-09-03,7. Dollar-neutral, original model + column 3's trading,18340.64
+2025,2025-09-04,7. Dollar-neutral, original model + column 3's trading,56481.36
+2025,2025-09-05,7. Dollar-neutral, original model + column 3's trading,1953.37
+2025,2025-09-08,7. Dollar-neutral, original model + column 3's trading,19916.11
+2025,2025-09-09,7. Dollar-neutral, original model + column 3's trading,37945.85
+2025,2025-09-10,7. Dollar-neutral, original model + column 3's trading,97489.11
+2025,2025-09-11,7. Dollar-neutral, original model + column 3's trading,-26072.24
+2025,2025-09-12,7. Dollar-neutral, original model + column 3's trading,7899.31
+2025,2025-09-15,7. Dollar-neutral, original model + column 3's trading,51812.36
+2025,2025-09-16,7. Dollar-neutral, original model + column 3's trading,-15888.74
+2025,2025-09-17,7. Dollar-neutral, original model + column 3's trading,-9219.52
+2025,2025-09-18,7. Dollar-neutral, original model + column 3's trading,21834.05
+2025,2025-09-19,7. Dollar-neutral, original model + column 3's trading,19557.00
+2025,2025-09-22,7. Dollar-neutral, original model + column 3's trading,-9462.58
+2025,2025-09-23,7. Dollar-neutral, original model + column 3's trading,7946.15
+2025,2025-09-24,7. Dollar-neutral, original model + column 3's trading,-28501.52
+2025,2025-09-25,7. Dollar-neutral, original model + column 3's trading,-23484.13
+2025,2025-09-26,7. Dollar-neutral, original model + column 3's trading,-7674.33
+2025,2025-09-29,7. Dollar-neutral, original model + column 3's trading,55007.25
+2025,2025-09-30,7. Dollar-neutral, original model + column 3's trading,32708.62
+2025,2025-10-01,7. Dollar-neutral, original model + column 3's trading,-1506.96
+2025,2025-10-02,7. Dollar-neutral, original model + column 3's trading,18139.84
+2025,2025-10-03,7. Dollar-neutral, original model + column 3's trading,-2050.55
+2025,2025-10-06,7. Dollar-neutral, original model + column 3's trading,-13775.28
+2025,2025-10-07,7. Dollar-neutral, original model + column 3's trading,33560.72
+2025,2025-10-08,7. Dollar-neutral, original model + column 3's trading,7142.72
+2025,2025-10-09,7. Dollar-neutral, original model + column 3's trading,-3172.14
+2025,2025-10-10,7. Dollar-neutral, original model + column 3's trading,-11127.48
+2025,2025-10-13,7. Dollar-neutral, original model + column 3's trading,38387.57
+2025,2025-10-14,7. Dollar-neutral, original model + column 3's trading,-31444.26
+2025,2025-10-15,7. Dollar-neutral, original model + column 3's trading,21353.85
+2025,2025-10-16,7. Dollar-neutral, original model + column 3's trading,-4917.09
+2025,2025-10-17,7. Dollar-neutral, original model + column 3's trading,-1522.37
+2025,2025-10-20,7. Dollar-neutral, original model + column 3's trading,10680.11
+2025,2025-10-21,7. Dollar-neutral, original model + column 3's trading,-23527.56
+2025,2025-10-22,7. Dollar-neutral, original model + column 3's trading,-19585.67
+2025,2025-10-23,7. Dollar-neutral, original model + column 3's trading,73420.83
+2025,2025-10-24,7. Dollar-neutral, original model + column 3's trading,111325.19
+2025,2025-10-27,7. Dollar-neutral, original model + column 3's trading,31886.29
+2025,2025-10-28,7. Dollar-neutral, original model + column 3's trading,18391.49
+2025,2025-10-29,7. Dollar-neutral, original model + column 3's trading,108279.36
+2025,2025-10-30,7. Dollar-neutral, original model + column 3's trading,-8868.31
+2025,2025-10-31,7. Dollar-neutral, original model + column 3's trading,984.09
+2025,2025-11-03,7. Dollar-neutral, original model + column 3's trading,559.83
+2025,2025-11-04,7. Dollar-neutral, original model + column 3's trading,-20491.25
+2025,2025-11-05,7. Dollar-neutral, original model + column 3's trading,35878.47
+2025,2025-11-06,7. Dollar-neutral, original model + column 3's trading,-40758.96
+2025,2025-11-07,7. Dollar-neutral, original model + column 3's trading,7149.25
+2025,2025-11-10,7. Dollar-neutral, original model + column 3's trading,76075.62
+2025,2025-11-11,7. Dollar-neutral, original model + column 3's trading,-70121.62
+2025,2025-11-12,7. Dollar-neutral, original model + column 3's trading,34383.85
+2025,2025-11-13,7. Dollar-neutral, original model + column 3's trading,-99321.13
+2025,2025-11-14,7. Dollar-neutral, original model + column 3's trading,14606.47
+2025,2025-11-17,7. Dollar-neutral, original model + column 3's trading,3757.94
+2025,2025-11-18,7. Dollar-neutral, original model + column 3's trading,-62580.37
+2025,2025-11-19,7. Dollar-neutral, original model + column 3's trading,86105.63
+2025,2025-11-20,7. Dollar-neutral, original model + column 3's trading,-127017.66
+2025,2025-11-21,7. Dollar-neutral, original model + column 3's trading,-30432.04
+2025,2025-11-24,7. Dollar-neutral, original model + column 3's trading,156185.49
+2025,2025-11-25,7. Dollar-neutral, original model + column 3's trading,-42726.36
+2025,2025-11-26,7. Dollar-neutral, original model + column 3's trading,66182.85
+2025,2025-11-28,7. Dollar-neutral, original model + column 3's trading,17015.93
+2025,2025-12-01,7. Dollar-neutral, original model + column 3's trading,-1161.47
+2025,2025-12-02,7. Dollar-neutral, original model + column 3's trading,13886.92
+2025,2025-12-03,7. Dollar-neutral, original model + column 3's trading,-67119.23
+2025,2025-12-04,7. Dollar-neutral, original model + column 3's trading,20135.66
+2025,2025-12-05,7. Dollar-neutral, original model + column 3's trading,-43213.40
+2025,2025-12-08,7. Dollar-neutral, original model + column 3's trading,22647.46
+2025,2025-12-09,7. Dollar-neutral, original model + column 3's trading,-15122.60
+2025,2025-12-10,7. Dollar-neutral, original model + column 3's trading,-39534.64
+2025,2025-12-11,7. Dollar-neutral, original model + column 3's trading,-12008.12
+2025,2025-12-12,7. Dollar-neutral, original model + column 3's trading,-62597.96
+2025,2025-12-15,7. Dollar-neutral, original model + column 3's trading,-2567.17
+2025,2025-12-16,7. Dollar-neutral, original model + column 3's trading,6751.43
+2025,2025-12-17,7. Dollar-neutral, original model + column 3's trading,-97962.03
+2025,2025-12-18,7. Dollar-neutral, original model + column 3's trading,69970.99
+2025,2025-12-19,7. Dollar-neutral, original model + column 3's trading,100451.79
+2025,2025-12-22,7. Dollar-neutral, original model + column 3's trading,548.07
+2025,2025-12-23,7. Dollar-neutral, original model + column 3's trading,43564.62
+2025,2025-12-24,7. Dollar-neutral, original model + column 3's trading,3777.00
+2025,2025-12-26,7. Dollar-neutral, original model + column 3's trading,-10902.91
+2025,2025-12-29,7. Dollar-neutral, original model + column 3's trading,-9915.88
+2025,2025-12-30,7. Dollar-neutral, original model + column 3's trading,-16620.02
+2025,2025-12-31,7. Dollar-neutral, original model + column 3's trading,-16148.72
+2025,2025-01-02,8. Beta-neutral, original model + column 6's trading,6829.30
+2025,2025-01-03,8. Beta-neutral, original model + column 6's trading,38350.45
+2025,2025-01-06,8. Beta-neutral, original model + column 6's trading,-1487.84
+2025,2025-01-07,8. Beta-neutral, original model + column 6's trading,-38448.71
+2025,2025-01-08,8. Beta-neutral, original model + column 6's trading,46092.42
+2025,2025-01-10,8. Beta-neutral, original model + column 6's trading,-69366.20
+2025,2025-01-13,8. Beta-neutral, original model + column 6's trading,-48875.61
+2025,2025-01-14,8. Beta-neutral, original model + column 6's trading,41531.92
+2025,2025-01-15,8. Beta-neutral, original model + column 6's trading,58907.52
+2025,2025-01-16,8. Beta-neutral, original model + column 6's trading,19488.98
+2025,2025-01-17,8. Beta-neutral, original model + column 6's trading,10371.14
+2025,2025-01-21,8. Beta-neutral, original model + column 6's trading,69061.87
+2025,2025-01-22,8. Beta-neutral, original model + column 6's trading,33256.63
+2025,2025-01-23,8. Beta-neutral, original model + column 6's trading,14257.62
+2025,2025-01-24,8. Beta-neutral, original model + column 6's trading,18557.05
+2025,2025-01-27,8. Beta-neutral, original model + column 6's trading,-188607.32
+2025,2025-01-28,8. Beta-neutral, original model + column 6's trading,81902.95
+2025,2025-01-29,8. Beta-neutral, original model + column 6's trading,75406.50
+2025,2025-01-30,8. Beta-neutral, original model + column 6's trading,-15054.39
+2025,2025-01-31,8. Beta-neutral, original model + column 6's trading,-3275.36
+2025,2025-02-03,8. Beta-neutral, original model + column 6's trading,-8119.48
+2025,2025-02-04,8. Beta-neutral, original model + column 6's trading,53413.60
+2025,2025-02-05,8. Beta-neutral, original model + column 6's trading,32499.52
+2025,2025-02-06,8. Beta-neutral, original model + column 6's trading,51148.17
+2025,2025-02-07,8. Beta-neutral, original model + column 6's trading,55457.77
+2025,2025-02-10,8. Beta-neutral, original model + column 6's trading,3820.91
+2025,2025-02-11,8. Beta-neutral, original model + column 6's trading,-43765.01
+2025,2025-02-12,8. Beta-neutral, original model + column 6's trading,52012.64
+2025,2025-02-13,8. Beta-neutral, original model + column 6's trading,-3223.13
+2025,2025-02-14,8. Beta-neutral, original model + column 6's trading,-25548.43
+2025,2025-02-18,8. Beta-neutral, original model + column 6's trading,-58438.11
+2025,2025-02-19,8. Beta-neutral, original model + column 6's trading,-34039.56
+2025,2025-02-20,8. Beta-neutral, original model + column 6's trading,-21519.44
+2025,2025-02-21,8. Beta-neutral, original model + column 6's trading,-61788.55
+2025,2025-02-24,8. Beta-neutral, original model + column 6's trading,-55540.47
+2025,2025-02-25,8. Beta-neutral, original model + column 6's trading,-64463.66
+2025,2025-02-26,8. Beta-neutral, original model + column 6's trading,188232.57
+2025,2025-02-27,8. Beta-neutral, original model + column 6's trading,-1255.57
+2025,2025-02-28,8. Beta-neutral, original model + column 6's trading,4593.15
+2025,2025-03-03,8. Beta-neutral, original model + column 6's trading,-7702.44
+2025,2025-03-04,8. Beta-neutral, original model + column 6's trading,16615.76
+2025,2025-03-05,8. Beta-neutral, original model + column 6's trading,6815.00
+2025,2025-03-06,8. Beta-neutral, original model + column 6's trading,-167931.66
+2025,2025-03-07,8. Beta-neutral, original model + column 6's trading,-52474.90
+2025,2025-03-10,8. Beta-neutral, original model + column 6's trading,-176445.09
+2025,2025-03-11,8. Beta-neutral, original model + column 6's trading,174185.07
+2025,2025-03-12,8. Beta-neutral, original model + column 6's trading,117283.10
+2025,2025-03-13,8. Beta-neutral, original model + column 6's trading,-62546.33
+2025,2025-03-14,8. Beta-neutral, original model + column 6's trading,59949.30
+2025,2025-03-17,8. Beta-neutral, original model + column 6's trading,-29721.29
+2025,2025-03-18,8. Beta-neutral, original model + column 6's trading,-32845.21
+2025,2025-03-19,8. Beta-neutral, original model + column 6's trading,75861.70
+2025,2025-03-20,8. Beta-neutral, original model + column 6's trading,31939.73
+2025,2025-03-21,8. Beta-neutral, original model + column 6's trading,2829.22
+2025,2025-03-24,8. Beta-neutral, original model + column 6's trading,34925.94
+2025,2025-03-25,8. Beta-neutral, original model + column 6's trading,13149.68
+2025,2025-03-26,8. Beta-neutral, original model + column 6's trading,-38158.26
+2025,2025-03-27,8. Beta-neutral, original model + column 6's trading,-47347.33
+2025,2025-03-28,8. Beta-neutral, original model + column 6's trading,-4764.24
+2025,2025-03-31,8. Beta-neutral, original model + column 6's trading,-53759.38
+2025,2025-04-01,8. Beta-neutral, original model + column 6's trading,-3515.00
+2025,2025-04-02,8. Beta-neutral, original model + column 6's trading,25318.37
+2025,2025-04-03,8. Beta-neutral, original model + column 6's trading,64282.28
+2025,2025-04-04,8. Beta-neutral, original model + column 6's trading,-4888.49
+2025,2025-04-07,8. Beta-neutral, original model + column 6's trading,105202.28
+2025,2025-04-08,8. Beta-neutral, original model + column 6's trading,83069.38
+2025,2025-04-09,8. Beta-neutral, original model + column 6's trading,107597.70
+2025,2025-04-10,8. Beta-neutral, original model + column 6's trading,-178894.84
+2025,2025-04-11,8. Beta-neutral, original model + column 6's trading,-22312.86
+2025,2025-04-14,8. Beta-neutral, original model + column 6's trading,-7035.67
+2025,2025-04-15,8. Beta-neutral, original model + column 6's trading,52181.08
+2025,2025-04-16,8. Beta-neutral, original model + column 6's trading,159.08
+2025,2025-04-17,8. Beta-neutral, original model + column 6's trading,-25805.14
+2025,2025-04-21,8. Beta-neutral, original model + column 6's trading,-38183.19
+2025,2025-04-22,8. Beta-neutral, original model + column 6's trading,7748.98
+2025,2025-04-23,8. Beta-neutral, original model + column 6's trading,67231.13
+2025,2025-04-24,8. Beta-neutral, original model + column 6's trading,15939.60
+2025,2025-04-25,8. Beta-neutral, original model + column 6's trading,14037.39
+2025,2025-04-28,8. Beta-neutral, original model + column 6's trading,20734.83
+2025,2025-04-29,8. Beta-neutral, original model + column 6's trading,10038.90
+2025,2025-04-30,8. Beta-neutral, original model + column 6's trading,10825.22
+2025,2025-05-01,8. Beta-neutral, original model + column 6's trading,4003.34
+2025,2025-05-02,8. Beta-neutral, original model + column 6's trading,13814.01
+2025,2025-05-05,8. Beta-neutral, original model + column 6's trading,28001.15
+2025,2025-05-06,8. Beta-neutral, original model + column 6's trading,27562.12
+2025,2025-05-07,8. Beta-neutral, original model + column 6's trading,7014.04
+2025,2025-05-08,8. Beta-neutral, original model + column 6's trading,-51021.69
+2025,2025-05-09,8. Beta-neutral, original model + column 6's trading,-6255.72
+2025,2025-05-12,8. Beta-neutral, original model + column 6's trading,-15577.91
+2025,2025-05-13,8. Beta-neutral, original model + column 6's trading,83346.79
+2025,2025-05-14,8. Beta-neutral, original model + column 6's trading,-2674.35
+2025,2025-05-15,8. Beta-neutral, original model + column 6's trading,28781.92
+2025,2025-05-16,8. Beta-neutral, original model + column 6's trading,-4853.58
+2025,2025-05-19,8. Beta-neutral, original model + column 6's trading,62057.25
+2025,2025-05-20,8. Beta-neutral, original model + column 6's trading,-22422.93
+2025,2025-05-21,8. Beta-neutral, original model + column 6's trading,66642.62
+2025,2025-05-22,8. Beta-neutral, original model + column 6's trading,48538.83
+2025,2025-05-23,8. Beta-neutral, original model + column 6's trading,1865.72
+2025,2025-05-27,8. Beta-neutral, original model + column 6's trading,-10678.07
+2025,2025-05-28,8. Beta-neutral, original model + column 6's trading,22332.45
+2025,2025-05-29,8. Beta-neutral, original model + column 6's trading,-62060.09
+2025,2025-05-30,8. Beta-neutral, original model + column 6's trading,21507.30
+2025,2025-06-02,8. Beta-neutral, original model + column 6's trading,4772.31
+2025,2025-06-03,8. Beta-neutral, original model + column 6's trading,-17742.02
+2025,2025-06-04,8. Beta-neutral, original model + column 6's trading,15986.35
+2025,2025-06-05,8. Beta-neutral, original model + column 6's trading,-18106.37
+2025,2025-06-06,8. Beta-neutral, original model + column 6's trading,-15297.53
+2025,2025-06-09,8. Beta-neutral, original model + column 6's trading,-17105.92
+2025,2025-06-10,8. Beta-neutral, original model + column 6's trading,-28254.04
+2025,2025-06-11,8. Beta-neutral, original model + column 6's trading,45410.26
+2025,2025-06-12,8. Beta-neutral, original model + column 6's trading,5684.40
+2025,2025-06-13,8. Beta-neutral, original model + column 6's trading,-24396.58
+2025,2025-06-16,8. Beta-neutral, original model + column 6's trading,60595.75
+2025,2025-06-17,8. Beta-neutral, original model + column 6's trading,-1845.21
+2025,2025-06-18,8. Beta-neutral, original model + column 6's trading,28508.29
+2025,2025-06-20,8. Beta-neutral, original model + column 6's trading,8530.29
+2025,2025-06-23,8. Beta-neutral, original model + column 6's trading,48585.24
+2025,2025-06-24,8. Beta-neutral, original model + column 6's trading,-25198.51
+2025,2025-06-25,8. Beta-neutral, original model + column 6's trading,-7993.51
+2025,2025-06-26,8. Beta-neutral, original model + column 6's trading,-6865.59
+2025,2025-06-27,8. Beta-neutral, original model + column 6's trading,34402.39
+2025,2025-06-30,8. Beta-neutral, original model + column 6's trading,57349.87
+2025,2025-07-01,8. Beta-neutral, original model + column 6's trading,-5897.20
+2025,2025-07-02,8. Beta-neutral, original model + column 6's trading,55442.16
+2025,2025-07-03,8. Beta-neutral, original model + column 6's trading,9888.48
+2025,2025-07-07,8. Beta-neutral, original model + column 6's trading,69477.96
+2025,2025-07-08,8. Beta-neutral, original model + column 6's trading,-61655.24
+2025,2025-07-09,8. Beta-neutral, original model + column 6's trading,-7949.35
+2025,2025-07-10,8. Beta-neutral, original model + column 6's trading,-46257.90
+2025,2025-07-11,8. Beta-neutral, original model + column 6's trading,3962.25
+2025,2025-07-14,8. Beta-neutral, original model + column 6's trading,73843.58
+2025,2025-07-15,8. Beta-neutral, original model + column 6's trading,-11734.55
+2025,2025-07-16,8. Beta-neutral, original model + column 6's trading,-8986.45
+2025,2025-07-17,8. Beta-neutral, original model + column 6's trading,1216.16
+2025,2025-07-18,8. Beta-neutral, original model + column 6's trading,18681.53
+2025,2025-07-21,8. Beta-neutral, original model + column 6's trading,7730.89
+2025,2025-07-22,8. Beta-neutral, original model + column 6's trading,-45211.08
+2025,2025-07-23,8. Beta-neutral, original model + column 6's trading,141160.85
+2025,2025-07-24,8. Beta-neutral, original model + column 6's trading,44620.58
+2025,2025-07-25,8. Beta-neutral, original model + column 6's trading,33854.82
+2025,2025-07-28,8. Beta-neutral, original model + column 6's trading,29883.87
+2025,2025-07-29,8. Beta-neutral, original model + column 6's trading,-3062.38
+2025,2025-07-30,8. Beta-neutral, original model + column 6's trading,24587.21
+2025,2025-07-31,8. Beta-neutral, original model + column 6's trading,45167.44
+2025,2025-08-01,8. Beta-neutral, original model + column 6's trading,-5742.85
+2025,2025-08-04,8. Beta-neutral, original model + column 6's trading,-13178.21
+2025,2025-08-05,8. Beta-neutral, original model + column 6's trading,-327.95
+2025,2025-08-06,8. Beta-neutral, original model + column 6's trading,-10404.96
+2025,2025-08-07,8. Beta-neutral, original model + column 6's trading,19195.41
+2025,2025-08-08,8. Beta-neutral, original model + column 6's trading,-16954.18
+2025,2025-08-11,8. Beta-neutral, original model + column 6's trading,12803.30
+2025,2025-08-12,8. Beta-neutral, original model + column 6's trading,4756.57
+2025,2025-08-13,8. Beta-neutral, original model + column 6's trading,-66301.65
+2025,2025-08-14,8. Beta-neutral, original model + column 6's trading,13587.13
+2025,2025-08-15,8. Beta-neutral, original model + column 6's trading,869.99
+2025,2025-08-18,8. Beta-neutral, original model + column 6's trading,16984.98
+2025,2025-08-19,8. Beta-neutral, original model + column 6's trading,-103012.14
+2025,2025-08-20,8. Beta-neutral, original model + column 6's trading,56605.82
+2025,2025-08-21,8. Beta-neutral, original model + column 6's trading,17402.41
+2025,2025-08-22,8. Beta-neutral, original model + column 6's trading,37736.05
+2025,2025-08-25,8. Beta-neutral, original model + column 6's trading,-11934.27
+2025,2025-08-26,8. Beta-neutral, original model + column 6's trading,69165.90
+2025,2025-08-27,8. Beta-neutral, original model + column 6's trading,-17973.49
+2025,2025-08-28,8. Beta-neutral, original model + column 6's trading,54570.82
+2025,2025-08-29,8. Beta-neutral, original model + column 6's trading,9950.86
+2025,2025-09-02,8. Beta-neutral, original model + column 6's trading,2616.48
+2025,2025-09-03,8. Beta-neutral, original model + column 6's trading,58700.02
+2025,2025-09-04,8. Beta-neutral, original model + column 6's trading,74173.99
+2025,2025-09-05,8. Beta-neutral, original model + column 6's trading,14342.53
+2025,2025-09-08,8. Beta-neutral, original model + column 6's trading,-11119.30
+2025,2025-09-09,8. Beta-neutral, original model + column 6's trading,57036.33
+2025,2025-09-10,8. Beta-neutral, original model + column 6's trading,102423.18
+2025,2025-09-11,8. Beta-neutral, original model + column 6's trading,-47785.43
+2025,2025-09-12,8. Beta-neutral, original model + column 6's trading,2494.60
+2025,2025-09-15,8. Beta-neutral, original model + column 6's trading,61880.18
+2025,2025-09-16,8. Beta-neutral, original model + column 6's trading,6903.78
+2025,2025-09-17,8. Beta-neutral, original model + column 6's trading,-29638.08
+2025,2025-09-18,8. Beta-neutral, original model + column 6's trading,27566.98
+2025,2025-09-19,8. Beta-neutral, original model + column 6's trading,24795.12
+2025,2025-09-22,8. Beta-neutral, original model + column 6's trading,-41194.13
+2025,2025-09-23,8. Beta-neutral, original model + column 6's trading,12031.83
+2025,2025-09-24,8. Beta-neutral, original model + column 6's trading,-68804.77
+2025,2025-09-25,8. Beta-neutral, original model + column 6's trading,-49500.81
+2025,2025-09-26,8. Beta-neutral, original model + column 6's trading,15998.67
+2025,2025-09-29,8. Beta-neutral, original model + column 6's trading,84543.91
+2025,2025-09-30,8. Beta-neutral, original model + column 6's trading,94153.44
+2025,2025-10-01,8. Beta-neutral, original model + column 6's trading,8375.08
+2025,2025-10-02,8. Beta-neutral, original model + column 6's trading,37051.41
+2025,2025-10-03,8. Beta-neutral, original model + column 6's trading,3965.03
+2025,2025-10-06,8. Beta-neutral, original model + column 6's trading,-13727.57
+2025,2025-10-07,8. Beta-neutral, original model + column 6's trading,28095.42
+2025,2025-10-08,8. Beta-neutral, original model + column 6's trading,40759.08
+2025,2025-10-09,8. Beta-neutral, original model + column 6's trading,-8127.64
+2025,2025-10-10,8. Beta-neutral, original model + column 6's trading,-80327.57
+2025,2025-10-13,8. Beta-neutral, original model + column 6's trading,68120.28
+2025,2025-10-14,8. Beta-neutral, original model + column 6's trading,-53779.36
+2025,2025-10-15,8. Beta-neutral, original model + column 6's trading,-33307.47
+2025,2025-10-16,8. Beta-neutral, original model + column 6's trading,-7254.72
+2025,2025-10-17,8. Beta-neutral, original model + column 6's trading,20522.54
+2025,2025-10-20,8. Beta-neutral, original model + column 6's trading,-12632.97
+2025,2025-10-21,8. Beta-neutral, original model + column 6's trading,-6391.44
+2025,2025-10-22,8. Beta-neutral, original model + column 6's trading,-16139.93
+2025,2025-10-23,8. Beta-neutral, original model + column 6's trading,77920.85
+2025,2025-10-24,8. Beta-neutral, original model + column 6's trading,161979.00
+2025,2025-10-27,8. Beta-neutral, original model + column 6's trading,63854.25
+2025,2025-10-28,8. Beta-neutral, original model + column 6's trading,21835.95
+2025,2025-10-29,8. Beta-neutral, original model + column 6's trading,136684.84
+2025,2025-10-30,8. Beta-neutral, original model + column 6's trading,-52536.59
+2025,2025-10-31,8. Beta-neutral, original model + column 6's trading,13692.02
+2025,2025-11-03,8. Beta-neutral, original model + column 6's trading,-17905.25
+2025,2025-11-04,8. Beta-neutral, original model + column 6's trading,-81422.07
+2025,2025-11-05,8. Beta-neutral, original model + column 6's trading,65752.53
+2025,2025-11-06,8. Beta-neutral, original model + column 6's trading,5236.05
+2025,2025-11-07,8. Beta-neutral, original model + column 6's trading,-8119.59
+2025,2025-11-10,8. Beta-neutral, original model + column 6's trading,89521.06
+2025,2025-11-11,8. Beta-neutral, original model + column 6's trading,-24840.50
+2025,2025-11-12,8. Beta-neutral, original model + column 6's trading,13262.71
+2025,2025-11-13,8. Beta-neutral, original model + column 6's trading,-25001.01
+2025,2025-11-14,8. Beta-neutral, original model + column 6's trading,17480.46
+2025,2025-11-17,8. Beta-neutral, original model + column 6's trading,12545.54
+2025,2025-11-18,8. Beta-neutral, original model + column 6's trading,-77344.81
+2025,2025-11-19,8. Beta-neutral, original model + column 6's trading,55032.88
+2025,2025-11-20,8. Beta-neutral, original model + column 6's trading,-43757.31
+2025,2025-11-21,8. Beta-neutral, original model + column 6's trading,-42707.03
+2025,2025-11-24,8. Beta-neutral, original model + column 6's trading,136789.92
+2025,2025-11-25,8. Beta-neutral, original model + column 6's trading,-85646.52
+2025,2025-11-26,8. Beta-neutral, original model + column 6's trading,65647.43
+2025,2025-11-28,8. Beta-neutral, original model + column 6's trading,15611.93
+2025,2025-12-01,8. Beta-neutral, original model + column 6's trading,-1691.46
+2025,2025-12-02,8. Beta-neutral, original model + column 6's trading,8195.57
+2025,2025-12-03,8. Beta-neutral, original model + column 6's trading,-64070.38
+2025,2025-12-04,8. Beta-neutral, original model + column 6's trading,54782.04
+2025,2025-12-05,8. Beta-neutral, original model + column 6's trading,-7631.17
+2025,2025-12-08,8. Beta-neutral, original model + column 6's trading,46271.53
+2025,2025-12-09,8. Beta-neutral, original model + column 6's trading,22091.25
+2025,2025-12-10,8. Beta-neutral, original model + column 6's trading,-53999.11
+2025,2025-12-11,8. Beta-neutral, original model + column 6's trading,-25091.96
+2025,2025-12-12,8. Beta-neutral, original model + column 6's trading,-140505.93
+2025,2025-12-15,8. Beta-neutral, original model + column 6's trading,-3374.71
+2025,2025-12-16,8. Beta-neutral, original model + column 6's trading,17945.63
+2025,2025-12-17,8. Beta-neutral, original model + column 6's trading,-101357.13
+2025,2025-12-18,8. Beta-neutral, original model + column 6's trading,87691.42
+2025,2025-12-19,8. Beta-neutral, original model + column 6's trading,46223.19
+2025,2025-12-22,8. Beta-neutral, original model + column 6's trading,-19661.13
+2025,2025-12-23,8. Beta-neutral, original model + column 6's trading,81582.82
+2025,2025-12-24,8. Beta-neutral, original model + column 6's trading,9388.77
+2025,2025-12-26,8. Beta-neutral, original model + column 6's trading,-17698.07
+2025,2025-12-29,8. Beta-neutral, original model + column 6's trading,3882.71
+2025,2025-12-30,8. Beta-neutral, original model + column 6's trading,-10508.09
+2025,2025-12-31,8. Beta-neutral, original model + column 6's trading,-8343.07

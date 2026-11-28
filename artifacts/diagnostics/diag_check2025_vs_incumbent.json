@@ -1,0 +1,670 @@
+{
+  "models": [
+    "check25_incumbent",
+    "check25_tuned_mse",
+    "check25_tuned_huber1"
+  ],
+  "pooled": {
+    "check25_incumbent": {
+      "wspread_bp": 15.635809864061866,
+      "wspread_t": 1.46684105324005,
+      "days": 247,
+      "ic": 0.02757320185255259,
+      "spread_bp": 18.63260431403164,
+      "spread_t": 1.6569004387910153,
+      "deciles_bp": [
+        -6.563480048243477,
+        1.4041371865279357,
+        -0.2894555224821817,
+        -2.3179732493775624,
+        -2.1781034158017754,
+        -3.940115564206681,
+        -1.0426733352443485,
+        3.3918501883393795,
+        -0.1986475845541197,
+        12.069124265788156
+      ],
+      "monotonic_steps": 5,
+      "decile_rank_corr": 0.5636363636363636,
+      "tail_ic": 0.019548263139358875,
+      "combined_tail_ic": 0.055890687048024044,
+      "auc": 0.5314058101677838,
+      "hit_top": 0.3772762928644864,
+      "hit_bottom": 0.35107772229242357,
+      "persistence": 0.5320213054332483,
+      "overlap_top": 0.502714665115473,
+      "overlap_bottom": 0.4093160549299634,
+      "replaced_top": 0.497285334884527,
+      "near_boundary_share": 0.3351256770806955,
+      "trading": {
+        "gross_edge_bp": 12.944570761276196,
+        "turnover_per_day": 0.5354618328934039,
+        "gross_return_pct": 17.32830896462829,
+        "net_return_pct": 15.989654382394782,
+        "sharpe": 1.696378988048346,
+        "calmar": 2.142157860101031,
+        "max_drawdown_pct": 7.523988739417078
+      }
+    },
+    "check25_tuned_mse": {
+      "wspread_bp": 13.159900353532061,
+      "wspread_t": 1.1915803836387937,
+      "days": 247,
+      "ic": 0.0198490402782699,
+      "spread_bp": 14.194451418070052,
+      "spread_t": 1.2735216841960437,
+      "deciles_bp": [
+        -3.012167454030875,
+        -2.6652307917055995,
+        -2.7289391294547194,
+        -2.2455463819234502,
+        -1.240715151167479,
+        -3.011970948866658,
+        3.3436855811259276,
+        -0.6026573035401769,
+        1.3256741957576703,
+        11.182283964039181
+      ],
+      "monotonic_steps": 6,
+      "decile_rank_corr": 0.8303030303030302,
+      "tail_ic": 0.019984068638403355,
+      "combined_tail_ic": 0.03887406521893269,
+      "auc": 0.5208600429318868,
+      "hit_top": 0.37719013087254893,
+      "hit_bottom": 0.35215120247048726,
+      "persistence": 0.4297753982052325,
+      "overlap_top": 0.436868267808969,
+      "overlap_bottom": 0.35664020782329825,
+      "replaced_top": 0.563131732191031,
+      "near_boundary_share": 0.30593981438242723,
+      "trading": {
+        "gross_edge_bp": 11.11025440323631,
+        "turnover_per_day": 0.5790240967237018,
+        "gross_return_pct": 16.082762550511084,
+        "net_return_pct": 14.635202308701837,
+        "sharpe": 1.621346234941241,
+        "calmar": 2.476565067878019,
+        "max_drawdown_pct": 5.956752002406124
+      }
+    },
+    "check25_tuned_huber1": {
+      "wspread_bp": 11.16084317485578,
+      "wspread_t": 1.083576976064182,
+      "days": 247,
+      "ic": 0.02227340751095054,
+      "spread_bp": 10.90336207123738,
+      "spread_t": 1.0107331084773468,
+      "deciles_bp": [
+        -3.7509184984422057,
+        -0.7878362404484891,
+        -4.012578451280525,
+        0.6522173483052329,
+        -3.4095808549859807,
+        -0.5453176227714271,
+        -2.6522316202208067,
+        0.771040132720055,
+        6.79452702871194,
+        7.1524435727951765
+      ],
+      "monotonic_steps": 6,
+      "decile_rank_corr": 0.7818181818181817,
+      "tail_ic": 0.010390606538589888,
+      "combined_tail_ic": 0.03664091074045542,
+      "auc": 0.5217267761427349,
+      "hit_top": 0.34828313055218124,
+      "hit_bottom": 0.36211044813996424,
+      "persistence": 0.4797015890941292,
+      "overlap_top": 0.41454545817552596,
+      "overlap_bottom": 0.3793842021009818,
+      "replaced_top": 0.5854545418244741,
+      "near_boundary_share": 0.31034247102064794,
+      "trading": {
+        "gross_edge_bp": 9.099425793195183,
+        "turnover_per_day": 0.5924016953260647,
+        "gross_return_pct": 13.476288165956369,
+        "net_return_pct": 11.995283927641209,
+        "sharpe": 1.4339199902192228,
+        "calmar": 2.2026975367389947,
+        "max_drawdown_pct": 5.489290289470674
+      }
+    }
+  },
+  "by_year": {
+    "check25_incumbent": {
+      "2025": {
+        "wspread_bp": 15.635809864061866,
+        "wspread_t": 1.46684105324005,
+        "days": 247,
+        "ic": 0.02757320185255259,
+        "spread_bp": 18.63260431403164,
+        "spread_t": 1.6569004387910153,
+        "deciles_bp": [
+          -6.563480048243477,
+          1.4041371865279357,
+          -0.2894555224821817,
+          -2.3179732493775624,
+          -2.1781034158017754,
+          -3.940115564206681,
+          -1.0426733352443485,
+          3.3918501883393795,
+          -0.1986475845541197,
+          12.069124265788156
+        ],
+        "monotonic_steps": 5,
+        "decile_rank_corr": 0.5636363636363636,
+        "tail_ic": 0.019548263139358875,
+        "combined_tail_ic": 0.055890687048024044,
+        "auc": 0.5314058101677838,
+        "hit_top": 0.3772762928644864,
+        "hit_bottom": 0.35107772229242357,
+        "persistence": 0.5320213054332483,
+        "overlap_top": 0.502714665115473,
+        "overlap_bottom": 0.4093160549299634,
+        "replaced_top": 0.497285334884527,
+        "near_boundary_share": 0.3351256770806955,
+        "trading": {
+          "gross_edge_bp": 12.944570761276196,
+          "turnover_per_day": 0.5354618328934039,
+          "gross_return_pct": 17.32830896462829,
+          "net_return_pct": 15.989654382394782
+        }
+      }
+    },
+    "check25_tuned_mse": {
+      "2025": {
+        "wspread_bp": 13.159900353532061,
+        "wspread_t": 1.1915803836387937,
+        "days": 247,
+        "ic": 0.0198490402782699,
+        "spread_bp": 14.194451418070052,
+        "spread_t": 1.2735216841960437,
+        "deciles_bp": [
+          -3.012167454030875,
+          -2.6652307917055995,
+          -2.7289391294547194,
+          -2.2455463819234502,
+          -1.240715151167479,
+          -3.011970948866658,
+          3.3436855811259276,
+          -0.6026573035401769,
+          1.3256741957576703,
+          11.182283964039181
+        ],
+        "monotonic_steps": 6,
+        "decile_rank_corr": 0.8303030303030302,
+        "tail_ic": 0.019984068638403355,
+        "combined_tail_ic": 0.03887406521893269,
+        "auc": 0.5208600429318868,
+        "hit_top": 0.37719013087254893,
+        "hit_bottom": 0.35215120247048726,
+        "persistence": 0.4297753982052325,
+        "overlap_top": 0.436868267808969,
+        "overlap_bottom": 0.35664020782329825,
+        "replaced_top": 0.563131732191031,
+        "near_boundary_share": 0.30593981438242723,
+        "trading": {
+          "gross_edge_bp": 11.11025440323631,
+          "turnover_per_day": 0.5790240967237018,
+          "gross_return_pct": 16.082762550511084,
+          "net_return_pct": 14.635202308701837
+        }
+      }
+    },
+    "check25_tuned_huber1": {
+      "2025": {
+        "wspread_bp": 11.16084317485578,
+        "wspread_t": 1.083576976064182,
+        "days": 247,
+        "ic": 0.02227340751095054,
+        "spread_bp": 10.90336207123738,
+        "spread_t": 1.0107331084773468,
+        "deciles_bp": [
+          -3.7509184984422057,
+          -0.7878362404484891,
+          -4.012578451280525,
+          0.6522173483052329,
+          -3.4095808549859807,
+          -0.5453176227714271,
+          -2.6522316202208067,
+          0.771040132720055,
+          6.79452702871194,
+          7.1524435727951765
+        ],
+        "monotonic_steps": 6,
+        "decile_rank_corr": 0.7818181818181817,
+        "tail_ic": 0.010390606538589888,
+        "combined_tail_ic": 0.03664091074045542,
+        "auc": 0.5217267761427349,
+        "hit_top": 0.34828313055218124,
+        "hit_bottom": 0.36211044813996424,
+        "persistence": 0.4797015890941292,
+        "overlap_top": 0.41454545817552596,
+        "overlap_bottom": 0.3793842021009818,
+        "replaced_top": 0.5854545418244741,
+        "near_boundary_share": 0.31034247102064794,
+        "trading": {
+          "gross_edge_bp": 9.099425793195183,
+          "turnover_per_day": 0.5924016953260647,
+          "gross_return_pct": 13.476288165956369,
+          "net_return_pct": 11.995283927641209
+        }
+      }
+    }
+  },
+  "by_regime": {
+    "check25_incumbent": {
+      "low volatility": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      },
+      "middle": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      },
+      "high volatility": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      }
+    },
+    "check25_tuned_mse": {
+      "low volatility": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      },
+      "middle": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      },
+      "high volatility": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      }
+    },
+    "check25_tuned_huber1": {
+      "low volatility": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      },
+      "middle": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      },
+      "high volatility": {
+        "days": 0,
+        "ic": NaN,
+        "spread_bp": NaN,
+        "spread_t": NaN,
+        "deciles_bp": [
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN,
+          NaN
+        ],
+        "monotonic_steps": 0,
+        "decile_rank_corr": 0.9999999999999999,
+        "tail_ic": NaN,
+        "combined_tail_ic": NaN,
+        "auc": NaN,
+        "hit_top": NaN,
+        "hit_bottom": NaN,
+        "persistence": NaN,
+        "overlap_top": NaN,
+        "overlap_bottom": NaN,
+        "replaced_top": NaN,
+        "near_boundary_share": NaN,
+        "trading": {
+          "gross_edge_bp": NaN,
+          "turnover_per_day": NaN,
+          "gross_return_pct": 0.0,
+          "net_return_pct": 0.0
+        }
+      }
+    }
+  },
+  "seeds": {},
+  "baseline": "check25_incumbent",
+  "paired": {
+    "check25_tuned_mse": {
+      "ic": {
+        "mean": -0.00772416157428269,
+        "low": -0.01437849751045975,
+        "high": -0.0011435786895139296,
+        "years_better": 0
+      },
+      "spread_bp": {
+        "mean": -4.438152895961589,
+        "low": -14.971372412614006,
+        "high": 4.6043116013219425,
+        "years_better": 0
+      },
+      "auc": {
+        "mean": -0.010545767235897055,
+        "low": -0.01925988583838245,
+        "high": -0.0022277969740986383,
+        "years_better": 0
+      },
+      "combined_tail_ic": {
+        "mean": -0.017016621829091368,
+        "low": -0.035162897576042546,
+        "high": 0.0009754989880411539,
+        "years_better": 0
+      },
+      "wspread_bp": {
+        "mean": -2.4759095105298083,
+        "low": -13.180007734023416,
+        "high": 6.6626214101991454,
+        "years_better": 0
+      },
+      "sharpe": {
+        "sharpe_a": 1.6213462349412413,
+        "sharpe_b": 1.696378988048346,
+        "mean": -0.07503275310710467,
+        "low": -0.9674714591305379,
+        "high": 0.812351757821706,
+        "share_positive": 0.4741
+      }
+    },
+    "check25_tuned_huber1": {
+      "ic": {
+        "mean": -0.00529979434160205,
+        "low": -0.014539646955223709,
+        "high": 0.00381078363668353,
+        "years_better": 0
+      },
+      "spread_bp": {
+        "mean": -7.729242242794257,
+        "low": -17.359925875636613,
+        "high": 0.9209173622979172,
+        "years_better": 0
+      },
+      "auc": {
+        "mean": -0.009679034025048928,
+        "low": -0.019640361963672495,
+        "high": 0.0007668016709680175,
+        "years_better": 0
+      },
+      "combined_tail_ic": {
+        "mean": -0.019249776307568644,
+        "low": -0.034961045982366656,
+        "high": -0.0015954384512142131,
+        "years_better": 0
+      },
+      "wspread_bp": {
+        "mean": -4.474966689206093,
+        "low": -12.810569004678284,
+        "high": 4.088688955956678,
+        "years_better": 0
+      },
+      "sharpe": {
+        "sharpe_a": 1.433919990219222,
+        "sharpe_b": 1.696378988048346,
+        "mean": -0.2624589978291241,
+        "low": -1.3201937296106292,
+        "high": 0.554489774660099,
+        "share_positive": 0.268
+      }
+    }
+  }
+}

@@ -1,0 +1,326 @@
+[
+  {
+    "model": "ridge_a0.001_h30_from2010",
+    "kind": "ridge_a0.001",
+    "horizon": "h30",
+    "start": 2010,
+    "ic": 0.003367039682631882,
+    "t": 1.4328896097483497,
+    "train_rows": 10852887
+  },
+  {
+    "model": "ridge_a0.1_h30_from2010",
+    "kind": "ridge_a0.1",
+    "horizon": "h30",
+    "start": 2010,
+    "ic": 0.003978485259264289,
+    "t": 1.5147970574551617,
+    "train_rows": 10852887
+  },
+  {
+    "model": "gbdt_h30_from2010",
+    "kind": "gbdt",
+    "horizon": "h30",
+    "start": 2010,
+    "ic": 0.003715708760487206,
+    "t": 1.892959965550566,
+    "train_rows": 10852887
+  },
+  {
+    "model": "ridge_a0.001_eod_from2010",
+    "kind": "ridge_a0.001",
+    "horizon": "eod",
+    "start": 2010,
+    "ic": 0.010682542600265015,
+    "t": 4.725760868370889,
+    "train_rows": 11889010
+  },
+  {
+    "model": "ridge_a0.1_eod_from2010",
+    "kind": "ridge_a0.1",
+    "horizon": "eod",
+    "start": 2010,
+    "ic": 0.012091520180047322,
+    "t": 5.0481474273243405,
+    "train_rows": 11889010
+  },
+  {
+    "model": "gbdt_eod_from2010",
+    "kind": "gbdt",
+    "horizon": "eod",
+    "start": 2010,
+    "ic": 0.013102668602897471,
+    "t": 6.076140725289105,
+    "train_rows": 11889010
+  },
+  {
+    "model": "ridge_a0.001_d1_from2010",
+    "kind": "ridge_a0.001",
+    "horizon": "d1",
+    "start": 2010,
+    "ic": 0.022631643633806674,
+    "t": 7.1419595494686385,
+    "train_rows": 11842245
+  },
+  {
+    "model": "ridge_a0.1_d1_from2010",
+    "kind": "ridge_a0.1",
+    "horizon": "d1",
+    "start": 2010,
+    "ic": 0.02007842727141234,
+    "t": 6.111111877574531,
+    "train_rows": 11842245
+  },
+  {
+    "model": "gbdt_d1_from2010",
+    "kind": "gbdt",
+    "horizon": "d1",
+    "start": 2010,
+    "ic": 0.021255368098324925,
+    "t": 7.8102112091212845,
+    "train_rows": 11842245
+  },
+  {
+    "model": "ridge_a0.001_d5_from2010",
+    "kind": "ridge_a0.001",
+    "horizon": "d5",
+    "start": 2010,
+    "ic": 0.03341074628856571,
+    "t": 10.422210084204734,
+    "train_rows": 11841521
+  },
+  {
+    "model": "ridge_a0.1_d5_from2010",
+    "kind": "ridge_a0.1",
+    "horizon": "d5",
+    "start": 2010,
+    "ic": 0.0230017033136423,
+    "t": 6.50962262307504,
+    "train_rows": 11841521
+  },
+  {
+    "model": "gbdt_d5_from2010",
+    "kind": "gbdt",
+    "horizon": "d5",
+    "start": 2010,
+    "ic": 0.02357628060916775,
+    "t": 8.165315694319762,
+    "train_rows": 11841521
+  },
+  {
+    "model": "ridge_a0.001_h30_from2016",
+    "kind": "ridge_a0.001",
+    "horizon": "h30",
+    "start": 2016,
+    "ic": 0.003181431493937772,
+    "t": 1.2038342155856996,
+    "train_rows": 6184097
+  },
+  {
+    "model": "ridge_a0.1_h30_from2016",
+    "kind": "ridge_a0.1",
+    "horizon": "h30",
+    "start": 2016,
+    "ic": 0.0037034011074800633,
+    "t": 1.2328750478769785,
+    "train_rows": 6184097
+  },
+  {
+    "model": "gbdt_h30_from2016",
+    "kind": "gbdt",
+    "horizon": "h30",
+    "start": 2016,
+    "ic": 0.005161550399028492,
+    "t": 2.2522345122039167,
+    "train_rows": 6184097
+  },
+  {
+    "model": "ridge_a0.001_eod_from2016",
+    "kind": "ridge_a0.001",
+    "horizon": "eod",
+    "start": 2016,
+    "ic": 0.010443075956862191,
+    "t": 4.452907475311203,
+    "train_rows": 6774618
+  },
+  {
+    "model": "ridge_a0.1_eod_from2016",
+    "kind": "ridge_a0.1",
+    "horizon": "eod",
+    "start": 2016,
+    "ic": 0.013080905669627158,
+    "t": 5.416857694149354,
+    "train_rows": 6774618
+  },
+  {
+    "model": "gbdt_eod_from2016",
+    "kind": "gbdt",
+    "horizon": "eod",
+    "start": 2016,
+    "ic": 0.01600857417636649,
+    "t": 7.807076917450297,
+    "train_rows": 6774618
+  },
+  {
+    "model": "ridge_a0.001_d1_from2016",
+    "kind": "ridge_a0.001",
+    "horizon": "d1",
+    "start": 2016,
+    "ic": 0.01938659939500194,
+    "t": 5.924803263660019,
+    "train_rows": 6749723
+  },
+  {
+    "model": "ridge_a0.1_d1_from2016",
+    "kind": "ridge_a0.1",
+    "horizon": "d1",
+    "start": 2016,
+    "ic": 0.018221656282047447,
+    "t": 5.0180006280603795,
+    "train_rows": 6749723
+  },
+  {
+    "model": "gbdt_d1_from2016",
+    "kind": "gbdt",
+    "horizon": "d1",
+    "start": 2016,
+    "ic": 0.023352995485418013,
+    "t": 8.648200994414788,
+    "train_rows": 6749723
+  },
+  {
+    "model": "ridge_a0.001_d5_from2016",
+    "kind": "ridge_a0.001",
+    "horizon": "d5",
+    "start": 2016,
+    "ic": 0.021799893904103168,
+    "t": 6.643177449941385,
+    "train_rows": 6749274
+  },
+  {
+    "model": "ridge_a0.1_d5_from2016",
+    "kind": "ridge_a0.1",
+    "horizon": "d5",
+    "start": 2016,
+    "ic": 0.0177024802648992,
+    "t": 4.437525848394832,
+    "train_rows": 6749274
+  },
+  {
+    "model": "gbdt_d5_from2016",
+    "kind": "gbdt",
+    "horizon": "d5",
+    "start": 2016,
+    "ic": 0.01075011015621852,
+    "t": 3.5154868109821553,
+    "train_rows": 6749274
+  },
+  {
+    "model": "ridge_a0.001_h30_from2020",
+    "kind": "ridge_a0.001",
+    "horizon": "h30",
+    "start": 2020,
+    "ic": 0.004627085888578454,
+    "t": 1.5682212609033683,
+    "train_rows": 3080895
+  },
+  {
+    "model": "ridge_a0.1_h30_from2020",
+    "kind": "ridge_a0.1",
+    "horizon": "h30",
+    "start": 2020,
+    "ic": 0.004011177742514657,
+    "t": 1.18376075444659,
+    "train_rows": 3080895
+  },
+  {
+    "model": "gbdt_h30_from2020",
+    "kind": "gbdt",
+    "horizon": "h30",
+    "start": 2020,
+    "ic": 0.00422636614158748,
+    "t": 1.6605102573245747,
+    "train_rows": 3080895
+  },
+  {
+    "model": "ridge_a0.001_eod_from2020",
+    "kind": "ridge_a0.001",
+    "horizon": "eod",
+    "start": 2020,
+    "ic": 0.006936817657034122,
+    "t": 2.826617620957355,
+    "train_rows": 3374587
+  },
+  {
+    "model": "ridge_a0.1_eod_from2020",
+    "kind": "ridge_a0.1",
+    "horizon": "eod",
+    "start": 2020,
+    "ic": 0.012604586439509345,
+    "t": 4.974236301682862,
+    "train_rows": 3374587
+  },
+  {
+    "model": "gbdt_eod_from2020",
+    "kind": "gbdt",
+    "horizon": "eod",
+    "start": 2020,
+    "ic": 0.01478514162288246,
+    "t": 7.078409180365331,
+    "train_rows": 3374587
+  },
+  {
+    "model": "ridge_a0.001_d1_from2020",
+    "kind": "ridge_a0.001",
+    "horizon": "d1",
+    "start": 2020,
+    "ic": 0.02076383172879611,
+    "t": 6.09798367964763,
+    "train_rows": 3364785
+  },
+  {
+    "model": "ridge_a0.1_d1_from2020",
+    "kind": "ridge_a0.1",
+    "horizon": "d1",
+    "start": 2020,
+    "ic": 0.01728844407944918,
+    "t": 4.665841182184708,
+    "train_rows": 3364785
+  },
+  {
+    "model": "gbdt_d1_from2020",
+    "kind": "gbdt",
+    "horizon": "d1",
+    "start": 2020,
+    "ic": 0.013231957902292535,
+    "t": 5.311903534944665,
+    "train_rows": 3364785
+  },
+  {
+    "model": "ridge_a0.001_d5_from2020",
+    "kind": "ridge_a0.001",
+    "horizon": "d5",
+    "start": 2020,
+    "ic": 0.024160387490083448,
+    "t": 7.396159177154781,
+    "train_rows": 3364593
+  },
+  {
+    "model": "ridge_a0.1_d5_from2020",
+    "kind": "ridge_a0.1",
+    "horizon": "d5",
+    "start": 2020,
+    "ic": 0.02118731632294234,
+    "t": 5.414134634309711,
+    "train_rows": 3364593
+  },
+  {
+    "model": "gbdt_d5_from2020",
+    "kind": "gbdt",
+    "horizon": "d5",
+    "start": 2020,
+    "ic": 0.018441320467403977,
+    "t": 6.670894546311854,
+    "train_rows": 3364593
+  }
+]

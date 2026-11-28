@@ -1,0 +1,32 @@
+{
+  "m1_t3": {
+    "days": 252,
+    "pnl": 1400424.207150289,
+    "costs": 153893.19590925908,
+    "sharpe_daily": 0.18653982201418387,
+    "sharpe_annualized": 2.961227871958694,
+    "calmar": 5.782387870944741,
+    "max_drawdown": 242187.87089450023,
+    "avg_gross_exposure": 7966139.13317104,
+    "return_on_exposure": 0.17579710619400513,
+    "return_on_exposure_annualized": 0.17579710619400513,
+    "return_on_capital": 0.1400424207150289,
+    "return_on_capital_annualized": 0.1400424207150289,
+    "turnover_per_day": 0.6106872853542027
+  },
+  "m1_t6": {
+    "days": 252,
+    "pnl": 1508106.7802452573,
+    "costs": 196011.24697885293,
+    "sharpe_daily": 0.1859306669061229,
+    "sharpe_annualized": 2.95155783440393,
+    "calmar": 3.8448628033110133,
+    "max_drawdown": 392239.4263188136,
+    "avg_gross_exposure": 5282712.337092279,
+    "return_on_exposure": 0.2854796331907318,
+    "return_on_exposure_annualized": 0.2854796331907318,
+    "return_on_capital": 0.15081067802452572,
+    "return_on_capital_annualized": 0.15081067802452572,
+    "turnover_per_day": 0.7778224086462419
+  }
+}

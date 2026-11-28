@@ -1,0 +1,16 @@
+{
+  "model": "ridge_a0.1_d1_from2010.json",
+  "trading": {
+    "rebalance_every": null,
+    "flat_overnight": false,
+    "trade_fraction": 0.5
+  },
+  "portfolio": {
+    "mode": "quantile",
+    "quantile": 0.1
+  },
+  "notes": {
+    "trained": "2010-2023",
+    "tuned_on": 2024
+  }
+}

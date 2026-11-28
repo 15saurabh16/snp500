@@ -1,0 +1,66 @@
+{
+  "transformer (15:30 only)": {
+    "ic_1530": 0.03237308108221052,
+    "ic_all_times": 0.02555937948179913,
+    "quantile": {
+      "sharpe": 1.9503570583073968,
+      "return_pct": 9.379193294918254,
+      "turnover": 0.6352379518769922,
+      "max_drawdown_pct": 3.849342684851984
+    },
+    "rank": {
+      "sharpe": 1.9113641322809571,
+      "return_pct": 5.4403357479289784,
+      "turnover": 0.4682531624083725,
+      "max_drawdown_pct": 2.35223095160219
+    }
+  },
+  "transformer + cross-stock attention (15:30 only)": {
+    "ic_1530": 0.03140657153414282,
+    "ic_all_times": 0.025230234869575506,
+    "quantile": {
+      "sharpe": 1.5206007983302638,
+      "return_pct": 7.857896691290634,
+      "turnover": 0.6641576264049127,
+      "max_drawdown_pct": 2.7194600948694907
+    },
+    "rank": {
+      "sharpe": 1.4997967778385104,
+      "return_pct": 5.0643531026304,
+      "turnover": 0.4936833096831745,
+      "max_drawdown_pct": 2.3040890548570347
+    }
+  },
+  "transformer (all 12 times)": {
+    "ic_1530": 0.03478825646182398,
+    "ic_all_times": 0.028576633260130914,
+    "quantile": {
+      "sharpe": 2.1243322294209923,
+      "return_pct": 12.282216313525842,
+      "turnover": 0.5329960435034472,
+      "max_drawdown_pct": 4.084214243258721
+    },
+    "rank": {
+      "sharpe": 2.1894830007834907,
+      "return_pct": 7.054988762101841,
+      "turnover": 0.4308507303956069,
+      "max_drawdown_pct": 1.9519368797380383
+    }
+  },
+  "transformer + cross-stock attention (all 12 times)": {
+    "ic_1530": 0.02664193278711099,
+    "ic_all_times": 0.020030431842000897,
+    "quantile": {
+      "sharpe": 1.0326193516892697,
+      "return_pct": 7.660461797504563,
+      "turnover": 0.5547352866764249,
+      "max_drawdown_pct": 4.988664622621829
+    },
+    "rank": {
+      "sharpe": 1.174088354654887,
+      "return_pct": 5.274138503335086,
+      "turnover": 0.42407086687832407,
+      "max_drawdown_pct": 2.896209317753072
+    }
+  }
+}
