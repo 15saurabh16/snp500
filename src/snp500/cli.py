@@ -69,7 +69,8 @@ def main() -> None:
             strategies[name] = REGISTRY[name](args.capital)
         else:
             strategies[Path(name).stem] = load_strategy(Path(name), args.capital)
-    first = store.days_before(args.start, args.warmup_days)
+    warmup = max([args.warmup_days] + [getattr(s.signal, "warmup_days", 0) for s in strategies.values() if hasattr(s, "signal")])
+    first = store.days_before(args.start, warmup)
     results = simulate_many(store.panels(first, args.end), strategies, config, trade_from=args.start)
     table = {name: compute_metrics(result, args.capital) for name, result in results.items()}
     if args.daily_csv:

@@ -1,4 +1,4 @@
-"""Check the packaged models in models/ and models/neural/ without any market data.
+"""Check the packaged models in models/, models/neural/ and models/neural_refit/ without any market data.
 
     uv run python scripts/verify_package.py
 
@@ -68,6 +68,20 @@ def main() -> int:
             config = strategy.config
             book = config.rebalance_every is None and not config.flat_overnight and config.trade_fraction == 0.5 and config.portfolio.mode == "quantile" and config.portfolio.quantile == 0.1
             check(book, f"{name}: documented book")
+    refit = MODELS / "neural_refit"
+    if (refit / "MANIFEST.json").exists():
+        manifest = json.loads((refit / "MANIFEST.json").read_text())
+        check(manifest["features"] == FEATURES, "neural_refit manifest feature list matches the code")
+        for name, entry in manifest["models"].items():
+            check(hashlib.sha256((refit / entry["model_file"]).read_bytes()).hexdigest() == entry["sha256"], f"{name}: file matches its SHA-256")
+            strategy = load_strategy(refit / entry["spec_file"], 10_000_000)
+            model = strategy.signal.model
+            check(type(strategy.signal).__name__ == "ExtendedModelSignal" and strategy.signal.features_name == entry["feature_set"], f"{name}: spec builds the {entry['feature_set']} features live")
+            wide = np.random.default_rng(2).uniform(-0.5, 0.5, size=(50, model.config.inputs)).astype(np.float32)
+            scores = model.predict(wide)
+            check(model.config.inputs == entry["inputs"] and bool(np.isfinite(scores).all() and scores.std() > 0), f"{name}: {entry['inputs']} inputs, finite, varied scores")
+            config = strategy.config
+            check(config.rebalance_every is None and config.trade_fraction == 0.5 and config.portfolio.quantile == 0.1, f"{name}: documented book")
     print("all checks passed" if not failures else f"{len(failures)} check(s) failed")
     return 1 if failures else 0
 

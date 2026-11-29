@@ -4,7 +4,7 @@ A long/short equities system for S&P 500 one-minute bars: data ingestion, an eve
 forecast models (ridge, LightGBM, neural networks), a walk-forward evaluation, and the analysis that led to the models in
 `models/`. It is self-contained.
 
-**Hand-over in one paragraph.** `models/` holds three trained LightGBM models plus strategy specs (and `models/neural/` holds seven older neural networks and a blend, for reference). To run the system on new
+**Hand-over in one paragraph.** `models/` holds three trained LightGBM models plus strategy specs (`models/neural/` holds seven older neural networks and a blend, for reference, and `models/neural_refit/` two MLPs refitted for 2026). To run the system on new
 data (for example 2026): install with `uv sync`, turn the raw per-ticker parquet files into per-day files with
 `snp500 ingest`, then run `snp500 evaluate --strategy models/<name>.json --allow-holdout` for the dates you want. The models
 were trained only on data up to 20 December 2025. **No 2026 data was read at any point while building this, and the loader
@@ -34,7 +34,7 @@ uv run snp500 evaluate --data-dir /path/to/ingested \
     --json results_2026.json --daily-csv daily_pnl_2026.csv
 ```
 
-`evaluate` reads about 257 sessions *before* `--start` to build the features' history (`--warmup-days`), so the ingested data
+`evaluate` reads about 257 sessions *before* `--start` (320 for the z + h MLPs, raised automatically) to build the features' history (`--warmup-days`), so the ingested data
 must cover the preceding year as well. The raw files need the columns `symbol, date, start_ts, open, high, low, close, vwap,
 volume, trade_count`; `ingest` keeps the regular session (09:30 to 16:00) only.
 
@@ -96,6 +96,30 @@ Each is three seeds averaged. The sequence models (GRU, transformers) read each 
 Run one exactly like the LightGBM models, for example `snp500 evaluate ... --strategy models/neural/mlp.json`. They need PyTorch (installed by `uv sync`).
 `models/neural/MANIFEST.json` has the SHA-256 of each file; `scripts/verify_package.py` checks them, and `scripts/package_neural.py` rebuilds the folder from saved weights.
 To refit a network on newer data, use `scripts/deep.py` (15:30 rows) or `scripts/deep_all_times.py`, then repackage.
+
+### The two selected MLPs (`models/neural_refit/`)
+
+`mlp_zh` and `mlp_alltimes_zh` were picked as the strongest MLP variants in the 2018-2023 comparisons. Each reads **175 inputs**: the 61 standard features, plus
+**z**, how far each of the 57 ranked features is from the other stocks at that moment (a robust z-score, so magnitude survives the ranking), and **h**, each stock's
+value against its own previous 60 sessions at the same decision time. Both use the same book as the other models.
+
+| Spec | What it is | Reference, 2018-2023 refit-every-year recipe (net return, Sharpe) |
+|---|---|---|
+| `mlp_zh` | MLP on the 175 inputs, trained on the 15:30 rows | 40.4%, 0.80 (AUC 0.5183, weighted spread 9.0 bp/day) |
+| `mlp_alltimes_zh` | the same, trained on every decision time (6 epochs) | 47.9%, 0.92 (AUC 0.5142, spread 9.0 bp/day) |
+
+For comparison the plain MLP scored 24.4% and 0.49, and tuned LightGBM 49.3% and 1.02 on the same years. **None of these differences is statistically resolved**
+(paired intervals include zero), more than a dozen MLP variants were compared on six years, and the gains did not survive combining with a residual network.
+Treat the two as candidates, not as better than LightGBM.
+
+- **Training:** 2018-2024 (rows up to 20 December 2024); 2025 only chose each seed's stopping epoch; 5 seeds averaged. So they have seen nothing after 2024, one year more than
+  `models/neural/` but a year less than the LightGBM models. The all-times model's best stopping epoch was 1 or 2 for every seed.
+- **Live features:** the specs carry `"features": "rank+z+h"`, which makes `evaluate` use `snp500.extras.ExtendedModelSignal`. It keeps each decision time's raw-feature history for the previous
+  60 sessions, so it needs **320 sessions of warm-up** (`evaluate` raises `--warmup-days` to this automatically; the data must reach back that far). On early-close days, when
+  the once-a-day decision bar is not one of the 12 training times, it uses the nearest training time at or before it.
+- **Correctness check:** `scripts/check_live_features.py` runs the live code against the training table and requires an exact match. It matched on 10 dates of 2025, including the first trading
+  day of the year and three early closes. Run it again after any change to `features.py` or `extras.py`.
+- **Rebuild:** `scripts/refit_for_2026.py` (needs the datasets and extras for 2018-2025; see Retraining).
 
 ## Running on your data
 
@@ -168,12 +192,13 @@ last days are held out because the 5-day label would overlap the test year) and 
 | `features.py`, `history.py` | the 61 features (and the 60-day histories for sequence models) from bars up to the decision time and earlier sessions only |
 | `portfolio.py`, `baselines.py`, `strategies.py` | turn scores into a book; trading config; rule baselines and sanity strategies |
 | `models.py`, `deep.py`, `spec.py` | ridge, LightGBM, blends; neural networks (MLP, residual MLP, GRU, TCN, transformer; several losses); strategy specs |
+| `extras.py` | the magnitude (z) and own-history (h) feature blocks and the live signal that builds them (shared with the training build) |
 | `dataset.py`, `cli.py`, `runtime.py` | training tables; the `snp500` command; a fix for the LightGBM/PyTorch OpenMP clash |
 
 `scripts/` are research and reporting scripts that call the package; run them with `uv run python scripts/<name>.py --help`:
 `package_models.py` (the packaged models); `walk_forward*.py`, `tune*.py` (earlier tuning and walk-forwards); `forecasts.py`, `loss_tests.py`,
 `mlp_variants.py`, `feature_tests_lgb.py`, `tune_tail.py`, `tune_mlp.py` (Plan 2: losses, features, architectures); `build_extras.py`,
-`build_peers.py`, `build_leadlag.py` (extra feature blocks); `decision_time.py`, `oracle.py`, `check_2025.py` (time of day, ceiling, the single 2025 run);
+`build_peers.py`, `build_leadlag.py` (extra feature blocks); `refit_for_2026.py`, `check_live_features.py` (the two selected MLPs and the check of their live features); `decision_time.py`, `oracle.py`, `check_2025.py` (time of day, ceiling, the single 2025 run);
 `diagnostics.py` (forecast and tail diagnostics with paired month-block bootstrap intervals); `report.py`, `report_appendix_d.py`
 (build the results report). `artifacts/` holds saved results (JSON, CSV, logs); `tests/` the tests.
 

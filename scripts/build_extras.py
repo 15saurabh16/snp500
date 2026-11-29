@@ -22,33 +22,10 @@ import numpy as np
 
 from snp500.data import BarStore
 from snp500.dataset import SAMPLE_BARS, WARMUP_DAYS
+from snp500.extras import HISTORY_DAYS, cross_sectional_z, own_history_z
 from snp500.features import raw_features
 from snp500.history import History
 from snp500.models import MIN_CROSS_SECTION
-
-HISTORY_DAYS, MIN_HISTORY, CLIP = 60, 20, 3.0
-
-
-def cross_sectional_z(raw: np.ndarray) -> np.ndarray:
-    t = np.sign(raw) * np.log1p(np.abs(raw))
-    with np.errstate(all="ignore"):
-        median = np.nanmedian(t, axis=0)
-        mad = 1.4826 * np.nanmedian(np.abs(t - median), axis=0)
-        z = (t - median) / np.where(mad > 1e-12, mad, np.nan)
-    return np.clip(np.nan_to_num(z, nan=0.0, posinf=CLIP, neginf=-CLIP), -CLIP, CLIP)
-
-
-def own_history_z(raw: np.ndarray, previous: deque, idx: np.ndarray) -> np.ndarray:
-    """`raw` holds the member stocks (rows `idx` of the full symbol axis); `previous` holds earlier days over all symbols."""
-    if len(previous) < MIN_HISTORY:
-        return np.zeros_like(raw)
-    stack = np.stack(previous)[:, idx]
-    with np.errstate(all="ignore"):
-        seen = np.isfinite(stack).sum(axis=0)
-        mean, std = np.nanmean(stack, axis=0), np.nanstd(stack, axis=0)
-        z = (raw - mean) / np.where(std > 1e-12, std, np.nan)
-    z = np.where(seen >= MIN_HISTORY, z, 0.0)
-    return np.clip(np.nan_to_num(z, nan=0.0, posinf=CLIP, neginf=-CLIP), -CLIP, CLIP)
 
 
 def main() -> None:
