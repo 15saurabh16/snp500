@@ -1,0 +1,18 @@
+{
+  "model": "transformer.pt",
+  "trading": {
+    "rebalance_every": null,
+    "flat_overnight": false,
+    "trade_fraction": 0.5
+  },
+  "portfolio": {
+    "mode": "quantile",
+    "quantile": 0.1
+  },
+  "notes": {
+    "description": "Transformer over each stock's 60-day history, joined to the 61 features. Trained on the 15:30 rows of 2010-2023.",
+    "trained_through": 2023,
+    "stopping_epoch_chosen_on": 2024,
+    "seeds": 3
+  }
+}

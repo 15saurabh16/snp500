@@ -1,8 +1,8 @@
-"""Check the packaged models in models/ without any market data.
+"""Check the packaged models in models/ and models/neural/ without any market data.
 
     uv run python scripts/verify_package.py
 
-Confirms that each model file matches its SHA-256 in MANIFEST.json, has the recorded number of trees and the 61 features the
+Confirms that each model file matches its SHA-256 in MANIFEST.json (the LightGBM models, and the neural networks if models/neural/ is present), has the recorded number of trees and the 61 features the
 code expects, produces finite and varied scores, and that each strategy spec loads into the book described in the README. Also
 confirms the training window ends before 2026. Exits non-zero on any failure.
 """
@@ -20,7 +20,7 @@ from pathlib import Path
 
 import numpy as np
 
-from snp500.features import FEATURES
+from snp500.features import FEATURES, SEQUENCE_CHANNELS, SEQUENCE_DAYS
 from snp500.models import load_model
 from snp500.spec import load_strategy
 
@@ -50,6 +50,24 @@ def main() -> int:
         book = config.rebalance_every is None and not config.flat_overnight and config.trade_fraction == 0.5
         book = book and config.portfolio.mode == "quantile" and config.portfolio.quantile == 0.1 and config.portfolio.inverse_vol
         check(book, f"{name}: spec loads into the documented book (daily, half the gap, top and bottom 10%, inverse volatility)")
+
+    neural = MODELS / "neural"
+    if (neural / "MANIFEST.json").exists():
+        manifest = json.loads((neural / "MANIFEST.json").read_text())
+        check(manifest["features"] == FEATURES, "neural manifest feature list matches the code")
+        history = np.random.default_rng(1).normal(size=(50, SEQUENCE_DAYS, len(SEQUENCE_CHANNELS))).astype(np.float32)
+        for name, entry in manifest["models"].items():
+            if "model_file" in entry:
+                check(hashlib.sha256((neural / entry["model_file"]).read_bytes()).hexdigest() == entry["sha256"], f"{name}: file matches its SHA-256")
+            else:
+                check(hashlib.sha256((neural / "gbdt_daily.txt").read_bytes()).hexdigest() == entry["sha256_gbdt_daily"], f"{name}: LightGBM part matches its SHA-256")
+            strategy = load_strategy(neural / entry["spec_file"], 10_000_000)
+            model = strategy.signal.model
+            scores = model.predict(x, history) if getattr(model, "uses_sequence", False) else model.predict(x)
+            check(bool(np.isfinite(scores).all() and scores.std() > 0), f"{name}: spec loads; finite, varied scores on random inputs")
+            config = strategy.config
+            book = config.rebalance_every is None and not config.flat_overnight and config.trade_fraction == 0.5 and config.portfolio.mode == "quantile" and config.portfolio.quantile == 0.1
+            check(book, f"{name}: documented book")
     print("all checks passed" if not failures else f"{len(failures)} check(s) failed")
     return 1 if failures else 0
 

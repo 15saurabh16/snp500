@@ -4,7 +4,7 @@ A long/short equities system for S&P 500 one-minute bars: data ingestion, an eve
 forecast models (ridge, LightGBM, neural networks), a walk-forward evaluation, and the analysis that led to the models in
 `models/`. It is self-contained.
 
-**Hand-over in one paragraph.** `models/` holds three trained LightGBM models plus strategy specs. To run the system on new
+**Hand-over in one paragraph.** `models/` holds three trained LightGBM models plus strategy specs (and `models/neural/` holds seven older neural networks and a blend, for reference). To run the system on new
 data (for example 2026): install with `uv sync`, turn the raw per-ticker parquet files into per-day files with
 `snp500 ingest`, then run `snp500 evaluate --strategy models/<name>.json --allow-holdout` for the dates you want. The models
 were trained only on data up to 20 December 2025. **No 2026 data was read at any point while building this, and the loader
@@ -75,6 +75,27 @@ a pre-set comparison, so it is not a clean selection year. **The differences bet
 resolved** (paired month-block bootstrap intervals for the Sharpe differences all include zero; see `artifacts/diagnostics/`).
 `lgbm_mse_original` is the default because the pre-set rule picked it and it scored best on the 2025 run. `MANIFEST.json` lists every
 setting, the training window, the feature list, a SHA-256 of each model file and the reference numbers.
+
+### Neural networks (`models/neural/`)
+
+Seven networks and one LightGBM + MLP blend, kept so the comparisons in the report can be reproduced and extended. **They are not the recommended models.** In the
+walk-forward they scored below LightGBM (mean yearly Sharpe 2018-2023 of the refit-every-year recipe: MLP 0.68, GRU 0.64, transformer on all decision times 0.67, the
+LightGBM + MLP blend 0.86, against 0.94 for LightGBM), and no network was ever a candidate. Also, **these weights are older than the LightGBM models**: they were
+trained on 2010-2023 with each seed's stopping epoch chosen on 2024, so they have seen nothing after 2023 (the LightGBM models were fitted through 20 December 2025).
+Each is three seeds averaged. The sequence models (GRU, transformers) read each stock's 60-day history, which `evaluate` builds from the bars.
+
+| Spec (`models/neural/<name>.json`) | What it is | Trained on |
+|---|---|---|
+| `mlp` | two-layer MLP on the 61 features | 15:30 rows, 2010-2023 |
+| `mlp_cross` | MLP plus one layer of attention across the stocks at the same moment | 15:30 rows, 2010-2023 |
+| `gru` | GRU over the 60-day history, joined to the features | 15:30 rows, 2010-2023 |
+| `transformer`, `transformer_cross` | transformer over the history, without and with attention across stocks | 15:30 rows, 2010-2023 |
+| `transformer_all`, `transformer_cross_all` | the same two, trained on every decision time | all 12 times, 2010-2023 |
+| `blend_lightgbm_mlp` | average of a LightGBM (2010-2023) and the MLP, each put on a common scale | a finalist in the 2025 comparison |
+
+Run one exactly like the LightGBM models, for example `snp500 evaluate ... --strategy models/neural/mlp.json`. They need PyTorch (installed by `uv sync`).
+`models/neural/MANIFEST.json` has the SHA-256 of each file; `scripts/verify_package.py` checks them, and `scripts/package_neural.py` rebuilds the folder from saved weights.
+To refit a network on newer data, use `scripts/deep.py` (15:30 rows) or `scripts/deep_all_times.py`, then repackage.
 
 ## Running on your data
 
@@ -187,5 +208,5 @@ last days are held out because the 5-day label would overlap the test year) and 
 - **Never read or evaluate 2026 unless the user has said so explicitly.** The loader enforces this; do not work around it, and do not pass `--allow-holdout` on your own initiative.
 - Do not use 2025 to select between models any more; treat any result there as a check only.
 - Report results on 2018-2023 (2024 is the tuning year) with paired intervals: `scripts/diagnostics.py --last-year 2023` writes them. Say when a difference is within noise.
-- Keep large binaries (`.pt`, `.npz`, report PDFs) out of git; the packaged models in `models/` are small text files and are tracked.
+- Keep large binaries (`.npz` arrays, datasets) out of git. The packaged models in `models/` are tracked (LightGBM text files, and about 14 MB of neural weights in `models/neural/`); other `.pt` files under `artifacts/` are ignored.
 - To verify a change did not alter results, re-run an earlier configuration and compare scores exactly (the runners are deterministic given the seeds).
