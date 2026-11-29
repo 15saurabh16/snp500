@@ -10,6 +10,8 @@ data (for example 2026): install with `uv sync`, turn the raw per-ticker parquet
 were trained only on data up to 20 December 2025. **No 2026 data was read at any point while building this, and the loader
 refuses 2026 unless you pass `--allow-holdout`.**
 
+The full results report, with every table and its limits, is [`docs/SNP500_Trading_System_Results.pdf`](docs/SNP500_Trading_System_Results.pdf) (53 pages; Appendix D covers the later experiments).
+
 Contents: [Quick start](#quick-start) · [The task rules](#the-task-rules-implemented) · [Packaged models](#packaged-models) ·
 [Running on your data](#running-on-your-data) · [Modifying things](#modifying-things) · [Retraining](#retraining-from-raw-data) ·
 [How the code is organised](#how-the-code-is-organised) · [What was learnt](#what-was-learnt-and-how-far-to-trust-it) ·
@@ -166,7 +168,7 @@ last days are held out because the 5-day label would overlap the test year) and 
   on 2024 raised the 2018-2023 results somewhat, but not by a resolved margin and not on the 2025 run. The Huber objective improved rank quality on 2018-2023 but not on a single run on 2025.
 - **Caveats.** No dividends, borrow costs or short-sale limits; the 419 tickers are not a point-in-time index membership; fills in a minute with no trade use the last price;
   results are for $10M with no market impact beyond the 1 bp cost; one tuning year. The full write-up, with every table and its limits, is Appendix D and sections 1 to 14 of the
-  results report (`scripts/report.py` rebuilds it from the saved results; the PDF accompanies the hand-over if it was included).
+  results report in `docs/` (`scripts/report.py` rebuilds it, but it needs the scratch data under `/tmp/snp500_data`, which is not in this repository).
 
 ## Pitfalls
 
