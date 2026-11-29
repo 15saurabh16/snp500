@@ -7,10 +7,10 @@ forecast models (ridge, LightGBM, neural networks), a walk-forward evaluation, a
 **Hand-over in one paragraph.** `models/` holds three trained LightGBM models plus strategy specs (`models/neural/` holds seven older neural networks and a blend, for reference, and `models/neural_refit/` two MLPs refitted for 2026). To run the system on new
 data (for example 2026): install with `uv sync`, turn the raw per-ticker parquet files into per-day files with
 `snp500 ingest`, then run `snp500 evaluate --strategy models/<name>.json --allow-holdout` for the dates you want. The models
-were trained only on data up to 20 December 2025. **No 2026 data was read at any point while building this, and the loader
-refuses 2026 unless you pass `--allow-holdout`.**
+were trained only on data up to 20 December 2025. **No 2026 data was read at any point while building or choosing them, and the loader
+refuses 2026 unless you pass `--allow-holdout`.** After the LightGBM models were packaged their owner ran them over 2026 once and changed nothing afterwards (those results are not included here); the neural models have not been run on 2026.
 
-The full results report, with every table and its limits, is [`docs/SNP500_Trading_System_Results.pdf`](docs/SNP500_Trading_System_Results.pdf) (53 pages; Appendix D covers the later experiments).
+A four-page summary is [`docs/SNP500_Summary.pdf`](docs/SNP500_Summary.pdf). The full results report, with every table and its limits, is [`docs/SNP500_Trading_System_Results.pdf`](docs/SNP500_Trading_System_Results.pdf) (53 pages; Appendix D covers the later experiments).
 
 Contents: [Quick start](#quick-start) · [The task rules](#the-task-rules-implemented) · [Packaged models](#packaged-models) ·
 [Running on your data](#running-on-your-data) · [Modifying things](#modifying-things) · [Retraining](#retraining-from-raw-data) ·
@@ -130,7 +130,7 @@ Treat the two as candidates, not as better than LightGBM.
    `--by-year` (a per-year table), `--json`, `--daily-csv` (daily P&L per strategy), `--warmup-days`. Strategy names are either a spec `.json`
    or a built-in: `do_nothing`, `buy_and_hold`, `random`, `oracle` (cheats on purpose, a sanity check), and the rule baselines (`snp500 evaluate --help` lists them).
 4. **Opening 2026.** Any `--end` on or after 2026-01-01 raises `PermissionError` unless `--allow-holdout` is given. That is deliberate:
-   the models were built without touching 2026, so a first run on it is a genuine out-of-sample test. If you use it to choose between
+   the models were built without touching 2026, so a run on it is a genuine out-of-sample test of them (the one earlier run of the LightGBM models is mentioned above). If you use it to choose between
    models, you have spent it.
 5. **Sanity checks to run first.** `do_nothing` should earn exactly 0. `buy_and_hold` should resemble the market. `oracle` should earn
    an absurd amount. If you re-ingest raw data, compare `ingested/splits.parquet` against corporate-action records if you have them: the split list was
@@ -200,7 +200,7 @@ last days are held out because the 5-day label would overlap the test year) and 
 `mlp_variants.py`, `feature_tests_lgb.py`, `tune_tail.py`, `tune_mlp.py` (Plan 2: losses, features, architectures); `build_extras.py`,
 `build_peers.py`, `build_leadlag.py` (extra feature blocks); `refit_for_2026.py`, `check_live_features.py` (the two selected MLPs and the check of their live features); `decision_time.py`, `oracle.py`, `check_2025.py` (time of day, ceiling, the single 2025 run);
 `diagnostics.py` (forecast and tail diagnostics with paired month-block bootstrap intervals); `report.py`, `report_appendix_d.py`
-(build the results report). `artifacts/` holds saved results (JSON, CSV, logs); `tests/` the tests.
+(build the long results report) and `short_report.py` (builds the four-page summary from `artifacts/`). `artifacts/` holds saved results (JSON, CSV, logs); `tests/` the tests.
 
 ## What was learnt, and how far to trust it
 
