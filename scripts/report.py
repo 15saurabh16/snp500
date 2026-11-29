@@ -585,7 +585,7 @@ if _sel_path.exists():
                         f'{_m["max_drawdown_pct"]:.1f}%', f'{_m["turnover"]:.2f}', f'{_sel["betas"][_k]:.2f}'])
     SELECT_2025 = (
         "<h2>9. Comparison on 2025 (selection year)</h2>"
-        "<p>2025 was kept untouched until this comparison. The protocol was fixed before the run, and the six candidates below were the only ones in it; six further variants were run on 2025 afterwards for information (see the end of this section). <b>2026 is untouched and on hold until you allow the run.</b> Ingestion processed the 2026 files to separate them from the rest (and printed row counts), but no model, strategy, tuning step or result has used 2026 data.</p>"
+        "<p>2025 was kept untouched until this comparison. The protocol was fixed before the run, and the six candidates below were the only ones in it; six further variants were run on 2025 afterwards for information (see the end of this section). <b>No model, strategy, tuning step or result in this report used 2026 data.</b> Ingestion separated the 2026 files from the rest. After the models were packaged, their owner ran the three packaged LightGBM models over 2026 once and changed nothing afterwards; that run is not reported here.</p>"
         "<ul>"
         "<li><b>Candidates:</b> ridge, LightGBM and the LightGBM + MLP blend, each as the dollar-neutral and the beta-neutral top/bottom 10% book (six in all), traded once a day at 15:30 with half the gap per rebalance.</li>"
         "<li><b>Recipe:</b> the same as the 2018&ndash;2023 walk-forward. Each model was refitted on the eight years before 2025 (2017&ndash;2024), with LightGBM's 15 trees, the MLP's 6 epochs, ridge's penalty of 0.1 and every other setting as tuned on 2024.</li>"
@@ -603,6 +603,7 @@ if _sel_path.exists():
         "<li><b>What the rule selects:</b> the top two books are LightGBM beta-neutral (2.08) and ridge beta-neutral (1.79). They differ by 0.29, inside the 0.3 band, so the rule picks plain LightGBM, which ranks fourth on Sharpe (1.69). "
         "The margin is thin: a gap of 0.31 would have selected beta-neutral LightGBM.</li>"
         "<li><b>How much this settles:</b> little. It is one year, and the standard error of a one-year Sharpe is roughly 1, so the six books cannot be told apart reliably. What it does show is that every candidate held up out of sample.</li>"
+        "<li><b>A later check on the same year:</b> the three packaged LightGBM models (original, tuned and Huber) were run on 2025 once, fixed beforehand, and scored Sharpe 1.70, 1.62 and 1.43, again profitable and again not separable (Appendix D).</li>"
         "</ul>"
     )
 
@@ -637,7 +638,8 @@ SUMMARY_HTML = (
     "Its settings were tuned on 2024, and it was selected on 2025 by a rule fixed beforehand (section 9).</p>"
     "<p><b>Close alternative:</b> the same model with the book's market exposure neutralised (&ldquo;beta-neutral&rdquo;). It scored higher on 2025 (Sharpe 2.08 against 1.69) with a smaller drawdown, "
     "but one year cannot separate the two, and it did worse on 2024. The choice of headline between them is still open.</p>"
-    "<p><b>2026 has not been run.</b> It is untouched and on hold until you allow it.</p>"
+    "<p><b>2026.</b> No model, strategy or setting here was built, tuned or selected using 2026. After the LightGBM models were packaged, their owner ran them over 2026 once and changed nothing afterwards; those results are not reported here. The neural models have not been run on 2026.</p>"
+    "<p><b>Hand-over.</b> The code is in a standalone repository with a README and checks, together with three packaged LightGBM models (the rule's choice, a version tuned on 2024 and a Huber version), seven older networks and two refitted MLPs (Appendix E).</p>"
     + table(["Top/bottom 10% books, $10M, after 1 bp costs", "2024 Sharpe", "2024 return", "2018&ndash;23 mean Sharpe", "2018&ndash;23 mean return", "2025 Sharpe", "2025 return", "2025 max drawdown", "2025 Calmar"],
             _summary_rows, "num wide")
     + "<p class='caption'>2024 is the tuning year, so its numbers are optimistic. The 2018&ndash;2023 columns refit each model every year on the prior eight years with settings fixed on 2024, a fairer guide. "
@@ -645,7 +647,7 @@ SUMMARY_HTML = (
     "<h3>How we got there</h3>"
     "<ol>"
     "<li><b>Built and checked the simulator</b> (section 4). Orders fill at the close of the bar after the decision, each trade costs 1 bp, and positions are closed at each month end. "
-    "Sanity strategies (do nothing, random, a cheating oracle, buy and hold) behave as they should, and 25 automated tests pass.</li>"
+    "Sanity strategies (do nothing, random, a cheating oracle, buy and hold) behave as they should, and 33 automated tests pass.</li>"
     "<li><b>Tried simple rules first</b> (section 5). Every intraday rule lost to costs. Only a 5-day reversal rule cleared them, and only just.</li>"
     "<li><b>Tuned models on 2024</b> (sections 3 and 6). Ridge, LightGBM and neural networks (an MLP, a GRU and transformers, with and without attention across stocks) were tried at four forecast horizons and many trading settings. "
     "A 1-day forecast, traded once a day, was the only setup that paid after costs. Richer features roughly doubled forecast quality (Appendix A).</li>"
@@ -655,6 +657,9 @@ SUMMARY_HTML = (
     "but did not consistently raise returns, and it lowered them on 2024. LightGBM was also retuned separately for each book on 2024, in two ways. The retunes did not hold up on the earlier years, so the original settings stand (Appendix C).</li>"
     "<li><b>Compared six finalists on 2025</b> (section 9): ridge, LightGBM and a LightGBM + MLP blend, each dollar-neutral and beta-neutral, refitted on 2017&ndash;2024 with a selection rule fixed beforehand. "
     "All six were profitable (returns 14.5% to 17.2%, Sharpe 1.38 to 2.08). The rule picked plain LightGBM.</li>"
+    "<li><b>Tested later variants against that choice</b> (Appendix D). A LightGBM tuned on 2024 by AUC, a Huber-objective version and the best MLP variants looked better than the original on 2018&ndash;2023, but no difference is statistically resolved, "
+    "and on a single run on 2025 the original had the highest Sharpe (1.70, against 1.62 for the tuned and 1.43 for the Huber version). The pre-set choice stands.</li>"
+    "<li><b>Packaged the models and code for hand-over</b> (Appendix E).</li>"
     "</ol>"
     "<h3>Other findings</h3>"
     "<ul>"
@@ -675,7 +680,8 @@ SUMMARY_HTML = (
     "<li><b>The neural networks did not earn their complexity.</b> Their walk-forward mean Sharpe was 0.64 to 0.68 against 0.94 for LightGBM, and their results vary a lot between seeds.</li>"
     "<li><b>Data and modelling limits</b> (section 13): the 419 tickers carry survivorship bias; dividends, borrow costs and short-sale limits are not modelled; the split list was checked from memory, not against a corporate-actions source; "
     "a minute with no trade keeps the last price; and results are for $10M with no market impact beyond the 1 bp cost.</li>"
-    "<li><b>2025 was looked at twice.</b> After the pre-set comparison, six retuned or cross-combined variants were run on it for information. They did not change the selection, but 2025 is now a less clean selection year (section 9).</li>"
+    "<li><b>2025 was used three times, so it is a check and not a clean holdout.</b> First for the pre-set comparison of six finalists that chose the strategy; then, for information, for six retuned or cross-combined variants; and last for one run of the three packaged LightGBM models, with the models and settings fixed beforehand and nothing chosen from the result (section 9, Appendix D).</li>"
+    "<li><b>2026 was looked at once</b> for the packaged LightGBM models, after packaging and with nothing changed afterwards; no numbers from it are in this report. Choosing among models by it would spend it.</li>"
     "<li><b>Untested ideas</b> are listed in section 14.</li>"
     "</ul>"
 )
@@ -841,8 +847,10 @@ if _v25_path.exists() and SELECT_2025:
     # the 2025 row of Appendix C and a 2025 column in its model-against-trading table
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from report_appendix_d import build as _build_appendix_d  # noqa: E402
+from report_appendix_e import build as _build_appendix_e  # noqa: E402
 
 APPENDIX_D = _build_appendix_d(models, table)
+APPENDIX_E = _build_appendix_e(Path(__file__).resolve().parents[1] / "models", table)
 
 html = f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>S&amp;P 500 Long/Short Trading System: Results So Far</title>
 <style>
@@ -871,7 +879,7 @@ code {{ font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: #
 </style></head><body>
 
 <h1>S&amp;P 500 Long/Short Trading System</h1>
-<div class="sub">Results so far &middot; 27 November 2026 &middot; 2026 has not been used for anything; 2025 was used for the pre-set comparison and, afterwards, for information on six more variants (section 9)</div>
+<div class="sub">Results &middot; 29 November 2026 &middot; 2026 was not used to build or choose anything (the packaged LightGBM models were run on it once afterwards; no numbers here); 2025 was used for the pre-set comparison, six variants for information and one check run (section 9, Appendix D)</div>
 
 {SUMMARY_HTML}
 
@@ -948,11 +956,11 @@ code {{ font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: #
 <li>Each stock gets exactly one trade a day, at the close of the bar after 15:30. The remaining half of the gap carries into the next day, so the position approaches the target without reaching it.</li>
 <li>On the last trading day of a month the position is closed fully instead.</li>
 </ul>
-<h3>Ideas not yet tested</h3>
+<h3>Ideas listed early on, and what became of them</h3>
 <ul>
-<li><b>Market exposure:</b> the realised beta is measured in section 8 (about 0.1 to 0.2 of capital). Beta-neutral sizing, a confidence threshold (trade only when the predicted spread exceeds costs), exposure that scales with forecast strength or volatility, and a separate market-direction overlay are untried.</li>
-<li><b>Schedule:</b> rebalancing less often than daily, and decision times other than 15:30.</li>
-<li><b>Training:</b> more samples per day, neural models trained on all sample times and on the intraday horizons, ranking or portfolio-based losses, and pruning the 61 features using walk-forward results.</li>
+<li><b>Market exposure:</b> the realised beta is measured in section 8 (about 0.1 to 0.2 of capital). Beta-neutral sizing was tried later (section 8, Appendix C). A confidence threshold (trade only when the predicted spread exceeds costs), exposure that scales with forecast strength or volatility, and a separate market-direction overlay remain untried.</li>
+<li><b>Schedule:</b> decision times other than 15:30 were tested later and the results are flat from 10:00 to 15:30 (Appendix D). Rebalancing less often than daily remains untried.</li>
+<li><b>Training:</b> neural models trained on all sample times, and ranking, tail and Huber losses, were tested later with no resolved gain (Appendix D). Training on the intraday horizons, denser sampling and pruning the 61 features using walk-forward results remain untried.</li>
 </ul>
 
 <h2>4. Checks on the simulator</h2>
@@ -963,7 +971,7 @@ code {{ font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: #
     ["Random long/short", "&minus;$3.16M", "About minus its costs ($3.27M)", "Pass"],
     ["Cheating oracle (looks ahead)", "+$78.2M", "Very large profit, no drawdown", "Pass"],
 ])}
-<p>In addition, 25 automated tests cover fill timing, costs, overnight carry, splits, the month-end flatten, and a check that no strategy's positions change when future bars are altered. Training features were confirmed identical to the features the live strategy computes, on three sample dates including an early-close day.</p>
+<p>In addition, 33 automated tests cover fill timing, costs, overnight carry, splits, the month-end flatten, and a check that no strategy's positions change when future bars are altered. Training features were confirmed identical to the features the live strategy computes, on three sample dates including an early-close day. The magnitude and own-history features of the two selected MLPs were checked the same way on 10 dates (Appendix E).</p>
 
 <h2>5. Rule baselines, 2010&ndash;2024</h2>
 {base_table}
@@ -1016,6 +1024,8 @@ code {{ font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: #
 <li><b>Trading less is what makes it profitable.</b> With the first feature set, the same 1-day LightGBM forecast lost 6.6% when fully re-traded every 30 minutes and made 3.6&ndash;6.7% when traded once a day at half speed.</li>
 <li><b>Split detection needs more than price.</b> A one-third overnight crash looks like a 3-for-2 split. The rules now use dollar volume and trading gaps as well, and accept 124 splits before 2026. The list was checked against memory of the events, not against a corporate-actions source.</li>
 <li><b>Tickers are reused.</b> MRNA and COHR, among others, carry an earlier company's history. A price older than five sessions is now dropped so a returning ticker does not inherit the old company's price. This was found because one feature differed between training and live computation.</li>
+<li><b>Live features must equal training features exactly, and the check found a real gap.</b> The own-history feature of 250-day momentum needs 311 sessions of history, so a short warm-up gave zeros on the first traded days; the live signal now declares a 320-session warm-up. Early-close days needed their own rule because the usual decision bar is not a training time (Appendix E).</li>
+<li><b>Scratch data in the temporary folder is not safe.</b> A clean-up emptied several folders once. Everything was rebuilt from the original archives and saved copies, and the 2024 results reproduced the earlier report; the rule-baselines table (section 5) changed slightly when regenerated, probably because of later simulator fixes (unverified).</li>
 <li><b>Early-close days carry stray prints after the bell.</b> The session is now cut at the last minute with normal activity, so the 39 half days before 2026 trade and close correctly.</li>
 </ul>
 
@@ -1026,21 +1036,23 @@ code {{ font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: #
 <li><b>Fills:</b> a minute with no trade keeps the last price, and a fill in that minute uses it. Restricting to the 300 most liquid names limits how often this happens, but it is not zero.</li>
 <li><b>Capacity:</b> results are for $10M with no market impact beyond the 1 bp cost.</li>
 <li><b>Single tuning year:</b> all tuning used 2024 only.</li>
+<li><b>2025 is not a clean holdout:</b> it was used for the pre-set selection, for six variants run for information and for one check run (see section 9 and the summary).</li>
+<li><b>Stock splits are unverified:</b> the 124 splits before 2026 and the 7 detected in 2026 were not checked against a corporate-actions source.</li>
 </ul>
 
 <h2>14. Next steps</h2>
 <ul>
 <li>Finalists chosen (ridge, LightGBM and the LightGBM + MLP blend, each dollar-neutral and beta-neutral): done.</li>
-<li>2025 comparison: done (section 9). The pre-set rule selects plain LightGBM; whether to carry the beta-neutral version instead is open.</li>
-<li><b>2026 run: on hold.</b> 2026 stays untouched until you explicitly allow it. When allowed, the chosen model is retrained on data through 2025 and run on 2026 once. The headline candidate must be settled first (section 9).</li>
-<li>Transformer variants trained on all 12 decision times a day: done on 2024 for both (section 6) and walk-forward for the plain transformer (section 7). Still to do: a walk-forward for the attention variant, and the same all-times training for the MLP and GRU.</li>
+<li>2025 comparison: done (section 9). The pre-set rule selects plain LightGBM, which is the default of the packaged models; whether to carry the beta-neutral version instead is open (it runs from a spec with one extra key, Appendix E).</li>
+<li><b>2026:</b> no model was built or chosen using it. The packaged LightGBM models were run on it once, with nothing changed afterwards (not reported here), and the neural models have not been run. Using 2026 to choose between models would spend it.</li>
+<li>Transformer variants trained on all 12 decision times a day: done on 2024 for both (section 6) and walk-forward for the plain transformer (section 7); the MLP on all times is done too (Appendix D). Still to do: a walk-forward for the attention variant and an all-times GRU.</li>
 <li><b>Does older data help?</b> Tests 1 (frozen models) and 2 (training windows and recency weighting) are done (section 10): pre-2020 data still helps for the 1-day forecast, and training only on 2020 onward scored lowest. Test 3, denser sampling from 2020 (every 10 minutes instead of every 30, about 3 times the rows), would separate data age from data amount, then train the neural models on it. It has not started and is lower priority given these results.</li>
-<li><b>Improving the neural models (suggested, not started).</b> The networks scored level with ridge and below LightGBM in the walk-forward, and their results vary a lot between seeds. In order: (1) fix the learning-rate schedule mismatch between tuning and the walk-forward, where the one-cycle schedule is compressed to the chosen epoch count; (2) average more seeds and use weight averaging (EMA) to cut seed variance; (3) stronger regularisation or smaller models; (4) choose the stopping epoch inside each walk-forward year from an earlier validation year, instead of reusing the one found on 2024; (5) a loss closer to the objective, such as a rank-correlation loss in place of squared error. Items (1) and (4) were applied in the loss tests, and (5) was tested with six losses on the MLP (no resolved gain) and with Huber and ranking objectives on LightGBM, where Huber improved rank quality on 2018&ndash;2023 but not on 2025 (Appendix D). Plan 2 phases 3 and 4 are done (Appendix D): magnitude and missingness features, all 12 decision times, a residual MLP and a TCN. None gave a resolved gain.</li>
+<li><b>Why the networks trail LightGBM: done (Appendix D).</b> The suggested fixes were carried out (a fixed learning-rate schedule with a stopping epoch chosen on an inner validation year, more seeds, six alternative losses, magnitude, own-history, missing-value, peer, cluster and lead-lag features, all-times training, a residual MLP and a TCN). None gave a resolved gain. Not yet tried: a tuned TCN, tuned MLPs for the feature sets, the rank-correlation and tail-weighted squared-error losses (implemented, not run), the Huber loss on the MLP with a retune, and genuinely new raw inputs.</li>
 <li><b>Optimizer comparison (optional, low priority).</b> AdamW against Muon and Shampoo/SOAP on the MLP and the transformer, with at least 5 seeds each, judged on 2024 validation only. These optimizers mainly speed up convergence on large models, whereas here the limit is signal-to-noise and overfitting after epoch 3 to 6, so I expect little or no gain. A difference smaller than the seed-to-seed spread (about 0.01 in rank correlation) would count as nothing. This is an expectation, not a tested result.</li>
-<li><b>LightGBM retuned separately for each book: done (Appendix C).</b> Neither the Sharpe-based nor the MSE-based retune beat the original settings on 2018&ndash;2023.</li>
+<li><b>LightGBM retuned separately for each book: done (Appendix C).</b> Neither the Sharpe-based nor the MSE-based retune beat the original settings on 2018&ndash;2023. A later grid chosen by AUC (Appendix D) looked better on 2018&ndash;2023 but did not separate from the original on 2025.</li>
 <li><b>Recency-weighted trading check (offered, not started).</b> Refit ridge and LightGBM each year over 2018&ndash;2023 with recent years weighted more, and compare trading results; about 10 minutes of CPU.</li>
-<li>Optional tests listed in section 3: rebalance schedule and decision time, and more training samples per day. Beta-neutral sizing was tried for ridge and LightGBM (section 8); whether to carry it into the 2025 comparison is open.</li>
-<li>Package the code as a standalone repository with the single <code>evaluate</code> command and the saved models.</li>
+<li>Optional tests listed in section 3: the time of day is done (flat from 10:00 to 15:30, Appendix D); the rebalance schedule and more training samples per day are not. Beta-neutral sizing was tried for ridge and LightGBM (section 8) and carried into the 2025 comparison.</li>
+<li><b>Standalone repository: done (Appendix E).</b> Code, README, the packaged models and checks. Untested for a recipient: running the packaged models on 2026 data on their machine.</li>
 </ul>
 <h2>Appendix A. Features and how they are processed</h2>
 <p>All models except the rule baselines use the same 61 tabular features. They are computed at each decision time <i>t</i> from bars up to <i>t</i> and completed earlier sessions only, with the same code in training and live trading (checked to give identical values). The first three groups update through the day; the rest depend only on completed sessions and are fixed for the whole day.</p>
@@ -1081,6 +1093,8 @@ code {{ font-family: Menlo, Consolas, monospace; font-size: 8.8pt; background: #
 {APPENDIX_C}
 
 {APPENDIX_D}
+
+{APPENDIX_E}
 </body></html>"""
 out.write_text(html)
 print("wrote", out)

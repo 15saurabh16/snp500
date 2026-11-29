@@ -10,7 +10,7 @@ data (for example 2026): install with `uv sync`, turn the raw per-ticker parquet
 were trained only on data up to 20 December 2025. **No 2026 data was read at any point while building or choosing them, and the loader
 refuses 2026 unless you pass `--allow-holdout`.** After the LightGBM models were packaged their owner ran them over 2026 once and changed nothing afterwards (those results are not included here); the neural models have not been run on 2026.
 
-A four-page summary is [`docs/SNP500_Summary.pdf`](docs/SNP500_Summary.pdf). The full results report, with every table and its limits, is [`docs/SNP500_Trading_System_Results.pdf`](docs/SNP500_Trading_System_Results.pdf) (53 pages; Appendix D covers the later experiments).
+A four-page summary is [`docs/SNP500_Summary.pdf`](docs/SNP500_Summary.pdf). The full results report, with every table and its limits, is [`docs/SNP500_Trading_System_Results.pdf`](docs/SNP500_Trading_System_Results.pdf) (55 pages; Appendix D covers the later experiments and Appendix E the hand-over package).
 
 Contents: [Quick start](#quick-start) · [The task rules](#the-task-rules-implemented) · [Packaged models](#packaged-models) ·
 [Running on your data](#running-on-your-data) · [Modifying things](#modifying-things) · [Retraining](#retraining-from-raw-data) ·
@@ -199,7 +199,7 @@ last days are held out because the 5-day label would overlap the test year) and 
 `package_models.py` (the packaged models); `walk_forward*.py`, `tune*.py` (earlier tuning and walk-forwards); `forecasts.py`, `loss_tests.py`,
 `mlp_variants.py`, `feature_tests_lgb.py`, `tune_tail.py`, `tune_mlp.py` (Plan 2: losses, features, architectures); `build_extras.py`,
 `build_peers.py`, `build_leadlag.py` (extra feature blocks); `refit_for_2026.py`, `check_live_features.py` (the two selected MLPs and the check of their live features); `decision_time.py`, `oracle.py`, `check_2025.py` (time of day, ceiling, the single 2025 run);
-`diagnostics.py` (forecast and tail diagnostics with paired month-block bootstrap intervals); `report.py`, `report_appendix_d.py`
+`diagnostics.py` (forecast and tail diagnostics with paired month-block bootstrap intervals); `report.py`, `report_appendix_d.py`, `report_appendix_e.py`
 (build the long results report) and `short_report.py` (builds the four-page summary from `artifacts/`). `artifacts/` holds saved results (JSON, CSV, logs); `tests/` the tests.
 
 ## What was learnt, and how far to trust it
